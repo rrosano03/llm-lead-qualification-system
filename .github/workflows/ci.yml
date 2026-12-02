@@ -1,0 +1,89 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  PYTHONUTF8: "1"
+  LC_ALL: C.UTF-8
+
+jobs:
+  reproduce:
+    name: Reproduce the stored metrics
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    defaults:
+      run:
+        working-directory: experiment
+    steps:
+      - name: Check out the repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Set up Python
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+      - name: Regenerate metrics for v1
+        run: python avaliar.py v1
+      - name: Regenerate metrics for v2
+        run: python avaliar.py v2
+      - name: Regenerate metrics for v1 on the holdout set
+        run: CASOS_FILE=holdout.json python avaliar.py v1_holdout
+      - name: Regenerate metrics for v2 on the holdout set
+        run: CASOS_FILE=holdout.json python avaliar.py v2_holdout
+      - name: Run the chaos tests
+        run: python caos.py
+      - name: Assert the documented chaos breakdown (section A)
+        run: |
+          python - <<'PY'
+          import collections
+          import json
+
+          section_a = json.load(open("caos_resultado.json", encoding="utf-8"))["A"]
+          assert len(section_a) == 17, f"expected 17 entries, found {len(section_a)}"
+          failed = [e["id"] for e in section_a if e["ok"] is not True]
+          assert not failed, f"entries not ok: {failed}"
+          counts = collections.Counter(e["esperado"] for e in section_a)
+          expected = {"bloqueia": 12, "aviso": 2, "aceita": 3}
+          assert counts == expected, f"expected {expected}, found {dict(counts)}"
+          print("Chaos section A: 17 entries, all ok:", dict(counts))
+          PY
+      - name: Assert a clean tree (verifies only, never regenerates or commits)
+        working-directory: .
+        run: |
+          if [ -n "$(git status --porcelain --untracked-files=all)" ]; then
+            echo "::error::The working tree changed during the run."
+            git status
+            git diff --stat
+            exit 1
+          fi
+          if ! git diff --exit-code; then
+            git diff --stat
+            exit 1
+          fi
+
+  docs:
+    name: Documentation links
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - name: Check out the repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Set up Python
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+      - name: Check documentation links and anchors (offline)
+        run: python .github/scripts/check_links.py --self llm-lead-qualification-system
