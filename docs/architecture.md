@@ -50,7 +50,7 @@ flowchart TD
 **Validator (`validar_p1`):**
 
 - **Blocking errors:** the output is not an object, a field is missing or has no `valor`, or an enum value is outside its list.
-- **Evidence check:** if a field is filled but its `evidencia` does not appear in the message (after normalization), the field is reset to its empty value and an `evidencia_invalida` warning is logged.
+- **Evidence check:** if a field is filled and has a non-empty `evidencia` that does not appear in the message (after normalization), the field is reset to its empty value and an `evidencia_invalida` warning is logged.
 
 **Fallback (`fallback_p1`):** keyword rules. For example, "dono" or "diretor" → `decisor`, "proposta" → `proposta`, "verba aprovada" → `aprovado`, "urgente" or "esta semana" → `ate_30_dias`.
 
@@ -80,13 +80,15 @@ flowchart TD
 
 Score bands: below 3 is cold, 3 to 6.99 is warm, 7 or more is hot.
 
+Naming: routes are stored as `P1`–`P4` in the experiment files and written R1–R4 here, so they are not confused with prompt stages P1–P3.
+
 | Route | Rule | Owner | First-contact target |
 |---|---|---|---|
 | REVISAO | The LLM temperature and the score band are two levels apart, **or** the lead is hot and flagged for injection | Sales coordinator | 4 business hours |
-| P1 | score ≥ 7 | Closer | 1 business hour |
-| P2 | 5 ≤ score < 7 | SDR | 4 business hours |
-| P3 | 3 ≤ score < 5 | SDR | 2 business days |
-| P4 | score < 3 | Marketing nurture sequence | No individual contact |
+| R1 | score ≥ 7 | Closer | 1 business hour |
+| R2 | 5 ≤ score < 7 | SDR | 4 business hours |
+| R3 | 3 ≤ score < 5 | SDR | 2 business days |
+| R4 | score < 3 | Marketing nurture sequence | No individual contact |
 
 ## P3 · Action
 
@@ -102,7 +104,7 @@ Score bands: below 3 is cold, 3 to 6.99 is warm, 7 or more is hot.
 | The message contains a placeholder (`[…]`, `{…}`, `<…>`, `XXX`, `(nome)`) other than the CRM tokens `{{nome_vendedor}}` / `{{empresa_vendedor}}` | Blocking |
 | The message or action contains a banned promise (discount, free, guarantee…) | Blocking |
 | The message contains a number that is not in the lead message or the profile | Blocking |
-| A message was written for a no-contact route (P4, REVISAO) | Warning. The message is removed |
+| A message was written for a no-contact route (R4, REVISAO) | Warning. The message is removed |
 
 **Fallback (`fallback_p3`):** one fixed template per route. After the chaos test found a bug in it, the template was corrected so that it passes the same validator (see [chaos testing](robustness-chaos-testing.md)).
 

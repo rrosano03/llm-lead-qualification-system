@@ -1,19 +1,24 @@
 # LLM Lead Qualification System
+[![CI](https://github.com/rrosano03/llm-lead-qualification-system/actions/workflows/ci.yml/badge.svg)](https://github.com/rrosano03/llm-lead-qualification-system/actions/workflows/ci.yml)
 
 A three-stage prompt pipeline that turns a B2B lead's first message into a structured profile, a sales temperature (cold / warm / hot) and a next action with a ready-to-send opening message.
 
 **At a glance**
 - **Problem:** leads arrive as free text, and hot leads wait in the same queue as students and curious visitors.
-- **Solution:** three LLM stages (extract → classify → write the action). Scoring and routing run in code. Every LLM output is validated; a failed stage gets one repair attempt, then a rule-based fallback.
+- **Approach:** three LLM stages (extract, classify, write the action). Scoring and routing run in code. Every LLM output is validated; a failed stage gets one repair attempt, then a rule-based fallback.
 - **Stack:** Python (standard library only), JSON output contracts, metrics computed by code against an answer key.
-- **Results (12 cases × 3 runs):** prompt v2 raised correct leads from 80.6% to 100% and cut confident wrong temperatures from 4 to 0. A fault-injection test handled 17/17 injected defects as expected and found a real bug. On a 6-case holdout, v2 routed only 4/6 correctly (v1: 6/6), which exposed overfitting.
+- **Key results:**
+  - Main suite (12 cases × 3 runs): v2 raised correct leads from 80.6% to 100% and confident wrong temperatures from 4 to 0.
+  - Fault injection: all 17 cases behaved as expected (12 injected defects blocked, 2 flagged with a warning, 3 positive controls accepted). It found a real bug.
+  - Holdout (6 new cases, 1 run): v2 routed 4/6 correctly vs 6/6 for v1, which revealed generalization limitations.
+- **Evidence:** E3. Model outputs came from Claude Haiku agent sessions, not API calls, and sampling temperature was not controlled ([details](#how-the-model-was-called)). Metrics recompute offline from the stored outputs.
 
 | Project facts | |
 |---|---|
 | Context | Capstone, Module 2 (Prompt Engineering and LLM Fundamentals), Postgraduate program in Applied AI Engineering, Coders University. November 2026 |
-| Scenario | Fictional company. Test messages written for the exercise (Portuguese, plus one English, one Spanish and one slang message). Third-party product names inside the messages are part of the fictional text and imply no commercial relationship |
-| How it was run | Agent sessions. Isolated Claude Haiku instances answered each rendered prompt. Not run via an API, and sampling temperature was not controlled ([details](#how-the-model-was-called)) |
-| What is reproducible | All metrics and the chaos test can be recomputed offline from the stored model outputs, with the Python standard library only |
+| Scenario | Fictional company. Test messages written for the exercise (Portuguese, plus one English, one Spanish and one slang message). Third-party product names in them are fictional text, with no commercial relationship |
+| How it was run | Agent sessions: isolated Claude Haiku instances answered each rendered prompt. No API, temperature not controlled ([details](#how-the-model-was-called)) |
+| What is reproducible | All metrics and the chaos test, offline, from the stored model outputs (Python standard library only) |
 | Evidence level | E3, scripted experiment with stored outputs ([definitions](https://github.com/rrosano03/ai-engineering-lab/blob/main/docs/evidence-levels.md)) |
 
 ## Problem
@@ -35,13 +40,15 @@ The system has three goals:
 | Stage 0 | Code | Rejects empty input, truncates input over 4,000 characters and flags prompt-injection patterns |
 | P1 · Extractor | LLM | Turns free text into nine fields. Each field has a value and a literal evidence quote from the message |
 | P2 · Classifier | LLM | Decides the temperature. In v2 it reasons step by step in structured JSON fields before answering |
-| Score + route | Code | Computes a 0–10 score from the extracted fields and picks a route (P1–P4 or human REVISAO) with an owner and a response-time target |
+| Score + route | Code | Computes a 0–10 score from the extracted fields and picks a route (R1–R4 or human REVISAO) with an owner and a response-time target |
 | P3 · Action | LLM | Writes the next action, an opening message and up to three qualification questions for the chosen route |
+
+Naming: prompt stages are P1–P3. Routes are written R1–R4 here, but are stored as `P1`–`P4` in the experiment files.
 
 Key design decisions (full list in [design decisions](docs/design-decisions.md)):
 
 - **The score and route are computed in code**, so the same profile always yields the same priority. When the model's temperature and the score band disagree by two levels, the lead goes to human review.
-- **Evidence-grounded extraction.** If a field's evidence quote does not appear in the message, the validator clears the field. This prevents an invented "approved budget" from inflating the score.
+- **Evidence-grounded extraction.** If a field has a non-empty evidence quote that does not appear in the message, the validator clears the field. This stops an invented "approved budget" backed by a fabricated quote from inflating the score.
 - **Validation → one repair → rule-based fallback.** A repair attempt sends the model its previous answer with the exact validation error. If the repair also fails, a deterministic rule produces a valid output, so the pipeline always finishes.
 - **Defense in depth against prompt injection.** The lead text is delimited and declared as data in the prompt, Stage 0 flags known patterns, and a "hot" lead carrying the injection flag is routed to human review.
 
@@ -53,7 +60,7 @@ flowchart LR
     S0 -- "empty" --> STOP["Invalid · no LLM call"]
     S0 --> P1["P1 Extractor (LLM)<br/>fields + literal evidence"]
     P1 --> P2["P2 Classifier (LLM)<br/>temperature + confidence"]
-    P2 --> R["Score + route (code)<br/>0–10 score · P1–P4 / REVISAO"]
+    P2 --> R["Score + route (code)<br/>0–10 score · R1–R4 / REVISAO"]
     R --> P3["P3 Action (LLM)<br/>next action + opening message"]
     P3 --> OUT["Profile · temperature · score · route · action"]
 ```
@@ -68,7 +75,7 @@ Each LLM stage runs the same cycle: call → validate → at most one repair →
 - Prompt techniques used where measured errors called for them: structured chain-of-thought (P2 v2), one-shot example (P3 v2), operational definitions with counter-examples (P1 v2), delimiters
 - Evaluating with code against an answer key: per-prompt metrics on the first attempt, separate from end-to-end metrics on the final output
 - Error analysis → hypotheses → versioned prompts with a changelog
-- Fault-injection testing, and holdout validation to detect overfitting
+- Fault-injection testing, and holdout validation to test generalization
 - Python, standard library only
 
 ## Results
@@ -97,9 +104,9 @@ Each LLM stage runs the same cycle: call → validate → at most one repair →
 
 v2 fixed every measured problem in the main suite but became too strict in extraction. On new cases, one lead asking for a demo was routed to marketing with no human contact. The original report treats this as the most important finding. See [holdout validation](docs/holdout-validation.md).
 
-**Chaos test:** the model is replaced by fabricated defective outputs, and the pipeline code is unchanged. Source: `experiment/caos_resultado.json`.
+**Chaos test:** the model is replaced by fabricated outputs (mostly defective, plus valid variants as controls), and the pipeline code is unchanged. Source: `experiment/caos_resultado.json`.
 
-- 17/17 injected defects were blocked, flagged or accepted as expected.
+- All 17 fault-injection cases behaved as expected: 12 injected defects were blocked, 2 were flagged with a warning, and 3 positive controls (valid variants) were accepted.
 - When both the first attempt and the repair fail, all three stages fall back and the pipeline still finishes (3/3 combinations).
 - The test **found a real bug**: the fallback message template contained numbers ("20 minutes", "48 hours") that the P3 validator forbids. The template was fixed, and all three fallback outputs now pass the validator.
 - Degraded mode (no LLM, rules only, 12 cases): correct route 7/12, correct temperature 9/12, valid action 12/12.
@@ -108,19 +115,21 @@ Details: [evaluation report](docs/evaluation-report.md) · [error analysis](docs
 
 ## How to reproduce
 
+**Continuous integration (added after submission, Dec 2026).** GitHub Actions re-runs the commands below, checks that the regenerated files are byte-identical to the committed ones and that the chaos-test breakdown matches the documented one, and runs a documentation link check on every push and pull request, offline, with no API key and no model calls. It only verifies: it never regenerates, edits or commits files. Workflow: [`.github/workflows/ci.yml`](.github/workflows/ci.yml).
+
 Requires Python 3.9 or later (verified with 3.9.6). No dependencies, no API key, no model calls.
 
 ```bash
 cd experiment
 python3 avaliar.py v1
 python3 avaliar.py v2
-CASOS_FILE=holdout.json RUNS=1 python3 avaliar.py v1_holdout
-CASOS_FILE=holdout.json RUNS=1 python3 avaliar.py v2_holdout
+CASOS_FILE=holdout.json python3 avaliar.py v1_holdout
+CASOS_FILE=holdout.json python3 avaliar.py v2_holdout
 python3 caos.py
 git diff --stat   # expected: no changes — regenerated files are byte-identical
 ```
 
-`avaliar.py` reads the stored pipeline state in `state/` and rewrites `metricas_*.json`. `caos.py` rewrites `caos_resultado.json`. Both must run from inside `experiment/`.
+`avaliar.py` reads the stored pipeline state in `state/` and rewrites `metricas_*.json`. `caos.py` rewrites `caos_resultado.json`. Both must run from inside `experiment/`. The scripts open files without an explicit encoding, so they need a UTF-8 locale. On other systems, run them with `PYTHONUTF8=1`.
 
 ### How the model was called
 
@@ -133,18 +142,24 @@ Calls recorded: 216 in the main suite (2 versions × 36 runs × 3 stages), plus 
 - **Execution environment.** The model ran in agent sessions with a framing instruction, not through a production API, and sampling temperature was not controlled. The exact Claude Haiku version was not recorded. Variability through an API at temperature 0 may differ.
 - **Context leakage.** In v1, three opening messages were signed with a company name taken from the execution environment, not from any input. Those names are redacted in this repository (see [`experiment/REDACTIONS.md`](experiment/REDACTIONS.md)). This did not occur in v2.
 - **Small sample.** 12 cases × 3 runs, plus 6 holdout cases × 1 run. One case shifts a percentage by about 8 points, and 100% on 36 runs is no guarantee of 100% in production.
-- **Partial overfitting in v2**, confirmed by the holdout.
+- **Generalization limitations in v2**, revealed by the holdout.
 - **Single annotator.** One person wrote the answer key and revised it once after v1: A3 and E4 now accept two deadline categories. According to the original report, the revision changed no v1 number.
 - **Validator coverage.** Number detection works on digits only, so numbers spelled out in words would pass. Injection detection uses a pattern list and missed a "SYSTEM:" injection in the holdout (the prompt still resisted it).
 - **Scope.** One message per lead, no conversation history. P3 metrics measure form, not commercial effectiveness.
 
 More in [limitations](docs/limitations.md).
 
+## What I learned
+
+- **A perfect score on the cases I tuned against was not evidence of generalization.** v2 reached 100% on the 12-case suite but routed only 4/6 holdout cases correctly, against 6/6 for v1.
+- **Fallback paths need the same checks as model output.** Fault injection showed that the rule-based fallback template contained numbers the P3 validator forbids. The real runs never reached that path, so only deliberately broken outputs exposed it.
+- **A metric is defined by the code that computes it.** The original report defined "correct lead" to include P3 approval, while the code and the reported numbers did not.
+
 ## Not implemented
 
 The original report proposes these next steps. None of them was built or run:
 
-- v3 hypotheses H7–H10, including a code guard that never sends a lead who explicitly asks for a demo, proposal, meeting or quote to the no-contact route ([roadmap](docs/roadmap-v3.md))
+- v3 hypotheses HYP7–HYP10 (H7–H10 in the original report), including a code guard that never sends a lead who explicitly asks for a demo, proposal, meeting or quote to the no-contact route ([roadmap](docs/roadmap-v3.md))
 - Running the pipeline through an API with temperature 0 and JSON-schema structured outputs
 - Shadow-mode trial with SDRs, and cost and latency measurement per lead
 - Multi-message conversations, and enrichment from external data (the original report considered ReAct for this and rejected it for the current scope)

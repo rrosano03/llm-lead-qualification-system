@@ -7,7 +7,7 @@ The results are real and can be reproduced from the stored outputs, but they com
 | Limitation | Effect on results | Suggested treatment |
 |---|---|---|
 | Small sample: 12 cases × 3 runs, plus 6 holdout cases × 1 run | 100% on 36 runs is no guarantee of 100% in production. One case shifts a percentage by about 8 points | 100+ real, anonymized messages with an answer key written by two people |
-| Partial overfitting of v2 in P1 | Confirmed by the holdout (4/6 routes) | v3 with H7–H10 ([roadmap](roadmap-v3.md)) |
+| Generalization limitations of v2 in P1 | Revealed by the holdout (4/6 routes) | v3 with HYP7–HYP10 (H7–H10 in the original report; [roadmap](roadmap-v3.md)) |
 | Answer key written by one person, revised once after v1 (A3 and E4 accept two deadline categories) | Some subjective judgment. According to the report, the revision changed no v1 number | Double annotation and an inter-annotator agreement measure |
 | Model: Claude Haiku in isolated instances, with no control over sampling temperature | Variability through an API at temperature 0 may differ | Repeat through a production API with temperature 0 and schema-constrained output |
 | Environment leakage: three v1 messages were signed with a company name that was in no input | Shows the model used context from outside the prompt. Did not occur in v2 | In production, API calls with no extra context, plus a validator for proper names not in the profile |

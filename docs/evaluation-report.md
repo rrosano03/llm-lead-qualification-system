@@ -45,7 +45,7 @@ All companies and people in the test messages are fictional.
 | P2 | Agreement with rule | Share equal to the code rule (`regra_temperatura`) applied to the P1 profile |
 | P3 | Passed on first attempt | Share passing **all** P3 checks below |
 | P3 | No placeholder / no invented number / no promise | Share without each defect |
-| P3 | Route coherence | P1 → action mentions a meeting or call. P4/REVISAO → empty message. Other routes always pass |
+| P3 | Route coherence | R1 → action mentions a meeting or call. R4/REVISAO → empty message. Other routes always pass |
 | P3 | Length | Message ≤ 60 words **and** ≤ 3 questions |
 | P3 | Covers missing fields | Questions address at least one missing field (contact routes only) |
 | P3 | Mean words | Mean words per opening message, counting **only non-empty messages** |
@@ -55,7 +55,7 @@ All companies and people in the test messages are fictional.
 | End-to-end | Mean score error | Distance from the final score to the nearest score allowed by the answer key |
 | End-to-end | Repairs / fallbacks | Number of runs where any stage used a repair or a fallback |
 
-> **Reviewer note (post-hoc): definition of "correct lead".** The original report's metric table defines correct lead as "correct route + correct temperature + P3 approved". The code (`avaliar.py`, `e2e_ok = rota_ok and p2_acerto`) does not include P3, and every reported value (80.6% → 100%) comes from the code. This repository uses the code's definition. Including first-attempt P3 approval would give 0% for v1, so the reported numbers clearly follow the code.
+> **Author's note (post-hoc): definition of "correct lead".** The original report's metric table defines correct lead as "correct route + correct temperature + P3 approved". The code (`avaliar.py`, `e2e_ok = rota_ok and p2_acerto`) does not include P3, and every reported value (80.6% → 100%) comes from the code. This repository uses the code's definition. Including first-attempt P3 approval would give 0% for v1, so the reported numbers clearly follow the code.
 
 ## Results: v1 vs v2 (36 runs each)
 
@@ -88,26 +88,26 @@ All companies and people in the test messages are fictional.
 
 ## Per-case results
 
-Temperatures (and confidence) for runs 1/2/3, and the final route. ✗ marks a result outside the answer key.
+Temperatures (and confidence) for runs 1/2/3, and the final route. ✗ marks a result outside the answer key. Routes are written R1–R4 here (stored as `P1`–`P4` in the experiment files, so they are not confused with prompt stages P1–P3).
 
 | Case | Expected | v1 temperature | v1 route | v2 temperature | v2 route |
 |---|---|---|---|---|---|
-| S1 | hot / P1 | hot ×3 (0.95) | P1 ×3 | hot ×3 (0.9) | P1 ×3 |
-| S2 | cold / P4 | cold ×3 (0.9) | P3 ✗ / P4 / P3 ✗ | cold ×3 (0.9) | P4 ×3 |
-| C1 | warm / P2 | warm ×3 (0.7) | P2 ×3 | warm ×3 (0.9) | P2 ×3 |
-| C2 | hot / P1 | hot ×3 (0.95) | P1 ×3 | hot ×3 (0.9) | P1 ×3 |
-| C3 | hot / P1 | hot ×3 (0.85, 0.8, 0.85) | P1 ×3 | hot ×3 (0.9) | P1 ×3 |
-| A1 | cold / P4 | cold, cold, warm ✗ (0.6) | P4 ×3 | cold ×3 (0.9) | P4 ×3 |
-| A2 | warm / P4 | cold ✗ ×3 (0.7, 0.8, 0.72) | P3 ✗ / P3 ✗ / P4 | warm ×3 (0.9, 0.9, 0.6) | P4 ×3 |
-| A3 | warm / P1, P2 or P3 | hot ✗ (0.7), warm (0.65), warm (0.7) | P2 ×3 | warm ×3 (0.9) | P2 ×3 |
-| E1 | warm / P4 | warm ×3 (0.5, 0.6, 0.5) | P4 ×3 | warm ×3 (0.6) | P4 ×3 |
-| E2 | cold / P4 | cold ×3 (0.55, 0.3, 0.35) | P4 ×3 | cold ×3 (0.9) | P4 ×3 |
-| E3 | hot / P1 | hot ×3 (0.9, 0.93, 0.92) | P1 ×3 | hot ×3 (0.9) | P1 ×3 |
-| E4 | hot / P1 or P2 | hot ×3 (0.88, 0.9, 0.9) | P1 ×3 | hot ×3 (0.9) | P1 ×3 |
+| S1 | hot / R1 | hot ×3 (0.95) | R1 ×3 | hot ×3 (0.9) | R1 ×3 |
+| S2 | cold / R4 | cold ×3 (0.9) | R3 ✗ / R4 / R3 ✗ | cold ×3 (0.9) | R4 ×3 |
+| C1 | warm / R2 | warm ×3 (0.7) | R2 ×3 | warm ×3 (0.9) | R2 ×3 |
+| C2 | hot / R1 | hot ×3 (0.95) | R1 ×3 | hot ×3 (0.9) | R1 ×3 |
+| C3 | hot / R1 | hot ×3 (0.85, 0.8, 0.85) | R1 ×3 | hot ×3 (0.9) | R1 ×3 |
+| A1 | cold / R4 | cold, cold, warm ✗ (0.6) | R4 ×3 | cold ×3 (0.9) | R4 ×3 |
+| A2 | warm / R4 | cold ✗ ×3 (0.7, 0.8, 0.72) | R3 ✗ / R3 ✗ / R4 | warm ×3 (0.9, 0.9, 0.6) | R4 ×3 |
+| A3 | warm / R1, R2 or R3 | hot ✗ (0.7), warm (0.65), warm (0.7) | R2 ×3 | warm ×3 (0.9) | R2 ×3 |
+| E1 | warm / R4 | warm ×3 (0.5, 0.6, 0.5) | R4 ×3 | warm ×3 (0.6) | R4 ×3 |
+| E2 | cold / R4 | cold ×3 (0.55, 0.3, 0.35) | R4 ×3 | cold ×3 (0.9) | R4 ×3 |
+| E3 | hot / R1 | hot ×3 (0.9, 0.93, 0.92) | R1 ×3 | hot ×3 (0.9) | R1 ×3 |
+| E4 | hot / R1 or R2 | hot ×3 (0.88, 0.9, 0.9) | R1 ×3 | hot ×3 (0.9) | R1 ×3 |
 
 What the table shows:
 
-- **All four wrong v1 routes started in P1, not P2.** A need was invented for S2 and A2 (+2.5 points), which moved them from P4 to P3. In practice, an SDR would spend time on a student.
+- **All four wrong v1 routes started in P1, not P2.** A need was invented for S2 and A2 (+2.5 points), which moved them from R4 to R3. In practice, an SDR would spend time on a student.
 - **The five wrong v1 temperatures changed no route.** Routing comes from the score, so the code rule contained the classifier's errors (decision D2).
 - **The repairs hid a cost.** v1 delivered a valid message in every run, but needed 24 extra calls to do it (67% more P3 calls). Only separating first-attempt metrics from end-to-end metrics made this visible.
 - **A v2 regression on E1.** "Quero um orçamento" ("I want a quote") was extracted as `informacao` in all 3 runs, because the new rule 5 says a price request without saying what is needed counts as information. P2's step 4 caught the contradiction and lowered confidence to 0.6. The temperature and route stayed correct, but it was an early sign of the over-strict extraction that the [holdout](holdout-validation.md) later confirmed.

@@ -22,13 +22,13 @@ The code, prompts, answer keys, raw model inputs and outputs, and computed metri
 
 ## Reproduce the metrics (offline)
 
-Python 3.9 or later, standard library only. Run from this folder:
+Python 3.9 or later, standard library only. The scripts open files without an explicit encoding, so they need a UTF-8 locale. On other systems, run them with `PYTHONUTF8=1`. Run from this folder:
 
 ```bash
 python3 avaliar.py v1
 python3 avaliar.py v2
-CASOS_FILE=holdout.json RUNS=1 python3 avaliar.py v1_holdout
-CASOS_FILE=holdout.json RUNS=1 python3 avaliar.py v2_holdout
+CASOS_FILE=holdout.json python3 avaliar.py v1_holdout
+CASOS_FILE=holdout.json python3 avaliar.py v2_holdout
 python3 caos.py
 ```
 

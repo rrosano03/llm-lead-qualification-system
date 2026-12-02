@@ -33,4 +33,4 @@ The capstone dropped the backup model, technical retries and the LLM scoring sta
 - A multi-stage pipeline with propagation analysis: which stage did an error start in, and did the code contain it?
 - Separate first-attempt and end-to-end metrics, which exposed the 24 hidden repairs in v1.
 - Fault-injection testing of validators and fallbacks, which found a real bug.
-- A holdout set, which exposed partial overfitting in v2.
+- A holdout set, which revealed generalization limitations in v2.
