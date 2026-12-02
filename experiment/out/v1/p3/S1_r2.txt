@@ -1,0 +1,14 @@
+{
+  "acao_principal": "Ligar para o diretor comercial da Rede Fortes dentro da primeira hora útil, confirmar a necessidade de automatizar o atendimento no WhatsApp e agendar uma reunião curta para discutir a proposta, já que o orçamento está aprovado e o prazo de decisão é de até 30 dias.",
+  "canal": "Ligação telefônica, com mensagem de WhatsApp logo em seguida caso a ligação não seja atendida.",
+  "mensagem_abertura": "Olá, tudo bem? Aqui é [seu nome], da [sua empresa]. Vi que a Rede Fortes está buscando automatizar o atendimento no WhatsApp e, como o orçamento já está aprovado e a decisão deve sair em até 30 dias, queria entender rapidamente o cenário de vocês para montar uma proposta alinhada. Você teria 15 minutos nesta semana para uma conversa?",
+  "perguntas_qualificacao": [
+    "Qual é o volume aproximado de mensagens e atendimentos por dia no WhatsApp hoje?",
+    "Quais são as principais dores no atendimento atual, como tempo de resposta, perda de leads ou sobrecarga da equipe?",
+    "Quais sistemas o atendimento usa hoje, como CRM, ERP ou plataforma de chat, e precisam ser integrados?",
+    "Quem mais participa da decisão além de você, e qual é o processo de aprovação até a assinatura?",
+    "Qual é o prazo desejado para a operação entrar no ar e existe alguma data crítica que precisamos respeitar?",
+    "Vocês já testaram alguma solução de automação antes e, se sim, o que não funcionou?"
+  ],
+  "resumo_para_vendedor": "Lead P1, temperatura quente, score 10 de 10. Diretor comercial e decisor da Rede Fortes, com necessidade clara de automatizar o atendimento no WhatsApp, pedido já em fase de proposta, orçamento aprovado e prazo de até 30 dias. O nome do contato não foi informado, então a primeira ligação deve confirmar o nome completo e o cargo. Como o lead está na rota P1, o primeiro contato precisa acontecer em até 1 hora útil, e o foco do closer deve ser fechar uma reunião para apresentar a proposta, sem perder tempo com qualificação extensa por telefone."
+}

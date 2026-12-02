@@ -1,0 +1,1 @@
+{"temperatura": "frio", "confianca": 0.3, "justificativa": "A mensagem e apenas um emoji de joinha, sem pedido, sem necessidade, sem orcamento e sem prazo. O perfil extraido esta vazio, com decisor desconhecido e nenhum sinal de intencao de compra. O joinha indica apenas concordancia ou recebimento, o que nao basta para classificar como morno."}

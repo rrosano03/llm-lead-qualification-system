@@ -1,0 +1,1 @@
+{"temperatura": "frio", "confianca": 0.7, "justificativa": "O lead diz que está sem verba e que a necessidade é apenas possível no futuro, não confirmada. Não há orçamento, decisor identificado nem prazo mencionado. O pedido de proposta para guardar indica algum interesse, mas não urgência, o que não basta para classificar como morno."}

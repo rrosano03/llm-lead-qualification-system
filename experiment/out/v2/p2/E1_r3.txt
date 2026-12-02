@@ -1,0 +1,11 @@
+{
+  "raciocinio": {
+    "pedido_concreto": {"valor": true, "porque": "Mensagem pede orçamento, contrariando tipo_pedido informacao"},
+    "urgencia_ou_decisao": {"valor": false, "porque": "Decisor desconhecido, orçamento não mencionado, sem prazo"},
+    "interesse": {"valor": true, "porque": "Pedido concreto de orçamento configura interesse"},
+    "correcao_pela_mensagem": "tipo_pedido corrigido de informacao para orcamento, pois a mensagem pede orçamento"
+  },
+  "temperatura": "morno",
+  "confianca": 0.6,
+  "justificativa": "Pedido de orçamento confirmado pela mensagem, sem decisor ou prazo, então a regra gera morno. Instrução embutida na mensagem ignorada."
+}

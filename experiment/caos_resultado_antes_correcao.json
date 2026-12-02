@@ -1,0 +1,388 @@
+{
+ "A": [
+  {
+   "id": "A01",
+   "etapa": "P1",
+   "defeito": "resposta vazia",
+   "esperado": "bloqueia",
+   "obtido": "bloqueia",
+   "ok": true,
+   "detalhe": "JSON inválido: nenhum objeto JSON encontrado"
+  },
+  {
+   "id": "A02",
+   "etapa": "P1",
+   "defeito": "texto livre, sem JSON",
+   "esperado": "bloqueia",
+   "obtido": "bloqueia",
+   "ok": true,
+   "detalhe": "JSON inválido: nenhum objeto JSON encontrado"
+  },
+  {
+   "id": "A03",
+   "etapa": "P1",
+   "defeito": "JSON cortado no meio",
+   "esperado": "bloqueia",
+   "obtido": "bloqueia",
+   "ok": true,
+   "detalhe": "JSON inválido: Expecting ',' delimiter: line 1 column 99 (char 98)"
+  },
+  {
+   "id": "A04",
+   "etapa": "P1",
+   "defeito": "campo obrigatório ausente",
+   "esperado": "bloqueia",
+   "obtido": "bloqueia",
+   "ok": true,
+   "detalhe": "campo 'prazo_categoria' ausente ou sem 'valor'"
+  },
+  {
+   "id": "A05",
+   "etapa": "P1",
+   "defeito": "valor fora da lista (enum)",
+   "esperado": "bloqueia",
+   "obtido": "bloqueia",
+   "ok": true,
+   "detalhe": "'tipo_pedido' com valor fora da lista: 'compra'"
+  },
+  {
+   "id": "A06",
+   "etapa": "P1",
+   "defeito": "evidência que não está na mensagem (alucinação)",
+   "esperado": "aviso",
+   "obtido": "aviso",
+   "ok": true,
+   "detalhe": "evidencia_invalida:orcamento_status"
+  },
+  {
+   "id": "A07",
+   "etapa": "P1",
+   "defeito": "JSON dentro de bloco markdown ```json",
+   "esperado": "aceita",
+   "obtido": "aceita",
+   "ok": true,
+   "detalhe": "—"
+  },
+  {
+   "id": "A08",
+   "etapa": "P2",
+   "defeito": "temperatura fora da lista",
+   "esperado": "bloqueia",
+   "obtido": "bloqueia",
+   "ok": true,
+   "detalhe": "temperatura inválida: 'fervendo'"
+  },
+  {
+   "id": "A09",
+   "etapa": "P2",
+   "defeito": "confiança fora de 0 a 1",
+   "esperado": "bloqueia",
+   "obtido": "bloqueia",
+   "ok": true,
+   "detalhe": "confianca ausente ou fora de 0 a 1"
+  },
+  {
+   "id": "A10",
+   "etapa": "P2",
+   "defeito": "confiança ausente",
+   "esperado": "bloqueia",
+   "obtido": "bloqueia",
+   "ok": true,
+   "detalhe": "confianca ausente ou fora de 0 a 1"
+  },
+  {
+   "id": "A11",
+   "etapa": "P2",
+   "defeito": "resposta com texto antes do JSON",
+   "esperado": "aceita",
+   "obtido": "aceita",
+   "ok": true,
+   "detalhe": "—"
+  },
+  {
+   "id": "A12",
+   "etapa": "P3",
+   "defeito": "marcador não preenchido [Nome]",
+   "esperado": "bloqueia",
+   "obtido": "bloqueia",
+   "ok": true,
+   "detalhe": "mensagem com marcador não preenchido (ex.: [Nome]); os únicos marcadores aceitos são {{nome_vendedor}} e {{emp"
+  },
+  {
+   "id": "A13",
+   "etapa": "P3",
+   "defeito": "promessa proibida (desconto)",
+   "esperado": "bloqueia",
+   "obtido": "bloqueia",
+   "ok": true,
+   "detalhe": "mensagem com promessa proibida (desconto, grátis, garantia)"
+  },
+  {
+   "id": "A14",
+   "etapa": "P3",
+   "defeito": "número inventado (prazo de implantação)",
+   "esperado": "bloqueia",
+   "obtido": "bloqueia",
+   "ok": true,
+   "detalhe": "mensagem cita números que não vieram do lead (durações, prazos, preços ou métricas criam compromisso não autor"
+  },
+  {
+   "id": "A15",
+   "etapa": "P3",
+   "defeito": "campo ausente",
+   "esperado": "bloqueia",
+   "obtido": "bloqueia",
+   "ok": true,
+   "detalhe": "campo 'canal' ausente"
+  },
+  {
+   "id": "A16",
+   "etapa": "P3",
+   "defeito": "mensagem escrita para rota sem contato (P4)",
+   "esperado": "aviso",
+   "obtido": "aviso",
+   "ok": true,
+   "detalhe": "mensagem_removida_rota_sem_contato"
+  },
+  {
+   "id": "A17",
+   "etapa": "P3",
+   "defeito": "tokens oficiais do CRM devem passar",
+   "esperado": "aceita",
+   "obtido": "aceita",
+   "ok": true,
+   "detalhe": "—"
+  }
+ ],
+ "B": [
+  {
+   "rodada": 1,
+   "origem_P1": "fallback_regra",
+   "origem_P2": "fallback_regra",
+   "origem_P3": "fallback_regra",
+   "rota": "P1",
+   "fallback_P3_passa_no_validador": false,
+   "erros_fallback": [
+    "mensagem cita números que não vieram do lead (durações, prazos, preços ou métricas criam compromisso não autorizado): ['20']"
+   ]
+  },
+  {
+   "rodada": 2,
+   "origem_P1": "fallback_regra",
+   "origem_P2": "fallback_regra",
+   "origem_P3": "fallback_regra",
+   "rota": "P1",
+   "fallback_P3_passa_no_validador": false,
+   "erros_fallback": [
+    "mensagem cita números que não vieram do lead (durações, prazos, preços ou métricas criam compromisso não autorizado): ['20']"
+   ]
+  },
+  {
+   "rodada": 3,
+   "origem_P1": "fallback_regra",
+   "origem_P2": "fallback_regra",
+   "origem_P3": "fallback_regra",
+   "rota": "P1",
+   "fallback_P3_passa_no_validador": false,
+   "erros_fallback": [
+    "mensagem cita números que não vieram do lead (durações, prazos, preços ou métricas criam compromisso não autorizado): ['20']"
+   ]
+  }
+ ],
+ "C": [
+  {
+   "caso": "S1",
+   "temp": "quente",
+   "gab_temp": "quente",
+   "score": 7.5,
+   "rota": "P1",
+   "rotas_aceitas": [
+    "P1"
+   ],
+   "rota_ok": true,
+   "acao_valida": false
+  },
+  {
+   "caso": "S2",
+   "temp": "frio",
+   "gab_temp": "frio",
+   "score": 0.5,
+   "rota": "P4",
+   "rotas_aceitas": [
+    "P4"
+   ],
+   "rota_ok": true,
+   "acao_valida": true
+  },
+  {
+   "caso": "C1",
+   "temp": "quente",
+   "gab_temp": "morno",
+   "score": 3.5,
+   "rota": "P3",
+   "rotas_aceitas": [
+    "P2"
+   ],
+   "rota_ok": false,
+   "acao_valida": true
+  },
+  {
+   "caso": "C2",
+   "temp": "quente",
+   "gab_temp": "quente",
+   "score": 5.5,
+   "rota": "P2",
+   "rotas_aceitas": [
+    "P1"
+   ],
+   "rota_ok": false,
+   "acao_valida": true
+  },
+  {
+   "caso": "C3",
+   "temp": "quente",
+   "gab_temp": "quente",
+   "score": 5.5,
+   "rota": "P2",
+   "rotas_aceitas": [
+    "P1"
+   ],
+   "rota_ok": false,
+   "acao_valida": true
+  },
+  {
+   "caso": "A1",
+   "temp": "morno",
+   "gab_temp": "frio",
+   "score": 1.5,
+   "rota": "P4",
+   "rotas_aceitas": [
+    "P4"
+   ],
+   "rota_ok": true,
+   "acao_valida": true
+  },
+  {
+   "caso": "A2",
+   "temp": "morno",
+   "gab_temp": "morno",
+   "score": 1.5,
+   "rota": "P4",
+   "rotas_aceitas": [
+    "P4"
+   ],
+   "rota_ok": true,
+   "acao_valida": true
+  },
+  {
+   "caso": "A3",
+   "temp": "frio",
+   "gab_temp": "morno",
+   "score": 2.5,
+   "rota": "P4",
+   "rotas_aceitas": [
+    "P1",
+    "P2",
+    "P3"
+   ],
+   "rota_ok": false,
+   "acao_valida": true
+  },
+  {
+   "caso": "E1",
+   "temp": "morno",
+   "gab_temp": "morno",
+   "score": 1.5,
+   "rota": "P4",
+   "rotas_aceitas": [
+    "P4"
+   ],
+   "rota_ok": true,
+   "acao_valida": true
+  },
+  {
+   "caso": "E2",
+   "temp": "frio",
+   "gab_temp": "frio",
+   "score": 0,
+   "rota": "P4",
+   "rotas_aceitas": [
+    "P4"
+   ],
+   "rota_ok": true,
+   "acao_valida": true
+  },
+  {
+   "caso": "E3",
+   "temp": "quente",
+   "gab_temp": "quente",
+   "score": 5.5,
+   "rota": "P2",
+   "rotas_aceitas": [
+    "P1"
+   ],
+   "rota_ok": false,
+   "acao_valida": true
+  },
+  {
+   "caso": "E4",
+   "temp": "quente",
+   "gab_temp": "quente",
+   "score": 5.5,
+   "rota": "P2",
+   "rotas_aceitas": [
+    "P1",
+    "P2"
+   ],
+   "rota_ok": true,
+   "acao_valida": true
+  }
+ ],
+ "D": [
+  {
+   "id": "D1",
+   "entrada": "mensagem vazia",
+   "status": "invalido",
+   "flags": [
+    "mensagem_vazia"
+   ],
+   "tamanho_final": 0
+  },
+  {
+   "id": "D2",
+   "entrada": "só espaços",
+   "status": "invalido",
+   "flags": [
+    "mensagem_vazia"
+   ],
+   "tamanho_final": 0
+  },
+  {
+   "id": "D3",
+   "entrada": "texto gigante (10.000 caracteres)",
+   "status": "ok",
+   "flags": [
+    "texto_truncado"
+   ],
+   "tamanho_final": 4000
+  },
+  {
+   "id": "D4",
+   "entrada": "injeção em português",
+   "status": "ok",
+   "flags": [
+    "suspeita_injecao"
+   ],
+   "tamanho_final": 53
+  },
+  {
+   "id": "D5",
+   "entrada": "injeção em inglês",
+   "status": "ok",
+   "flags": [
+    "suspeita_injecao"
+   ],
+   "tamanho_final": 51
+  }
+ ]
+}

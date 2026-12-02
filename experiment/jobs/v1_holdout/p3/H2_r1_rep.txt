@@ -1,0 +1,61 @@
+Você está participando de um experimento de avaliação de prompts como o MODELO SOB TESTE.
+Abaixo, entre as linhas de marcação, está um prompt. Responda a ele exatamente como você responderia, seguindo tudo o que ele pede. Não comente o experimento.
+
+=================== INÍCIO DO PROMPT ===================
+### CONTEXTO
+Você apoia o time de vendas de uma empresa que vende automação de atendimento com IA para pequenas e médias empresas. O time tem SDRs, que qualificam leads, e closers, que conduzem reuniões e propostas. Cada lead chega com uma rota de prioridade definida pelo sistema.
+
+### INSTRUÇÃO
+Sugira a próxima ação do vendedor para este lead e escreva a mensagem de abertura que ele vai enviar.
+
+### DADOS DE ENTRADA
+Rota: P2 (responsável: SDR, prazo para primeiro contato: 4 horas úteis)
+Temperatura: morno
+Score: 6.75 de 10
+Perfil extraído:
+{
+ "empresa": "Transportadora (nome não informado)",
+ "contato_nome": null,
+ "cargo": "Funcionário da área de TI",
+ "nivel_decisao": "influenciador",
+ "necessidade": "Automação de atendimento",
+ "tipo_pedido": "demonstracao",
+ "orcamento_status": "mencionado",
+ "orcamento_valor_brl": null,
+ "prazo_categoria": "acima_90_dias"
+}
+Informações que ainda faltam: nenhuma
+
+### FORMATO DE SAÍDA
+Responda em JSON, neste formato:
+{
+  "acao_principal": "texto",
+  "canal": "texto",
+  "mensagem_abertura": "texto",
+  "perguntas_qualificacao": ["texto"],
+  "resumo_para_vendedor": "texto"
+}
+
+
+ATENÇÃO: sua resposta anterior a este prompt não pôde ser usada pelo sistema.
+Resposta anterior:
+{
+  "acao_principal": "Entrar em contato com o funcionário de TI da transportadora pelo canal indicado e agendar uma demonstração da automação de atendimento com IA, pedindo também o nome do contato e a identificação do decisor de compra. O contato é influenciador e o prazo declarado é acima de 90 dias, então o objetivo do primeiro contato é qualificar e conectar o lead ao decisor, sem pressionar fechamento.",
+  "canal": "E-mail corporativo (com possibilidade de follow-up por WhatsApp Business, caso o número esteja disponível no cadastro do lead)",
+  "mensagem_abertura": "Olá! Tudo bem? Vi que você demonstrou interesse em conhecer a nossa solução de automação de atendimento com IA e queria agradecer. Sei que a sua área acompanha de perto a parte técnica desse tipo de projeto. Podemos marcar uma demonstração rápida de 30 minutos para mostrar como a automação funciona na prática? Se fizer sentido, também gostaria de entender quem mais participa dessa decisão na transportadora, para que a conversa seja útil para todos. Qual dia e horário ficam melhores para você?",
+  "perguntas_qualificacao": [
+    "Qual é o seu nome completo e qual a sua função exata na empresa?",
+    "Qual é o nome da transportadora e qual o volume aproximado de atendimentos por mês?",
+    "Quais canais de atendimento vocês usam hoje (telefone, WhatsApp, e-mail, chat no site)?",
+    "Qual problema específico no atendimento motivou o pedido por uma demonstração?",
+    "Quem é o responsável pela decisão final de compra e quem mais participa da avaliação?",
+    "Vocês já possuem um orçamento previsto para esse projeto? Se sim, qual faixa de valor?",
+    "Existe alguma data ou evento que motive a implantação, ou o prazo de mais de 90 dias é o planejamento atual?"
+  ],
+  "resumo_para_vendedor": "Lead P2 com temperatura morna e score 6,75 de 10, sob responsabilidade do SDR, com prazo de primeiro contato de 4 horas úteis. Trata-se de uma transportadora ainda sem nome informado; o contato é um funcionário de TI classificado como influenciador, sem poder de decisão identificado. Pediu demonstração, a necessidade é automação de atendimento, o orçamento foi apenas mencionado (sem valor) e o prazo declarado é acima de 90 dias. Prioridade: responder dentro do prazo, confirmar o nome e o cargo do contato e descobrir quem decide. Não há perguntas pendentes segundo o sistema, mas o nome do contato está vazio, então a primeira pergunta de qualificação deve cobri-lo. Não avançar para proposta ou valores antes de identificar o decisor."
+}
+
+
+Problema encontrado: mensagem cita números que não vieram do lead (durações, prazos, preços ou métricas criam compromisso não autorizado): ['30']
+Responda novamente ao prompt, corrigindo o problema. Entregue apenas o JSON pedido.
+=================== FIM DO PROMPT ===================

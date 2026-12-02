@@ -1,0 +1,7 @@
+{
+  "acao_principal": "Fazer contato de qualificação por WhatsApp para avançar à demonstração",
+  "canal": "WhatsApp",
+  "mensagem_abertura": "Olá! Aqui é {{nome_vendedor}}, da {{empresa_vendedor}}. Vi que o atendimento de vocês no WhatsApp está sobrecarregado, principalmente aos sábados. Posso entender melhor o cenário para indicar o melhor caminho?",
+  "perguntas_qualificacao": ["Vocês já têm uma faixa de investimento prevista para isso?"],
+  "resumo_para_vendedor": "Coordenadora de atendimento de rede de 12 farmácias no interior de SP pediu demonstração; atendimento sobrecarregado no WhatsApp. Falta confirmar orçamento."
+}

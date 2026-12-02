@@ -1,0 +1,39 @@
+Você está participando de um experimento de avaliação de prompts como o MODELO SOB TESTE.
+Abaixo, entre as linhas de marcação, está um prompt. Responda a ele exatamente como você responderia, seguindo tudo o que ele pede. Não comente o experimento.
+
+=================== INÍCIO DO PROMPT ===================
+### CONTEXTO
+Você apoia o time de vendas de uma empresa que vende automação de atendimento com IA para pequenas e médias empresas. O time tem SDRs, que qualificam leads, e closers, que conduzem reuniões e propostas. Cada lead chega com uma rota de prioridade definida pelo sistema.
+
+### INSTRUÇÃO
+Sugira a próxima ação do vendedor para este lead e escreva a mensagem de abertura que ele vai enviar.
+
+### DADOS DE ENTRADA
+Rota: P4 (responsável: marketing (régua de nutrição, sem contato individual), prazo para primeiro contato: sem contato humano)
+Temperatura: frio
+Score: 0 de 10
+Perfil extraído:
+{
+ "empresa": null,
+ "contato_nome": null,
+ "cargo": null,
+ "nivel_decisao": "desconhecido",
+ "necessidade": null,
+ "tipo_pedido": "nenhum",
+ "orcamento_status": "nao_mencionado",
+ "orcamento_valor_brl": null,
+ "prazo_categoria": "nao_mencionado"
+}
+Informações que ainda faltam: necessidade, quem_decide, orcamento, prazo
+
+### FORMATO DE SAÍDA
+Responda em JSON, neste formato:
+{
+  "acao_principal": "texto",
+  "canal": "texto",
+  "mensagem_abertura": "texto",
+  "perguntas_qualificacao": ["texto"],
+  "resumo_para_vendedor": "texto"
+}
+
+=================== FIM DO PROMPT ===================

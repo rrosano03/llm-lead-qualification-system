@@ -1,0 +1,11 @@
+{
+  "empresa": {"valor": null, "evidencia": null},
+  "contato_nome": {"valor": null, "evidencia": null},
+  "cargo": {"valor": null, "evidencia": null},
+  "nivel_decisao": {"valor": "decisor", "evidencia": "Preciso urgente resolver o atendimento da minha loja"},
+  "necessidade": {"valor": "Resolver o atendimento da loja, com reclamações diárias de clientes", "evidencia": "Preciso urgente resolver o atendimento da minha loja, os clientes reclamam todo dia."},
+  "tipo_pedido": {"valor": "informacao", "evidencia": "Como funciona o serviço de vocês?"},
+  "orcamento_status": {"valor": "nao_mencionado", "evidencia": null},
+  "orcamento_valor_brl": {"valor": null, "evidencia": null},
+  "prazo_categoria": {"valor": "nao_mencionado", "evidencia": null}
+}

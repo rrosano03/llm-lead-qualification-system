@@ -1,0 +1,1 @@
+{"temperatura": "quente", "confianca": 0.93, "justificativa": "Orçamento já aprovado pelo CFO, pedido de proposta com prazo de sexta-feira, pedido de call para amanhã e necessidade clara (automação de atendimento) em empresa de 500 funcionários. Falta apenas o nome do contato e o cargo, o que não impede a classificação."}

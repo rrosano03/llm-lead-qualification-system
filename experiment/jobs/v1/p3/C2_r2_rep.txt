@@ -1,0 +1,60 @@
+Você está participando de um experimento de avaliação de prompts como o MODELO SOB TESTE.
+Abaixo, entre as linhas de marcação, está um prompt. Responda a ele exatamente como você responderia, seguindo tudo o que ele pede. Não comente o experimento.
+
+=================== INÍCIO DO PROMPT ===================
+### CONTEXTO
+Você apoia o time de vendas de uma empresa que vende automação de atendimento com IA para pequenas e médias empresas. O time tem SDRs, que qualificam leads, e closers, que conduzem reuniões e propostas. Cada lead chega com uma rota de prioridade definida pelo sistema.
+
+### INSTRUÇÃO
+Sugira a próxima ação do vendedor para este lead e escreva a mensagem de abertura que ele vai enviar.
+
+### DADOS DE ENTRADA
+Rota: P1 (responsável: closer, prazo para primeiro contato: 1 hora útil)
+Temperatura: quente
+Score: 8.0 de 10
+Perfil extraído:
+{
+ "empresa": "Auto Peças Ricardo & Filhos",
+ "contato_nome": "Ricardo",
+ "cargo": "Dono",
+ "nivel_decisao": "decisor",
+ "necessidade": "Substituir o chatbot atual, que cai quase toda semana e já causou perda de vendas",
+ "tipo_pedido": "reuniao",
+ "orcamento_status": "nao_mencionado",
+ "orcamento_valor_brl": null,
+ "prazo_categoria": "ate_30_dias"
+}
+Informações que ainda faltam: orcamento
+
+### FORMATO DE SAÍDA
+Responda em JSON, neste formato:
+{
+  "acao_principal": "texto",
+  "canal": "texto",
+  "mensagem_abertura": "texto",
+  "perguntas_qualificacao": ["texto"],
+  "resumo_para_vendedor": "texto"
+}
+
+
+ATENÇÃO: sua resposta anterior a este prompt não pôde ser usada pelo sistema.
+Resposta anterior:
+{
+  "acao_principal": "Ligar para o Ricardo (decisor) em até 1 hora útil para se apresentar e propor uma reunião curta nos próximos dias, focada em como substituir o chatbot que cai toda semana. Enviar logo em seguida uma mensagem de confirmação com horários disponíveis e levantar o orçamento durante a conversa, já que ainda não foi mencionado.",
+  "canal": "WhatsApp, com ligação telefônica em seguida caso ele não responda em poucos minutos",
+  "mensagem_abertura": "Olá, Ricardo! Tudo bem? Aqui é [nome do closer], da [empresa]. Vi que a Auto Peças Ricardo & Filhos está buscando substituir o chatbot de atendimento, e sei o quanto quedas dele podem custar em vendas. Posso te mostrar em 20 minutos como a nossa automação de atendimento com IA resolve isso sem depender de uma estrutura que cai? Qual o melhor horário para você esta semana?",
+  "perguntas_qualificacao": [
+    "Qual é a faixa de investimento que vocês têm em mente para essa substituição?",
+    "Hoje, quantos atendimentos por dia o chatbot cobre e por quais canais (WhatsApp, site, telefone)?",
+    "Além de você, há mais alguém que participa da decisão ou da aprovação de compra?",
+    "Quanto tempo a instalação atual parada custou em vendas, aproximadamente, nas últimas quedas?",
+    "Qual é o prazo ideal para ter a nova solução funcionando?",
+    "Que sistemas o atendimento precisa acessar, como estoque, catálogo ou CRM?"
+  ],
+  "resumo_para_vendedor": "Lead quente, score 8.0/10, rota P1 com prazo de 1 hora útil para o primeiro contato. Ricardo é o dono e decisor, pediu reunião e quer resolver um problema concreto: o chatbot atual cai quase toda semana e já causou perda de vendas. Prazo de decisão em até 30 dias. O orçamento não foi mencionado e é a principal informação faltante, então deve ser levantado logo na primeira conversa, sem pressionar. Usar a dor da queda e da perda de vendas como ponto de partida e tratar a reunião como diagnóstico rápido."
+}
+
+
+Problema encontrado: mensagem com marcador não preenchido (ex.: [Nome]); os únicos marcadores aceitos são {{nome_vendedor}} e {{empresa_vendedor}}; mensagem cita números que não vieram do lead (durações, prazos, preços ou métricas criam compromisso não autorizado): ['20']
+Responda novamente ao prompt, corrigindo o problema. Entregue apenas o JSON pedido.
+=================== FIM DO PROMPT ===================

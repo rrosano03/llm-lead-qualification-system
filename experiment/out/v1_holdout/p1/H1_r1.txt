@@ -1,0 +1,11 @@
+{
+  "empresa": {"valor": "Padaria Pão Dourado", "evidencia": "sou a Juliana, sócia da Padaria Pão Dourado (3 lojas)"},
+  "contato_nome": {"valor": "Juliana", "evidencia": "sou a Juliana"},
+  "cargo": {"valor": "sócia", "evidencia": "sócia da Padaria Pão Dourado"},
+  "nivel_decisao": {"valor": "decisor", "evidencia": "sócia da Padaria Pão Dourado (3 lojas)"},
+  "necessidade": {"valor": "Chatbot para receber encomendas pelo WhatsApp", "evidencia": "Queremos um chatbot para receber encomendas pelo WhatsApp"},
+  "tipo_pedido": {"valor": "proposta", "evidencia": "Conseguem me mandar uma proposta até sexta?"},
+  "orcamento_status": {"valor": "aprovado", "evidencia": "Temos R$ 2 mil por mês reservados para isso"},
+  "orcamento_valor_brl": {"valor": 2000, "evidencia": "Temos R$ 2 mil por mês reservados para isso"},
+  "prazo_categoria": {"valor": "ate_30_dias", "evidencia": "Quero começar ainda em dezembro."}
+}

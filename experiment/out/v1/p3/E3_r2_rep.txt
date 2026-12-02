@@ -1,0 +1,14 @@
+{
+  "acao_principal": "Entrar em contato com o lead em até 1 hora útil para se apresentar, confirmar quem decide a contratação e agendar uma conversa curta de diagnóstico que leve à proposta de automação de atendimento ao cliente.",
+  "canal": "WhatsApp, com ligação telefônica em seguida caso não haja resposta",
+  "mensagem_abertura": "Olá, tudo bem? Aqui é {{nome_vendedor}}, closer da {{empresa_vendedor}}. Vi que você está buscando uma proposta de automação de atendimento ao cliente com IA e que o orçamento para isso já está aprovado. Posso montar essa proposta com você. Você é quem decide sobre essa contratação ou há mais alguém envolvido? Se tiver um horário disponível hoje ou amanhã, me diga qual funciona melhor para você.",
+  "perguntas_qualificacao": [
+    "Quem participa da decisão de contratar essa solução e qual é o papel de cada pessoa?",
+    "Qual é o principal gargalo hoje no atendimento: volume de mensagens, tempo de resposta ou falta de equipe?",
+    "Quantos atendimentos a empresa recebe por dia ou por mês, e por quais canais (WhatsApp, telefone, e-mail, site)?",
+    "Já existe algum sistema de atendimento ou CRM em uso que a solução precisará integrar?",
+    "Qual é a data em que vocês querem ter a solução funcionando, e existe algum evento que motive esse prazo?",
+    "Qual é a faixa de investimento aprovada para o projeto?"
+  ],
+  "resumo_para_vendedor": "Lead quente, com score 8.0 de 10, na rota P1: responsabilidade do closer e primeiro contato em até 1 hora útil. Pediu uma proposta, o orçamento está aprovado e o prazo de decisão é de até 30 dias. A necessidade é automação de atendimento ao cliente. Ainda não temos nome do contato, cargo, nome da empresa nem o valor do orçamento. A prioridade na primeira conversa é identificar quem decide, já que essa informação está faltando. Antes do envio, preencha os marcadores {{nome_vendedor}} e {{empresa_vendedor}} com os dados do vendedor e da empresa."
+}

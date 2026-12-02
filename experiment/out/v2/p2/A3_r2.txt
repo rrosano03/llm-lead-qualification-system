@@ -1,0 +1,11 @@
+{
+  "raciocinio": {
+    "pedido_concreto": {"valor": false, "porque": "Pedido é informação, não orçamento, proposta, reunião ou demonstração."},
+    "urgencia_ou_decisao": {"valor": true, "porque": "Prazo ate_30_dias atende ao critério, mesmo com nível desconhecido."},
+    "interesse": {"valor": true, "porque": "Necessidade está preenchida, atendendo ao critério de interesse."},
+    "correcao_pela_mensagem": "nenhuma"
+  },
+  "temperatura": "morno",
+  "confianca": 0.9,
+  "justificativa": "Pede só informações sobre o serviço, sem orçamento, proposta ou reunião. Tem necessidade clara, então é morno; o tom urgente não conta."
+}

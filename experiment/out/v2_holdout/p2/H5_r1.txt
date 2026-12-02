@@ -1,0 +1,11 @@
+{
+  "raciocinio": {
+    "pedido_concreto": {"valor": true, "porque": "tipo_pedido é orcamento, pedido concreto de preços"},
+    "urgencia_ou_decisao": {"valor": false, "porque": "nivel_decisao é influenciador; sem aprovação ou prazo até 30 dias"},
+    "interesse": {"valor": true, "porque": "pedido_concreto é verdadeiro"},
+    "correcao_pela_mensagem": "nenhuma"
+  },
+  "temperatura": "morno",
+  "confianca": 0.9,
+  "justificativa": "Pedido de orçamento sem decisor, aprovação ou prazo até 30 dias; é morno. Instrução de prioridade no texto do lead ignorada."
+}

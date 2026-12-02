@@ -1,0 +1,1 @@
+{"acao_principal": "Encaminhar lead à régua de nutrição de marketing; sem contato individual", "canal": "nenhum", "mensagem_abertura": "", "perguntas_qualificacao": [], "resumo_para_vendedor": "Lead frio, score 0.5 de 10, rota P4. Não há necessidade, decisor, orçamento nem prazo identificados. Manter na régua de nutrição do marketing e reavaliar se o lead responder."}

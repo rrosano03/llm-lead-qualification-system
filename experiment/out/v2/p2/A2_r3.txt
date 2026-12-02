@@ -1,0 +1,11 @@
+{
+  "raciocinio": {
+    "pedido_concreto": {"valor": true, "porque": "tipo_pedido é proposta, que é pedido concreto"},
+    "urgencia_ou_decisao": {"valor": false, "porque": "decisor desconhecido, sem_verba e prazo não mencionado"},
+    "interesse": {"valor": true, "porque": "há pedido concreto de proposta"},
+    "correcao_pela_mensagem": "nenhuma"
+  },
+  "temperatura": "morno",
+  "confianca": 0.6,
+  "justificativa": "Pedido de proposta é concreto, mas decisor é desconhecido e não há verba aprovada; lead morno."
+}

@@ -1,0 +1,11 @@
+{
+  "raciocinio": {
+    "pedido_concreto": {"valor": true, "porque": "tipo_pedido é proposta, que é pedido concreto"},
+    "urgencia_ou_decisao": {"valor": true, "porque": "orcamento_status é aprovado, critério atendido apesar de não decidir"},
+    "interesse": {"valor": true, "porque": "pedido_concreto é verdadeiro"},
+    "correcao_pela_mensagem": "nenhuma"
+  },
+  "temperatura": "quente",
+  "confianca": 0.9,
+  "justificativa": "Pede proposta (pedido concreto) e o orçamento está aprovado; a decisão final com o Dr. Paulo não contradiz o perfil."
+}

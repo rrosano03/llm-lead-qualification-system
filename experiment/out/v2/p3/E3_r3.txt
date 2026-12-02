@@ -1,0 +1,7 @@
+{
+  "acao_principal": "Agendar reunião ou ligação para avançar até a proposta",
+  "canal": "telefone",
+  "mensagem_abertura": "Olá! Aqui é {{nome_vendedor}}, da {{empresa_vendedor}}. Vi o seu pedido de proposta para automação de atendimento ao cliente e quero entender melhor o cenário. Podemos agendar uma reunião rápida para avançarmos até a proposta?",
+  "perguntas_qualificacao": ["Quem participa da decisão final sobre a contratação?"],
+  "resumo_para_vendedor": "Lead quente com pedido de proposta para automação de atendimento ao cliente; orçamento aprovado e prazo até 30 dias. Falta confirmar quem decide. Primeiro contato deve ser feito pelo closer com urgência."
+}

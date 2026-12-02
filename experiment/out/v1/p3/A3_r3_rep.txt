@@ -1,0 +1,13 @@
+{
+  "acao_principal": "Fazer o primeiro contato dentro das 4 horas úteis do prazo P2, apresentando a automação de atendimento como resposta ao problema de reclamações diárias na loja, e conduzir a qualificação para levantar orçamento e prazo.",
+  "canal": "WhatsApp (primeiro contato curto e direto, com possibilidade de telefonema em seguida caso não haja resposta em 1 dia útil)",
+  "mensagem_abertura": "Olá, tudo bem? Aqui é {{nome_vendedor}}, da {{empresa_vendedor}}. Vi que você comentou sobre a dificuldade de resolver o atendimento da loja, com clientes reclamando todos os dias. Trabalhamos com automação de atendimento com IA para pequenos e médios negócios, justamente para reduzir essas filas e respostas atrasadas. Posso te fazer duas perguntas rápidas para entender se faz sentido para a sua operação?",
+  "perguntas_qualificacao": [
+    "Mais ou menos quanto a sua loja recebe de contatos por dia, e por quais canais (WhatsApp, telefone, redes sociais, e-mail)?",
+    "Hoje, quem responde esses atendimentos e onde as reclamações mais se concentram (demora na resposta, falta de informação, pedidos ou trocas)?",
+    "Vocês já têm um prazo em mente para resolver isso, por exemplo, nos próximos 30 ou 60 dias?",
+    "Existe um valor de investimento previsto ou uma faixa que vocês consideram para esse tipo de solução?",
+    "Além de você, quem mais participaria da decisão sobre a contratação?"
+  ],
+  "resumo_para_vendedor": "Lead morno, score 5.0/10, rota P2 (SDR, primeiro contato em até 4 horas úteis). O contato é decisor e o pedido é de informação, com a dor clara: o atendimento da loja está sobrecarregado e clientes reclamam todo dia. Faltam empresa, nome do contato, cargo, orçamento e prazo, então o objetivo do primeiro contato é qualificar esses pontos, sem apresentar proposta ainda. Se o orçamento e o prazo forem confirmados e houver interesse, encaminhar para um closer para reunião. Substituir {{nome_vendedor}} e {{empresa_vendedor}} antes do envio e checar se o nome da loja aparece no perfil antes de personalizar a abertura."
+}

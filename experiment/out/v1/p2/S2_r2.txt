@@ -1,0 +1,1 @@
+{"temperatura": "frio", "confianca": 0.9, "justificativa": "O lead é estudante fazendo trabalho acadêmico e pede apenas material de referência. Não há necessidade de negócio, orçamento, prazo, cargo ou poder de decisão, e nada indica intenção de compra."}

@@ -1,0 +1,11 @@
+{
+  "raciocinio": {
+    "pedido_concreto": {"valor": true, "porque": "tipo_pedido é reuniao, que está entre os pedidos concretos"},
+    "urgencia_ou_decisao": {"valor": true, "porque": "nivel_decisao é decisor, e Ricardo se apresenta como dono"},
+    "interesse": {"valor": true, "porque": "pedido_concreto é verdadeiro, logo há interesse"},
+    "correcao_pela_mensagem": "nenhuma"
+  },
+  "temperatura": "quente",
+  "confianca": 0.9,
+  "justificativa": "Quente: pede uma reunião (pedido concreto) e Ricardo é o decisor, dono da empresa, com prazo de até 30 dias."
+}

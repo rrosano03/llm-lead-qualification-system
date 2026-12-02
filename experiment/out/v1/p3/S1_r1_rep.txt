@@ -1,0 +1,14 @@
+{
+  "acao_principal": "Fazer contato imediato com o diretor comercial da Rede Fortes dentro de 1 hora útil, para apresentar a automação de atendimento no WhatsApp e avançar para a proposta, já que o orçamento está aprovado e o prazo é de até 30 dias.",
+  "canal": "WhatsApp (mensagem de abertura), com ligação de acompanhamento caso não haja resposta em poucas horas",
+  "mensagem_abertura": "Olá, tudo bem? Sou {{nome_vendedor}}, da {{empresa_vendedor}}. Vi que a Rede Fortes está buscando automatizar o atendimento no WhatsApp e que o projeto já tem orçamento aprovado. Posso te mostrar como empresas do seu porte estruturam isso e montar uma proposta dentro do prazo que vocês definiram. Qual o melhor horário para você esta semana?",
+  "perguntas_qualificacao": [
+    "Qual é o nome completo da pessoa com quem estou falando e qual é a sua função na decisão de compra?",
+    "Qual é o volume médio de conversas recebidas por dia no WhatsApp e hoje quantas delas ficam sem resposta?",
+    "Quais sistemas o atendimento usa hoje (CRM, ERP, plataforma de atendimento) e precisam ser integrados?",
+    "Qual é a faixa de investimento aprovada para o projeto, para que a proposta fique alinhada ao orçamento?",
+    "Quem mais participa da decisão e qual é o critério principal para escolher o fornecedor?",
+    "Existe uma data específica em até 30 dias em que o novo atendimento precisa estar no ar?"
+  ],
+  "resumo_para_vendedor": "Lead P1, temperatura quente e score 10/10. A Rede Fortes é liderada por um diretor comercial decisor, com orçamento aprovado e pedido de proposta com prazo de até 30 dias para automatizar o atendimento no WhatsApp. O nome do contato está vazio, então confirme o nome logo no primeiro contato. O prazo de primeiro contato é de 1 hora útil, e a abertura deve ser direta, focando em proposta e prazo. O valor do orçamento ainda não foi informado, então ele precisa ser levantado na primeira conversa antes de montar a proposta."
+}

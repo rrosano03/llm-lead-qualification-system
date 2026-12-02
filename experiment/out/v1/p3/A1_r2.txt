@@ -1,0 +1,12 @@
+{
+  "acao_principal": "Não iniciar contato individual do time de vendas agora. Manter o lead na régua de nutrição do marketing, conforme a rota P4, e reavaliar a qualificação se ele responder ou demonstrar interesse (aumento de score ou pedido de reunião).",
+  "canal": "E-mail automatizado da régua de nutrição (marketing). Sem ligação, WhatsApp ou e-mail individual de SDR ou closer.",
+  "mensagem_abertura": "Olá! Obrigado pelo seu interesse em automação de atendimento com IA. Preparamos um material curto sobre como empresas de pequeno e médio porte organizam o primeiro contato com clientes sem aumentar a equipe. Se fizer sentido para o seu negócio, é só responder este e-mail e contar um pouco sobre a sua operação de atendimento.",
+  "perguntas_qualificacao": [
+    "Qual é a principal necessidade de atendimento que vocês querem resolver hoje?",
+    "Quem participa da decisão de contratar uma solução de automação de atendimento na empresa?",
+    "Existe um orçamento previsto para esse tipo de solução, e em que faixa?",
+    "Qual é o prazo desejado para começar a usar a automação?"
+  ],
+  "resumo_para_vendedor": "Lead frio com score 0.5 de 10 e rota P4, sob responsabilidade do marketing (régua de nutrição, sem contato individual). O perfil está praticamente vazio: empresa, contato, cargo e necessidade não foram informados, o nível de decisão é desconhecido e o tipo de pedido é apenas informação. Faltam necessidade, quem decide, orçamento e prazo. Não há base para ação comercial direta. Recomenda-se deixar o lead seguir a régua automatizada e encaminhá-lo a um SDR somente se houver resposta, aumento de score ou pedido de reunião."
+}

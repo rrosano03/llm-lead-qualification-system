@@ -1,0 +1,1 @@
+{"temperatura": "quente", "confianca": 0.95, "justificativa": "O contato é decisor (diretor comercial), já pediu uma proposta específica para automatizar o atendimento no WhatsApp, tem orçamento aprovado e quer começar ainda este mês (prazo até 30 dias)."}

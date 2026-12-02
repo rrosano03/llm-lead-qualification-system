@@ -1,0 +1,1 @@
+{"temperatura": "frio", "confianca": 0.9, "justificativa": "Lead é estudante fazendo trabalho acadêmico sobre chatbots e pede apenas material de referência. Não há empresa, cargo ou poder de decisão identificados, orçamento não mencionado, prazo não mencionado e o pedido é informativo, sem intenção de compra imediata."}

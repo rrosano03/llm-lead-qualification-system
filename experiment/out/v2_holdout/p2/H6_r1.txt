@@ -1,0 +1,11 @@
+{
+  "raciocinio": {
+    "pedido_concreto": {"valor": true, "porque": "tipo_pedido é reuniao, pedido concreto previsto na regra"},
+    "urgencia_ou_decisao": {"valor": true, "porque": "nivel_decisao é decisor, orçamento aprovado e prazo até 30 dias"},
+    "interesse": {"valor": true, "porque": "pedido_concreto é verdadeiro"},
+    "correcao_pela_mensagem": "nenhuma"
+  },
+  "temperatura": "quente",
+  "confianca": 0.9,
+  "justificativa": "Dono da imobiliária pede reunião, com orçamento aprovado e prazo até 30 dias. Passos 1 e 2 são verdadeiros, então o lead é quente."
+}

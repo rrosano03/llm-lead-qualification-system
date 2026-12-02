@@ -1,0 +1,13 @@
+{
+  "acao_principal": "Manter o lead na régua de nutrição do marketing, conforme a rota P4, sem contato individual por enquanto. O vendedor não deve iniciar contato humano agora. Enquanto isso, o lead deve ser reavaliado se responder a alguma comunicação, se informar empresa, cargo ou prazo, ou se o score subir.",
+  "canal": "Régua de nutrição do marketing (e-mail ou WhatsApp automatizado, conforme a régua já configurada). Se houver resposta do lead, o canal passa a ser o WhatsApp, onde ele já demonstrou interesse em automação de atendimento.",
+  "mensagem_abertura": "Olá! Vi que você tem interesse em automatizar o atendimento da sua empresa pelo WhatsApp. Temos um material curto que mostra como um robô de atendimento com IA funciona para empresas do seu porte. Posso enviar? Se preferir, me conte em uma frase qual é o principal gargalo do atendimento hoje.",
+  "perguntas_qualificacao": [
+    "Qual é o nome da sua empresa e qual é o seu cargo?",
+    "Quem participa da decisão sobre ferramentas de atendimento na sua empresa?",
+    "Hoje, qual é o volume aproximado de mensagens de atendimento por dia?",
+    "Vocês já têm uma data ou um prazo em mente para implantar uma solução?",
+    "Existe um orçamento previsto para esse projeto?"
+  ],
+  "resumo_para_vendedor": "Lead morno com score 2.5 de 10 e rota P4, que pertence ao marketing e não deve receber contato individual agora. Não sabemos empresa, cargo, quem decide, orçamento nem prazo. A necessidade declarada é automação de atendimento com robô no WhatsApp, mas não há pedido formal. Ação recomendada: manter na régua de nutrição e reavaliar se o lead responder ou se novos dados surgirem. Quando houver contato humano autorizado, usar as perguntas de qualificação acima para preencher as lacunas (decisor, orçamento e prazo)."
+}

@@ -1,0 +1,14 @@
+{
+  "acao_principal": "Fazer o primeiro contato de qualificação dentro do prazo de 2 dias úteis, descobrindo quem decide, o prazo e se existe uma dor concreta de atendimento antes de avançar para proposta. Como o lead está frio, sem verba e com necessidade apenas futura, não agendar reunião de closer nesta etapa.",
+  "canal": "WhatsApp, com e-mail como alternativa caso o número não esteja disponível ou o lead não responda em 1 dia útil.",
+  "mensagem_abertura": "Olá, tudo bem? Meu nome é {{nome_vendedor}}, sou do time de SDRs da {{empresa_vendedor}}, e a gente trabalha com automação de atendimento com IA para pequenas e médias empresas. Vi que vocês pediram uma proposta conosco e queria entender um pouco melhor o cenário antes de qualquer coisa. Hoje, como o atendimento de vocês é organizado e onde costuma travar? Se fizer sentido, a gente conversa rapidinho nos próximos dias.",
+  "perguntas_qualificacao": [
+    "Qual é o seu nome e o seu cargo na empresa?",
+    "Quem participa da decisão sobre a contratação de uma solução de atendimento com IA?",
+    "Hoje, como é feito o atendimento aos clientes (canais, volume aproximado e equipe envolvida)?",
+    "Qual problema vocês esperam resolver com a automação e o que acontece se ele continuar sem solução?",
+    "Existe algum prazo ou data-alvo para começar a implantar algo?",
+    "Há um orçamento previsto para esse tipo de projeto, ainda que preliminar, ou ele só começaria a ser planejado mais adiante?"
+  ],
+  "resumo_para_vendedor": "Lead de rota P3, temperatura fria e score 4.0/10, com prazo de primeiro contato de 2 dias úteis sob responsabilidade do SDR. O pedido foi do tipo proposta, mas o orçamento está marcado como sem verba, a necessidade é apenas futura e não detalhada, e não há empresa, contato, cargo, decisor nem prazo identificados. Antes de pensar em proposta ou reunião com closer, é preciso confirmar quem decide, se existe dor real de atendimento e se há algum horizonte de compra. Se as respostas confirmarem um problema concreto e um prazo, o lead pode ser reclassificado; caso contrário, sugiro manter em nutrição leve."
+}

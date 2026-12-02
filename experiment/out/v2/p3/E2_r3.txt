@@ -1,0 +1,7 @@
+{
+  "acao_principal": "Nenhuma ação individual; lead segue na régua de nutrição do marketing",
+  "canal": "nenhum",
+  "mensagem_abertura": "",
+  "perguntas_qualificacao": [],
+  "resumo_para_vendedor": "Lead frio, score 0, sem empresa, contato, necessidade, orçamento ou prazo informados. Rota P4 sem contato humano; acompanhamento apenas pela régua de nutrição de marketing."
+}

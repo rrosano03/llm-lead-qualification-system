@@ -1,0 +1,13 @@
+{
+  "acao_principal": "Manter o lead na régua de nutrição do marketing, sem contato individual do time comercial por enquanto. Só escalar para SDR se o lead responder à régua ou informar necessidade, decisor e prazo.",
+  "canal": "E-mail (régua de nutrição do marketing)",
+  "mensagem_abertura": "Olá! Somos a equipe de automação de atendimento com IA para pequenas e médias empresas. Preparamos um material curto sobre como organizar o atendimento para que a equipe responda mais rápido e não perca oportunidades. Se fizer sentido para o seu negócio, responda este e-mail e conte um pouco sobre o seu atendimento hoje.",
+  "perguntas_qualificacao": [
+    "Qual é a principal dificuldade hoje no atendimento ao seu cliente?",
+    "Quantas pessoas cuidam do atendimento e como ele é feito hoje (telefone, WhatsApp, e-mail)?",
+    "Quem participa da decisão de contratar uma solução de atendimento na sua empresa?",
+    "Já existe um orçamento previsto para melhorar o atendimento?",
+    "Há algum prazo em mente para começar a usar uma solução nova?"
+  ],
+  "resumo_para_vendedor": "Lead morno com score 1.5 de 10, sem empresa, contato, cargo ou necessidade identificados. O nível de decisão é desconhecido e o orçamento e o prazo não foram mencionados. A rota P4 indica responsabilidade do marketing, com régua de nutrição e sem contato humano individual. Não há base para contato comercial direto agora. Recomenda-se acompanhar as respostas da régua e reclassificar o lead se ele se engajar ou trouxer dados de qualificação."
+}

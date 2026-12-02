@@ -1,0 +1,11 @@
+{
+  "empresa": {"valor": null, "evidencia": null},
+  "contato_nome": {"valor": null, "evidencia": null},
+  "cargo": {"valor": null, "evidencia": null},
+  "nivel_decisao": {"valor": "desconhecido", "evidencia": null},
+  "necessidade": {"valor": "automação de atendimento ao cliente (customer service automation tool)", "evidencia": "Our CFO has approved the budget for a customer service automation tool"},
+  "tipo_pedido": {"valor": "proposta", "evidencia": "we need a proposal by Friday"},
+  "orcamento_status": {"valor": "aprovado", "evidencia": "Our CFO has approved the budget for a customer service automation tool"},
+  "orcamento_valor_brl": {"valor": null, "evidencia": null},
+  "prazo_categoria": {"valor": "ate_30_dias", "evidencia": "we need a proposal by Friday"}
+}

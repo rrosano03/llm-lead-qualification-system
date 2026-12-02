@@ -1,0 +1,13 @@
+{
+  "acao_principal": "Não iniciar contato individual com este lead. Mantê-lo na régua de nutrição de marketing (rota P4), sem contato humano, até que surjam sinais de interesse, como resposta à régua, aumento do score ou informações sobre empresa, cargo e necessidade.",
+  "canal": "E-mail, pela régua de nutrição de marketing (sem contato individual do time comercial)",
+  "mensagem_abertura": "Olá! Obrigado pelo seu interesse em automação de atendimento com IA. Preparamos um material curto que mostra como empresas de pequeno e médio porte organizam o primeiro atendimento sem perder oportunidades. Se fizer sentido para o seu negócio, basta responder este e-mail.",
+  "perguntas_qualificacao": [
+    "Qual é o nome da sua empresa e qual é o seu cargo?",
+    "Qual processo de atendimento você gostaria de melhorar hoje?",
+    "Quem participa da decisão de contratar uma solução desse tipo?",
+    "Já existe um orçamento previsto para este projeto?",
+    "Em que prazo vocês pretendem começar?"
+  ],
+  "resumo_para_vendedor": "Lead frio, com score 0 de 10, na rota P4 (responsabilidade do marketing, sem contato humano). Não há empresa, contato, cargo nem necessidade informados, e o tipo de pedido é nenhum. Orçamento e prazo não foram mencionados. Faltam: necessidade, quem decide, orçamento e prazo. Não há base para abordagem individual do SDR ou closer. Reavaliar a rota se o lead responder à régua ou houver nova interação com dados de perfil."
+}

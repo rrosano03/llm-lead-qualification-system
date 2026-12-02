@@ -1,0 +1,1 @@
+{"temperatura": "quente", "confianca": 0.88, "justificativa": "Quem escreve é o dono da loja, ou seja, decisor. Pede orçamento de bot para WhatsApp com prazo de até 30 dias e urgência explícita ('preciso pra ontem'), motivada por uma saída de funcionária que atendia os clientes. O orçamento ainda não foi mencionado, o que reduz um pouco a confiança."}

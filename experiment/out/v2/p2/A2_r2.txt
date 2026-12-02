@@ -1,0 +1,11 @@
+{
+  "raciocinio": {
+    "pedido_concreto": {"valor": true, "porque": "Pede proposta explicitamente, tipo_pedido igual a proposta."},
+    "urgencia_ou_decisao": {"valor": false, "porque": "Decisor desconhecido, orçamento sem verba e prazo não mencionado."},
+    "interesse": {"valor": true, "porque": "Há pedido concreto de proposta, então interesse confirmado."},
+    "correcao_pela_mensagem": "nenhuma"
+  },
+  "temperatura": "morno",
+  "confianca": 0.9,
+  "justificativa": "Pedido concreto de proposta, mas sem verba, decisor desconhecido e sem prazo; portanto morno, não quente."
+}

@@ -1,0 +1,1 @@
+{"temperatura": "frio", "confianca": 0.6, "justificativa": "Lead fez apenas uma pergunta de preço, sem informar empresa, necessidade, cargo, orçamento ou prazo. O perfil extraído está quase todo desconhecido, então não há sinais de intenção de compra além da curiosidade inicial."}

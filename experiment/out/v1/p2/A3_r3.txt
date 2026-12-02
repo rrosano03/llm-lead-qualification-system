@@ -1,0 +1,1 @@
+{"temperatura": "morno", "confianca": 0.7, "justificativa": "O contato é decisor e descreve uma dor recorrente e urgente (clientes reclamando todo dia), o que indica interesse real. Porém, o pedido é apenas informativo (pergunta como funciona o serviço), e não há orçamento nem prazo mencionados, por isso não chega ao nível quente."}

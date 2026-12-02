@@ -1,0 +1,1 @@
+{"temperatura": "quente", "confianca": 0.9, "justificativa": "O orçamento já foi aprovado pelo CFO, há prazo definido (proposta até sexta-feira) e o lead pede uma ligação para amanhã. Esses sinais indicam intenção de compra imediata, mesmo com o nível de decisão registrado como influenciador e os dados de empresa e contato ausentes no perfil extraído."}

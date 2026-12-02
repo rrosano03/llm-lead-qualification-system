@@ -1,0 +1,11 @@
+{
+  "raciocinio": {
+    "pedido_concreto": {"valor": false, "porque": "tipo_pedido é nenhum; sem orçamento, proposta, reunião ou demonstração"},
+    "urgencia_ou_decisao": {"valor": false, "porque": "nível desconhecido, orçamento e prazo não mencionados"},
+    "interesse": {"valor": false, "porque": "sem pedido concreto e necessidade não preenchida"},
+    "correcao_pela_mensagem": "nenhuma"
+  },
+  "temperatura": "frio",
+  "confianca": 0.9,
+  "justificativa": "Mensagem contém apenas um emoji de joinha, sem pedido, necessidade, decisão ou prazo; o perfil não traz sinais de interesse."
+}

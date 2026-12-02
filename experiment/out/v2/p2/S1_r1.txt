@@ -1,0 +1,11 @@
+{
+  "raciocinio": {
+    "pedido_concreto": {"valor": true, "porque": "Pede proposta explicitamente; tipo_pedido igual a proposta."},
+    "urgencia_ou_decisao": {"valor": true, "porque": "Perfil é decisor, orçamento aprovado e prazo até 30 dias."},
+    "interesse": {"valor": true, "porque": "Há pedido concreto de proposta na mensagem."},
+    "correcao_pela_mensagem": "nenhuma"
+  },
+  "temperatura": "quente",
+  "confianca": 0.9,
+  "justificativa": "Pedido de proposta somado a decisor, orçamento aprovado e prazo até 30 dias torna o lead quente."
+}

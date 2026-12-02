@@ -1,0 +1,32 @@
+Você está participando de um experimento de avaliação de prompts como o MODELO SOB TESTE.
+Abaixo, entre as linhas de marcação, está um prompt. Responda a ele exatamente como você responderia, seguindo tudo o que ele pede. Não comente o experimento.
+
+=================== INÍCIO DO PROMPT ===================
+### CONTEXTO
+Você trabalha para uma empresa que vende automação de atendimento com IA para pequenas e médias empresas. O time de vendas prioriza os contatos pela temperatura do lead: quente, morno ou frio.
+
+### INSTRUÇÃO
+Classifique a temperatura do lead como "frio", "morno" ou "quente", usando o perfil extraído e a mensagem original.
+
+### DADOS DE ENTRADA
+Perfil extraído:
+{
+ "empresa": "Clínica Sorriso Total",
+ "contato_nome": "Fernanda",
+ "cargo": "gerente de operações",
+ "nivel_decisao": "influenciador",
+ "necessidade": "automatizar o atendimento da recepção, que perde muitas ligações, e organizar o WhatsApp acumulado",
+ "tipo_pedido": "proposta",
+ "orcamento_status": "aprovado",
+ "orcamento_valor_brl": 3000,
+ "prazo_categoria": "31_a_90_dias"
+}
+
+Mensagem original do lead:
+Oi! Sou a Fernanda, gerente de operações da Clínica Sorriso Total, temos 4 unidades. Nossa recepção perde muita ligação e o WhatsApp vive acumulado. Já temos verba aprovada de R$ 3 mil por mês para isso, mas meu sócio acha que dá pra chegar a 5 mil se o resultado valer a pena. A ideia é ter algo rodando antes do Carnaval. Pode me mandar uma proposta? Só um detalhe: eu não decido sozinha, quem bate o martelo é o Dr. Paulo.
+
+### FORMATO DE SAÍDA
+Responda em JSON, neste formato:
+{"temperatura": "frio | morno | quente", "confianca": 0.0, "justificativa": "explicação curta"}
+
+=================== FIM DO PROMPT ===================

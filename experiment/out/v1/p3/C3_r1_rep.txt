@@ -1,0 +1,13 @@
+{
+  "acao_principal": "Ligar para a Fernanda agora, dentro da 1 hora útil do prazo P1, para confirmar o escopo da proposta de automação de atendimento e agendar a apresentação da proposta de R$ 3.000 com ela e a decisora final, se houver.",
+  "canal": "Ligação telefônica, seguida de mensagem de WhatsApp para registrar o contato e enviar o resumo da conversa.",
+  "mensagem_abertura": "Oi, Fernanda, tudo bem? Aqui é {{nome_vendedor}}, da {{empresa_vendedor}}. Vi que a Clínica Sorriso Total quer reduzir as ligações perdidas na recepção e o acúmulo de mensagens no WhatsApp, e preparei uma proposta para isso. Você teria alguns minutos hoje para eu entender a rotina da recepção e alinhar os próximos passos?",
+  "perguntas_qualificacao": [
+    "Hoje, quantas ligações e mensagens de WhatsApp chegam por dia na recepção, e em que horários o volume é maior?",
+    "Quais são os principais motivos que fazem essas ligações e mensagens ficarem sem resposta?",
+    "Quem mais participa da decisão final sobre a contratação, e existe um prazo interno para começar?",
+    "O orçamento de R$ 3.000 já foi aprovado pela direção ou ainda precisa de validação de algum sócio ou financeiro?",
+    "Quais sistemas a clínica usa hoje para agenda e atendimento, para que a integração seja considerada na proposta?"
+  ],
+  "resumo_para_vendedor": "Lead P1 com temperatura quente e score 8.5 de 10. Fernanda é gerente de operações e atua como influenciadora, não como decisora final. O pedido é uma proposta, o orçamento de R$ 3.000 está aprovado e o prazo de decisão está entre 31 e 90 dias. A dor declarada é a perda de ligações na recepção e o acúmulo de mensagens no WhatsApp. Não há informações faltantes. Priorize o primeiro contato dentro da 1 hora útil, confirme quem decide e avance rapidamente para a apresentação da proposta, com foco na redução de chamadas perdidas e no tempo de resposta no WhatsApp."
+}

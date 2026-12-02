@@ -1,0 +1,7 @@
+{
+  "acao_principal": "Nenhum contato individual; deixar o lead na régua de nutrição do marketing",
+  "canal": "nenhum",
+  "mensagem_abertura": "",
+  "perguntas_qualificacao": [],
+  "resumo_para_vendedor": "Lead morno (score 2.5 de 10) em rota P4, sem contato humano. Necessidade: perda de clientes para concorrente que usa robô no WhatsApp. Empresa, contato, decisor, orçamento e prazo não informados; seguir pela régua de nutrição do marketing."
+}

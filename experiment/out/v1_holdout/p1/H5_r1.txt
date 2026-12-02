@@ -1,0 +1,11 @@
+{
+  "empresa": {"valor": "Rede Fit Academias", "evidencia": "Sou gerente de marketing da Rede Fit Academias."},
+  "contato_nome": {"valor": null, "evidencia": null},
+  "cargo": {"valor": "gerente de marketing", "evidencia": "Sou gerente de marketing da Rede Fit Academias."},
+  "nivel_decisao": {"valor": "desconhecido", "evidencia": null},
+  "necessidade": {"valor": "assistente de atendimento para as unidades", "evidencia": "Queremos entender os preços de um assistente de atendimento para as nossas unidades."},
+  "tipo_pedido": {"valor": "informacao", "evidencia": "Queremos entender os preços de um assistente de atendimento para as nossas unidades."},
+  "orcamento_status": {"valor": "nao_mencionado", "evidencia": null},
+  "orcamento_valor_brl": {"valor": null, "evidencia": null},
+  "prazo_categoria": {"valor": "nao_mencionado", "evidencia": null}
+}

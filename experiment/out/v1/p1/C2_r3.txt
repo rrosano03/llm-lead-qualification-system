@@ -1,0 +1,11 @@
+{
+  "empresa": {"valor": "Auto Peças Ricardo & Filhos", "evidencia": "sou dono da Auto Peças Ricardo & Filhos"},
+  "contato_nome": {"valor": "Ricardo", "evidencia": "Aqui é o Ricardo"},
+  "cargo": {"valor": "dono", "evidencia": "sou dono da Auto Peças Ricardo & Filhos"},
+  "nivel_decisao": {"valor": "decisor", "evidencia": "sou dono da Auto Peças Ricardo & Filhos"},
+  "necessidade": {"valor": "Substituir o chatbot atual, que cai quase toda semana e já causou perda de vendas", "evidencia": "o chatbot que usamos hoje cai quase toda semana e já perdemos venda por isso"},
+  "tipo_pedido": {"valor": "reuniao", "evidencia": "Preciso de uma reunião ainda esta semana para entender preço e prazo de implantação"},
+  "orcamento_status": {"valor": "nao_mencionado", "evidencia": null},
+  "orcamento_valor_brl": {"valor": null, "evidencia": null},
+  "prazo_categoria": {"valor": "ate_30_dias", "evidencia": "O contrato com o fornecedor atual vence dia 15/12 e não vou renovar"}
+}

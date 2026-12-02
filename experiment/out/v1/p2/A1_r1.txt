@@ -1,0 +1,1 @@
+{"temperatura": "frio", "confianca": 0.6, "justificativa": "O lead fez apenas uma pergunta de preço, sem informar empresa, cargo, necessidade, orçamento ou prazo, e o perfil extraído indica decisor desconhecido. Há algum interesse, mas ainda não há sinais de intenção de compra."}

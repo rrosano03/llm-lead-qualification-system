@@ -1,0 +1,11 @@
+{
+  "raciocinio": {
+    "pedido_concreto": {"valor": true, "porque": "tipo_pedido é proposta, um pedido concreto explícito"},
+    "urgencia_ou_decisao": {"valor": false, "porque": "Nível desconhecido, orçamento sem verba e prazo não mencionado"},
+    "interesse": {"valor": true, "porque": "Pedido concreto de proposta caracteriza interesse"},
+    "correcao_pela_mensagem": "nenhuma"
+  },
+  "temperatura": "morno",
+  "confianca": 0.9,
+  "justificativa": "Pede proposta, mas está sem verba, sem decisor identificado e sem prazo; a regra exige também urgência ou decisão, então morno."
+}

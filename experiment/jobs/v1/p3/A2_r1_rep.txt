@@ -1,0 +1,59 @@
+Você está participando de um experimento de avaliação de prompts como o MODELO SOB TESTE.
+Abaixo, entre as linhas de marcação, está um prompt. Responda a ele exatamente como você responderia, seguindo tudo o que ele pede. Não comente o experimento.
+
+=================== INÍCIO DO PROMPT ===================
+### CONTEXTO
+Você apoia o time de vendas de uma empresa que vende automação de atendimento com IA para pequenas e médias empresas. O time tem SDRs, que qualificam leads, e closers, que conduzem reuniões e propostas. Cada lead chega com uma rota de prioridade definida pelo sistema.
+
+### INSTRUÇÃO
+Sugira a próxima ação do vendedor para este lead e escreva a mensagem de abertura que ele vai enviar.
+
+### DADOS DE ENTRADA
+Rota: P3 (responsável: SDR, prazo para primeiro contato: 2 dias úteis)
+Temperatura: frio
+Score: 4.0 de 10
+Perfil extraído:
+{
+ "empresa": null,
+ "contato_nome": null,
+ "cargo": null,
+ "nivel_decisao": "desconhecido",
+ "necessidade": "possível necessidade futura de solução semelhante à automação de atendimento (não confirmada)",
+ "tipo_pedido": "proposta",
+ "orcamento_status": "sem_verba",
+ "orcamento_valor_brl": null,
+ "prazo_categoria": "nao_mencionado"
+}
+Informações que ainda faltam: quem_decide, prazo
+
+### FORMATO DE SAÍDA
+Responda em JSON, neste formato:
+{
+  "acao_principal": "texto",
+  "canal": "texto",
+  "mensagem_abertura": "texto",
+  "perguntas_qualificacao": ["texto"],
+  "resumo_para_vendedor": "texto"
+}
+
+
+ATENÇÃO: sua resposta anterior a este prompt não pôde ser usada pelo sistema.
+Resposta anterior:
+{
+  "acao_principal": "Fazer o primeiro contato de qualificação (rota P3, prazo de 2 dias úteis) para descobrir quem decide, se existe um problema real de atendimento hoje e qual é o prazo, sem apresentar proposta nem pressionar por compra, já que o lead está frio, sem verba e com necessidade ainda não confirmada.",
+  "canal": "E-mail, com follow-up por WhatsApp apenas se o contato responder ou se o lead tiver um número comercial público. Antes do envio, o SDR deve identificar o nome e o cargo de quem atende o atendimento ao cliente na empresa.",
+  "mensagem_abertura": "Olá, [nome], tudo bem? Sou [seu nome], da [empresa]. Trabalhamos com automação de atendimento por IA para pequenas e médias empresas e vi que [empresa] pode se beneficiar disso. Hoje vocês já têm alguma rotina para responder clientes fora do horário comercial ou em momentos de pico? Se fizer sentido, posso enviar um resumo de 2 minutos sobre como outras empresas do seu porte estão usando. Você é a pessoa indicada para tratar desse tema ou teria alguém para me apresentar?",
+  "perguntas_qualificacao": [
+    "Quem é responsável pelo atendimento ao cliente e pelas decisões de tecnologia na empresa?",
+    "Hoje o atendimento é feito por qual canal (WhatsApp, telefone, e-mail, redes sociais) e qual é o volume aproximado de contatos por mês?",
+    "Qual é o principal gargalo no atendimento atual: demora na resposta, falta de equipe, perda de clientes fora do horário ou retrabalho?",
+    "Existe algum prazo ou evento (campanha, sazonalidade, expansão) que torne a melhoria do atendimento prioritária nos próximos meses?",
+    "Há previsão de orçamento para esse tipo de solução, ou ele ainda precisa ser planejado para um período futuro?"
+  ],
+  "resumo_para_vendedor": "Lead frio, score 4.0 de 10, rota P3 (SDR, primeiro contato em até 2 dias úteis). Não há empresa, nome de contato nem cargo identificados, e o nível de decisão é desconhecido. O pedido é do tipo proposta, mas o orçamento está sem verba e a necessidade é apenas possível e futura, ainda não confirmada. Não vale avançar para proposta ou reunião de fechamento agora. O objetivo do SDR é identificar o decisor, confirmar se há dor real no atendimento e descobrir prazo e orçamento. Se o lead responder com interesse e um problema concreto, reavaliar a temperatura e encaminhar ao closer. Caso contrário, marcar para reengajamento futuro e não insistir."
+}
+
+
+Problema encontrado: mensagem com marcador não preenchido (ex.: [Nome]); os únicos marcadores aceitos são {{nome_vendedor}} e {{empresa_vendedor}}; mensagem cita números que não vieram do lead (durações, prazos, preços ou métricas criam compromisso não autorizado): ['2']
+Responda novamente ao prompt, corrigindo o problema. Entregue apenas o JSON pedido.
+=================== FIM DO PROMPT ===================

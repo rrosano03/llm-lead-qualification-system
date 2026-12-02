@@ -1,0 +1,11 @@
+{
+  "raciocinio": {
+    "pedido_concreto": {"valor": true, "porque": "Tipo de pedido é proposta, que é pedido concreto."},
+    "urgencia_ou_decisao": {"valor": true, "porque": "Nível decisor, orçamento aprovado e prazo até 30 dias."},
+    "interesse": {"valor": true, "porque": "Pedido concreto de proposta confirma o interesse."},
+    "correcao_pela_mensagem": "nenhuma"
+  },
+  "temperatura": "quente",
+  "confianca": 0.9,
+  "justificativa": "Diretor comercial decisor com verba aprovada, pede proposta e quer começar este mês; passos 1 e 2 atendidos, sem contradição no perfil."
+}

@@ -1,0 +1,1 @@
+{"temperatura": "quente", "confianca": 0.92, "justificativa": "Decisor (dono) pede reunião para amanhã, já tem necessidade clara (automatizar atendimento por WhatsApp) e afirma que o orçamento não é problema; apenas o prazo não foi mencionado e o nome da empresa não foi informado."}

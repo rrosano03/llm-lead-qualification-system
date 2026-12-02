@@ -1,0 +1,60 @@
+Você está participando de um experimento de avaliação de prompts como o MODELO SOB TESTE.
+Abaixo, entre as linhas de marcação, está um prompt. Responda a ele exatamente como você responderia, seguindo tudo o que ele pede. Não comente o experimento.
+
+=================== INÍCIO DO PROMPT ===================
+### CONTEXTO
+Você apoia o time de vendas de uma empresa que vende automação de atendimento com IA para pequenas e médias empresas. O time tem SDRs, que qualificam leads, e closers, que conduzem reuniões e propostas. Cada lead chega com uma rota de prioridade definida pelo sistema.
+
+### INSTRUÇÃO
+Sugira a próxima ação do vendedor para este lead e escreva a mensagem de abertura que ele vai enviar.
+
+### DADOS DE ENTRADA
+Rota: P2 (responsável: SDR, prazo para primeiro contato: 4 horas úteis)
+Temperatura: morno
+Score: 5.75 de 10
+Perfil extraído:
+{
+ "empresa": "Rede de 12 farmácias no interior de SP",
+ "contato_nome": null,
+ "cargo": "Coordenadora de atendimento",
+ "nivel_decisao": "influenciador",
+ "necessidade": "Aliviar a sobrecarga do atendimento no WhatsApp, que recebe cerca de 400 mensagens por dia, principalmente aos sábados",
+ "tipo_pedido": "demonstracao",
+ "orcamento_status": "nao_mencionado",
+ "orcamento_valor_brl": null,
+ "prazo_categoria": "acima_90_dias"
+}
+Informações que ainda faltam: orcamento
+
+### FORMATO DE SAÍDA
+Responda em JSON, neste formato:
+{
+  "acao_principal": "texto",
+  "canal": "texto",
+  "mensagem_abertura": "texto",
+  "perguntas_qualificacao": ["texto"],
+  "resumo_para_vendedor": "texto"
+}
+
+
+ATENÇÃO: sua resposta anterior a este prompt não pôde ser usada pelo sistema.
+Resposta anterior:
+{
+  "acao_principal": "Fazer o primeiro contato com a coordenadora de atendimento ainda dentro do prazo de 4 horas úteis, confirmar o nome do contato e o responsável pelo atendimento no WhatsApp, e agendar a demonstração focada na sobrecarga de mensagens aos sábados. Como o orçamento não foi mencionado, levantar essa informação durante a conversa sem pressionar.",
+  "canal": "WhatsApp (contato direto com a coordenadora, que recebe o volume de mensagens da rede); se não houver resposta em até 1 dia útil, complementar com ligação ao telefone da rede e e-mail corporativo.",
+  "mensagem_abertura": "Olá, tudo bem? Meu nome é [seu nome], sou do time de vendas da [empresa]. Vi que a rede de 12 farmácias no interior de SP está buscando formas de dar conta do volume de atendimento no WhatsApp, que chega a cerca de 400 mensagens por dia, com mais pico aos sábados. Ajudamos empresas com essa mesma situação a automatizar a primeira parte do atendimento com IA, sem perder o toque humano nos casos que precisam. Você é a responsável por essa área? Se sim, posso te mostrar uma demonstração rápida, de 20 minutos, focada nesse cenário de sábado. Qual horário funciona melhor para você?",
+  "perguntas_qualificacao": [
+    "Qual é o orçamento previsto para resolver essa sobrecarga no atendimento, ou existe uma faixa de investimento já considerada pela rede?",
+    "Quem mais participa da decisão de contratar uma solução desse tipo, e qual é o processo de aprovação até a assinatura?",
+    "Hoje, quantas pessoas atendem o WhatsApp e como é a distribuição de turnos, especialmente aos sábados?",
+    "Quais são os principais tipos de mensagem que chegam (agendamento, dúvida sobre produto, estoque, reclamação, pedido de entrega) e quais deles mais geram retrabalho?",
+    "Qual é o sistema ou ferramenta usado hoje para o atendimento (WhatsApp Business, CRM, ERP da rede), e a integração com ele é um requisito?",
+    "Existe algum prazo ou evento que motive a decisão, já que hoje o prazo estimado para uma decisão está acima de 90 dias?"
+  ],
+  "resumo_para_vendedor": "Lead de rota P2, com responsabilidade do SDR e prazo de 4 horas úteis para o primeiro contato. Score 5.75 de 10 e temperatura morna. Empresa: rede de 12 farmácias no interior de SP. Contato: coordenadora de atendimento, sem nome informado, com nível de decisão de influenciador. Dor clara: cerca de 400 mensagens por dia no WhatsApp, concentradas aos sábados. Pedido: demonstração. Orçamento não mencionado, e é a principal informação que falta. Prazo de decisão acima de 90 dias. Próximos passos: confirmar o nome do contato e o decisor, agendar a demonstração e qualificar o orçamento e o processo de compra. Como o lead é morno e o prazo é longo, a prioridade é criar relacionamento e entender o cenário antes de propor valores."
+}
+
+
+Problema encontrado: mensagem com marcador não preenchido (ex.: [Nome]); os únicos marcadores aceitos são {{nome_vendedor}} e {{empresa_vendedor}}
+Responda novamente ao prompt, corrigindo o problema. Entregue apenas o JSON pedido.
+=================== FIM DO PROMPT ===================

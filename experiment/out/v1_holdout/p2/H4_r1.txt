@@ -1,0 +1,1 @@
+{"temperatura": "morno", "confianca": 0.6, "justificativa": "O lead tem uma necessidade clara e urgência pela pressão do concorrente que já usa robô no WhatsApp, mas não informa empresa, cargo ou nível de decisão, não menciona orçamento nem prazo e não pediu proposta ou demonstração."}

@@ -1,0 +1,11 @@
+{
+  "raciocinio": {
+    "pedido_concreto": {"valor": true, "porque": "tipo_pedido é reunião, pedido concreto explícito"},
+    "urgencia_ou_decisao": {"valor": true, "porque": "nivel_decisao é decisor e prazo é até 30 dias"},
+    "interesse": {"valor": true, "porque": "pedido concreto de reunião já confirmado"},
+    "correcao_pela_mensagem": "nenhuma"
+  },
+  "temperatura": "quente",
+  "confianca": 0.9,
+  "justificativa": "Dono e decisor pede reunião esta semana para substituir chatbot que cai toda semana; contrato vence em 15/12 e o perfil confirma o pedido."
+}

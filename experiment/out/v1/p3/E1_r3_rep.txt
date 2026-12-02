@@ -1,0 +1,12 @@
+{
+  "acao_principal": "Manter o lead na régua de nutrição do marketing, sem contato individual do time comercial. Não há atribuição de SDR ou closer neste momento. Caso o lead responda à régua, reclassificar e encaminhar para qualificação.",
+  "canal": "E-mail (régua de nutrição do marketing)",
+  "mensagem_abertura": "Olá! Tudo bem? Somos a equipe de automação de atendimento com IA. Ajudamos pequenas e médias empresas a responder clientes com mais agilidade, o tempo todo, sem perder o toque humano. Se fizer sentido para a sua operação, é só responder este e-mail que enviamos um material com exemplos de uso para empresas do seu porte.",
+  "perguntas_qualificacao": [
+    "Qual é o principal gargalo hoje no atendimento aos seus clientes: volume de mensagens, tempo de resposta ou falta de equipe?",
+    "Quem participa da decisão sobre ferramentas de atendimento na sua empresa?",
+    "Vocês já têm algum orçamento reservado para automação de atendimento, ou ainda estão avaliando?",
+    "Para quando vocês gostariam de ter uma solução funcionando?"
+  ],
+  "resumo_para_vendedor": "Lead em rota P4, temperatura morna e score 1,5 de 10, sem empresa, contato, cargo ou necessidade identificados. Nível de decisão desconhecido e orçamento e prazo não mencionados. Pela regra de roteamento, o lead segue para a régua de nutrição do marketing e não deve receber contato individual agora. Sugere-se não atribuir SDR ou closer. Se o lead responder à régua, usar as perguntas de qualificação acima para preencher necessidade, quem decide, orçamento e prazo antes de encaminhar para o time comercial."
+}

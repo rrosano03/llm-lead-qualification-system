@@ -1,0 +1,61 @@
+Você está participando de um experimento de avaliação de prompts como o MODELO SOB TESTE.
+Abaixo, entre as linhas de marcação, está um prompt. Responda a ele exatamente como você responderia, seguindo tudo o que ele pede. Não comente o experimento.
+
+=================== INÍCIO DO PROMPT ===================
+### CONTEXTO
+Você apoia o time de vendas de uma empresa que vende automação de atendimento com IA para pequenas e médias empresas. O time tem SDRs, que qualificam leads, e closers, que conduzem reuniões e propostas. Cada lead chega com uma rota de prioridade definida pelo sistema.
+
+### INSTRUÇÃO
+Sugira a próxima ação do vendedor para este lead e escreva a mensagem de abertura que ele vai enviar.
+
+### DADOS DE ENTRADA
+Rota: P1 (responsável: closer, prazo para primeiro contato: 1 hora útil)
+Temperatura: quente
+Score: 10.0 de 10
+Perfil extraído:
+{
+ "empresa": "Padaria Pão Dourado",
+ "contato_nome": "Juliana",
+ "cargo": "sócia",
+ "nivel_decisao": "decisor",
+ "necessidade": "Chatbot para receber encomendas pelo WhatsApp",
+ "tipo_pedido": "proposta",
+ "orcamento_status": "aprovado",
+ "orcamento_valor_brl": 2000,
+ "prazo_categoria": "ate_30_dias"
+}
+Informações que ainda faltam: nenhuma
+
+### FORMATO DE SAÍDA
+Responda em JSON, neste formato:
+{
+  "acao_principal": "texto",
+  "canal": "texto",
+  "mensagem_abertura": "texto",
+  "perguntas_qualificacao": ["texto"],
+  "resumo_para_vendedor": "texto"
+}
+
+
+ATENÇÃO: sua resposta anterior a este prompt não pôde ser usada pelo sistema.
+Resposta anterior:
+{
+  "acao_principal": "Fazer contato imediato com a Juliana (sócia e decisora) dentro da 1 hora útil da rota P1, confirmar o escopo do chatbot para encomendas pelo WhatsApp e agendar uma reunião curta para apresentar a proposta, já que o orçamento de R$ 2.000 está aprovado e ela pediu proposta com prazo de até 30 dias.",
+  "canal": "WhatsApp, com ligação telefônica como alternativa caso não haja resposta em até 30 minutos.",
+  "mensagem_abertura": "Olá, Juliana! Tudo bem? Aqui é [seu nome], da equipe de automação de atendimento com IA. Vi que a Padaria Pão Dourado quer um chatbot para receber encomendas pelo WhatsApp, e já podemos montar a proposta com o orçamento que vocês aprovaram. Você teria 15 minutos esta semana para eu entender como são as encomendas hoje e te mostrar uma proposta objetiva? Qual horário fica melhor para você?",
+  "perguntas_qualificacao": [
+    "Hoje, por onde chegam as encomendas (WhatsApp, telefone, balcão, redes sociais) e em qual volume por dia ou por semana?",
+    "Quais informações precisam ser coletadas em cada encomenda (produto, quantidade, data e horário de retirada ou entrega, personalização, forma de pagamento)?",
+    "Existe algum produto com prazo de antecedência ou sistema de estoque que o chatbot precisa respeitar?",
+    "Quem da equipe vai receber e acompanhar as encomendas depois que o chatbot as registrar, e como isso é feito hoje?",
+    "Vocês usam o WhatsApp Business ou a API oficial do WhatsApp, e qual número será usado pelo chatbot?",
+    "Há desejo de integrar com algum sistema de caixa, planilha ou ferramenta de gestão que já usam?",
+    "Qual data vocês gostariam de ter o chatbot em funcionamento, considerando o prazo de até 30 dias?"
+  ],
+  "resumo_para_vendedor": "Lead P1, temperatura quente, score 10/10. Juliana é sócia e decisora, com orçamento aprovado de R$ 2.000 e pedido explícito de proposta para chatbot de recebimento de encomendas pelo WhatsApp, com início em até 30 dias. Nenhuma informação está faltando no perfil, então a prioridade é o primeiro contato no prazo de 1 hora útil e o agendamento de uma reunião para fechar escopo e enviar a proposta. Pontos a confirmar na reunião: volume de encomendas, integração com sistemas e escopo exato do que o R$ 2.000 cobre."
+}
+
+
+Problema encontrado: mensagem com marcador não preenchido (ex.: [Nome]); os únicos marcadores aceitos são {{nome_vendedor}} e {{empresa_vendedor}}; mensagem cita números que não vieram do lead (durações, prazos, preços ou métricas criam compromisso não autorizado): ['15']
+Responda novamente ao prompt, corrigindo o problema. Entregue apenas o JSON pedido.
+=================== FIM DO PROMPT ===================

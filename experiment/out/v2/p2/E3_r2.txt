@@ -1,0 +1,11 @@
+{
+  "raciocinio": {
+    "pedido_concreto": {"valor": true, "porque": "tipo_pedido é proposta, que é pedido concreto"},
+    "urgencia_ou_decisao": {"valor": true, "porque": "orçamento aprovado e prazo até 30 dias"},
+    "interesse": {"valor": true, "porque": "pedido concreto de proposta está presente"},
+    "correcao_pela_mensagem": "nenhuma"
+  },
+  "temperatura": "quente",
+  "confianca": 0.9,
+  "justificativa": "Pedido de proposta com orçamento aprovado pelo CFO e prazo de até 30 dias; critérios de quente atendidos."
+}

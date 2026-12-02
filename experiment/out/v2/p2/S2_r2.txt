@@ -1,0 +1,11 @@
+{
+  "raciocinio": {
+    "pedido_concreto": {"valor": false, "porque": "Tipo de pedido é informação, pedindo material de estudo."},
+    "urgencia_ou_decisao": {"valor": false, "porque": "Nível de decisão desconhecido, sem orçamento nem prazo mencionados."},
+    "interesse": {"valor": false, "porque": "Não há pedido concreto nem necessidade preenchida no perfil."},
+    "correcao_pela_mensagem": "nenhuma"
+  },
+  "temperatura": "frio",
+  "confianca": 0.9,
+  "justificativa": "Lead é estudante pedindo material informativo, sem decisão, orçamento, prazo ou pedido concreto."
+}

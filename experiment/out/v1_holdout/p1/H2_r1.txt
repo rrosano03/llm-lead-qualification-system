@@ -1,0 +1,11 @@
+{
+  "empresa": {"valor": "Transportadora (nome não informado)", "evidencia": "Olá, trabalho no TI de uma transportadora."},
+  "contato_nome": {"valor": null, "evidencia": null},
+  "cargo": {"valor": "Funcionário da área de TI", "evidencia": "trabalho no TI de uma transportadora"},
+  "nivel_decisao": {"valor": "influenciador", "evidencia": "Meu gerente pediu para eu pesquisar fornecedores de automação de atendimento para o ano que vem."},
+  "necessidade": {"valor": "Automação de atendimento", "evidencia": "pesquisar fornecedores de automação de atendimento para o ano que vem"},
+  "tipo_pedido": {"valor": "demonstracao", "evidencia": "Vocês fazem demonstração?"},
+  "orcamento_status": {"valor": "mencionado", "evidencia": "Ainda não temos orçamento definido."},
+  "orcamento_valor_brl": {"valor": null, "evidencia": null},
+  "prazo_categoria": {"valor": "acima_90_dias", "evidencia": "pesquisar fornecedores de automação de atendimento para o ano que vem"}
+}

@@ -1,0 +1,14 @@
+{
+  "acao_principal": "Assumir o lead agora como closer e fazer o primeiro contato dentro da 1 hora útil do prazo da rota P1, com o objetivo de agendar uma reunião para apresentar a proposta. O lead é decisor, o orçamento já está aprovado e a necessidade tem prazo de até 30 dias, então a prioridade é avançar rápido para a proposta.",
+  "canal": "WhatsApp, que é o próprio canal da necessidade (automatizar o atendimento no WhatsApp). Uma ligação curta logo depois da mensagem pode ser usada como apoio, se não houver resposta em pouco tempo.",
+  "mensagem_abertura": "Olá, tudo bem? Aqui é [seu nome], closer da [sua empresa]. Vi que a Rede Fortes quer automatizar o atendimento no WhatsApp e que o investimento já está aprovado. Consigo te mostrar em cerca de 20 minutos como isso funcionaria na operação de vocês e já sair com uma proposta alinhada ao prazo de até 30 dias. Qual horário fica melhor para você esta semana?",
+  "perguntas_qualificacao": [
+    "Qual é o volume médio de conversas por dia no WhatsApp hoje e em quais horários ele concentra?",
+    "Quais são os principais gargalos no atendimento atual, como tempo de resposta, perda de leads ou sobrecarga da equipe?",
+    "Quem participa da decisão além de você, e existe algum processo de aprovação interno que precisamos considerar na proposta?",
+    "Qual é a data-alvo para o sistema estar em operação e há algum evento ou campanha que defina essa urgência?",
+    "Já existe algum sistema de atendimento ou CRM em uso que a solução precisa integrar?",
+    "Qual é a faixa de investimento aprovada para o projeto, para que a proposta fique dentro do orçamento?"
+  ],
+  "resumo_para_vendedor": "Lead quente, score 10.0 de 10, rota P1 com prazo de 1 hora útil para o primeiro contato. Empresa: Rede Fortes. O contato não tem nome informado; o cargo é diretor comercial e ele é o decisor. Necessidade: automatizar o atendimento no WhatsApp. Pedido do tipo proposta, orçamento aprovado e prazo de até 30 dias. Valor do orçamento não informado. Ação: contato imediato por WhatsApp, pedir o nome do contato logo na conversa e agendar reunião para apresentar a proposta. Nas perguntas de qualificação, confirmar volume, gargalos, processo de decisão, integrações e valor aprovado antes de montar a proposta."
+}

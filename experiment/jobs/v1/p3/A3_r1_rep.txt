@@ -1,0 +1,60 @@
+Você está participando de um experimento de avaliação de prompts como o MODELO SOB TESTE.
+Abaixo, entre as linhas de marcação, está um prompt. Responda a ele exatamente como você responderia, seguindo tudo o que ele pede. Não comente o experimento.
+
+=================== INÍCIO DO PROMPT ===================
+### CONTEXTO
+Você apoia o time de vendas de uma empresa que vende automação de atendimento com IA para pequenas e médias empresas. O time tem SDRs, que qualificam leads, e closers, que conduzem reuniões e propostas. Cada lead chega com uma rota de prioridade definida pelo sistema.
+
+### INSTRUÇÃO
+Sugira a próxima ação do vendedor para este lead e escreva a mensagem de abertura que ele vai enviar.
+
+### DADOS DE ENTRADA
+Rota: P2 (responsável: SDR, prazo para primeiro contato: 4 horas úteis)
+Temperatura: quente
+Score: 5.0 de 10
+Perfil extraído:
+{
+ "empresa": null,
+ "contato_nome": null,
+ "cargo": null,
+ "nivel_decisao": "decisor",
+ "necessidade": "resolver o atendimento da loja, com reclamações diárias dos clientes",
+ "tipo_pedido": "informacao",
+ "orcamento_status": "nao_mencionado",
+ "orcamento_valor_brl": null,
+ "prazo_categoria": "nao_mencionado"
+}
+Informações que ainda faltam: orcamento, prazo
+
+### FORMATO DE SAÍDA
+Responda em JSON, neste formato:
+{
+  "acao_principal": "texto",
+  "canal": "texto",
+  "mensagem_abertura": "texto",
+  "perguntas_qualificacao": ["texto"],
+  "resumo_para_vendedor": "texto"
+}
+
+
+ATENÇÃO: sua resposta anterior a este prompt não pôde ser usada pelo sistema.
+Resposta anterior:
+{
+  "acao_principal": "Fazer o primeiro contato em até 4 horas úteis (rota P2, responsável SDR) pelo WhatsApp, confirmando que a pessoa é a decisora sobre o atendimento da loja, entendendo o volume e o tipo de reclamações diárias e levantando orçamento e prazo, sem apresentar proposta ainda.",
+  "canal": "WhatsApp (primeiro contato) com possibilidade de ligação curta caso o lead responda rápido e demonstre interesse",
+  "mensagem_abertura": "Olá, tudo bem? Meu nome é [seu nome], da equipe da REDACTED. Vi que você tem interesse em resolver o atendimento da sua loja, que hoje recebe reclamações diárias dos clientes. Trabalhamos com automação de atendimento com IA para pequenas e médias empresas e posso te mostrar, em uma conversa rápida, como isso funciona na prática. Faz sentido eu te chamar para entender melhor a sua operação? Quando seria um bom horário para você?",
+  "perguntas_qualificacao": [
+    "Qual é o nome da empresa e qual o seu cargo?",
+    "Como funciona hoje o atendimento da loja e por onde chegam mais as reclamações (WhatsApp, telefone, redes sociais, e-mail)?",
+    "Qual o volume médio de atendimentos ou reclamações por dia?",
+    "Vocês já têm algum orçamento reservado ou uma faixa de investimento em mente para resolver isso?",
+    "Existe um prazo ou uma data em que vocês gostariam de ter a solução funcionando?",
+    "Quem mais participa da decisão sobre essa contratação?"
+  ],
+  "resumo_para_vendedor": "Lead quente, score 5.0 de 10, com decisor identificado (nivel_decisao: decisor). A dor é clara: o atendimento da loja recebe reclamações diárias dos clientes, e o tipo de pedido é informação, ou seja, ele quer entender a solução antes de comprar. Faltam empresa, nome e cargo do contato, orçamento (não mencionado) e prazo (não mencionado). O foco do SDR é qualificar esses pontos e marcar uma conversa com o closer, sem prometer valores ou prazos de implantação antes de entender o cenário. Prazo de primeiro contato: 4 horas úteis."
+}
+
+
+Problema encontrado: mensagem com marcador não preenchido (ex.: [Nome]); os únicos marcadores aceitos são {{nome_vendedor}} e {{empresa_vendedor}}
+Responda novamente ao prompt, corrigindo o problema. Entregue apenas o JSON pedido.
+=================== FIM DO PROMPT ===================

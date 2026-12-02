@@ -1,0 +1,7 @@
+{
+  "acao_principal": "Agendar reunião ou ligação para avançar até a proposta",
+  "canal": "telefone",
+  "mensagem_abertura": "Olá! Aqui é {{nome_vendedor}}, da {{empresa_vendedor}}. Vi que o atendimento pelo WhatsApp ficou sem atendente após a saída da funcionária. Gostaria de marcar uma conversa rápida para entender o cenário e mostrar como podemos ajudar. Qual melhor horário para você?",
+  "perguntas_qualificacao": ["Vocês já têm uma faixa de investimento prevista para resolver isso?"],
+  "resumo_para_vendedor": "Dono da loja, decisor. Necessidade: atendimento pelo WhatsApp sem atendente após a saída da funcionária. Falta confirmar orçamento. Prazo até 30 dias. Score 8.0. Primeiro contato em até 1 hora útil."
+}

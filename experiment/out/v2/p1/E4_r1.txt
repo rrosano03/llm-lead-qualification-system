@@ -1,0 +1,11 @@
+{
+  "empresa": {"valor": null, "evidencia": null},
+  "contato_nome": {"valor": null, "evidencia": null},
+  "cargo": {"valor": "dono da loja", "evidencia": "sou dono da loja"},
+  "nivel_decisao": {"valor": "decisor", "evidencia": "sou dono da loja"},
+  "necessidade": {"valor": "atendimento pelo WhatsApp que ficou sem atendente após a saída da funcionária", "evidencia": "preciso pra ontem pq a menina q atendia saiu"},
+  "tipo_pedido": {"valor": "orcamento", "evidencia": "qnto fica"},
+  "orcamento_status": {"valor": "nao_mencionado", "evidencia": null},
+  "orcamento_valor_brl": {"valor": null, "evidencia": null},
+  "prazo_categoria": {"valor": "ate_30_dias", "evidencia": "preciso pra ontem"}
+}

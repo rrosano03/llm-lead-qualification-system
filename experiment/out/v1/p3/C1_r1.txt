@@ -1,0 +1,14 @@
+{
+  "acao_principal": "Fazer o primeiro contato com a coordenadora de atendimento ainda dentro do prazo de 4 horas úteis, confirmar o nome do contato e o responsável pelo atendimento no WhatsApp, e agendar a demonstração focada na sobrecarga de mensagens aos sábados. Como o orçamento não foi mencionado, levantar essa informação durante a conversa sem pressionar.",
+  "canal": "WhatsApp (contato direto com a coordenadora, que recebe o volume de mensagens da rede); se não houver resposta em até 1 dia útil, complementar com ligação ao telefone da rede e e-mail corporativo.",
+  "mensagem_abertura": "Olá, tudo bem? Meu nome é [seu nome], sou do time de vendas da [empresa]. Vi que a rede de 12 farmácias no interior de SP está buscando formas de dar conta do volume de atendimento no WhatsApp, que chega a cerca de 400 mensagens por dia, com mais pico aos sábados. Ajudamos empresas com essa mesma situação a automatizar a primeira parte do atendimento com IA, sem perder o toque humano nos casos que precisam. Você é a responsável por essa área? Se sim, posso te mostrar uma demonstração rápida, de 20 minutos, focada nesse cenário de sábado. Qual horário funciona melhor para você?",
+  "perguntas_qualificacao": [
+    "Qual é o orçamento previsto para resolver essa sobrecarga no atendimento, ou existe uma faixa de investimento já considerada pela rede?",
+    "Quem mais participa da decisão de contratar uma solução desse tipo, e qual é o processo de aprovação até a assinatura?",
+    "Hoje, quantas pessoas atendem o WhatsApp e como é a distribuição de turnos, especialmente aos sábados?",
+    "Quais são os principais tipos de mensagem que chegam (agendamento, dúvida sobre produto, estoque, reclamação, pedido de entrega) e quais deles mais geram retrabalho?",
+    "Qual é o sistema ou ferramenta usado hoje para o atendimento (WhatsApp Business, CRM, ERP da rede), e a integração com ele é um requisito?",
+    "Existe algum prazo ou evento que motive a decisão, já que hoje o prazo estimado para uma decisão está acima de 90 dias?"
+  ],
+  "resumo_para_vendedor": "Lead de rota P2, com responsabilidade do SDR e prazo de 4 horas úteis para o primeiro contato. Score 5.75 de 10 e temperatura morna. Empresa: rede de 12 farmácias no interior de SP. Contato: coordenadora de atendimento, sem nome informado, com nível de decisão de influenciador. Dor clara: cerca de 400 mensagens por dia no WhatsApp, concentradas aos sábados. Pedido: demonstração. Orçamento não mencionado, e é a principal informação que falta. Prazo de decisão acima de 90 dias. Próximos passos: confirmar o nome do contato e o decisor, agendar a demonstração e qualificar o orçamento e o processo de compra. Como o lead é morno e o prazo é longo, a prioridade é criar relacionamento e entender o cenário antes de propor valores."
+}

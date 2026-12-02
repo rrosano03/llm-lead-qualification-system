@@ -1,0 +1,7 @@
+{
+  "acao_principal": "Agendar reunião com a Fernanda para avançar até a proposta",
+  "canal": "telefone",
+  "mensagem_abertura": "Olá, Fernanda! Aqui é {{nome_vendedor}}, da {{empresa_vendedor}}. Vi que a recepção perde muitas ligações e o WhatsApp fica acumulado. Podemos agendar uma reunião rápida para avançarmos com a proposta?",
+  "perguntas_qualificacao": [],
+  "resumo_para_vendedor": "Lead quente (score 8.5) da Clínica Sorriso Total; orçamento aprovado de R$ 3000 e prazo de 31 a 90 dias. Fernanda é gerente de operações e influenciadora da decisão; pedido de proposta."
+}

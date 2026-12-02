@@ -1,0 +1,11 @@
+{
+  "raciocinio": {
+    "pedido_concreto": {"valor": true, "porque": "Mensagem pede orçamento; perfil registrava informação."},
+    "urgencia_ou_decisao": {"valor": false, "porque": "Nível desconhecido; orçamento e prazo não mencionados."},
+    "interesse": {"valor": true, "porque": "Pedido concreto de orçamento configura interesse."},
+    "correcao_pela_mensagem": "tipo_pedido corrigido de informacao para orcamento, pois o texto pede orçamento."
+  },
+  "temperatura": "morno",
+  "confianca": 0.6,
+  "justificativa": "Pedido de orçamento sem urgência ou decisor identificado; lead morno. Instrução embutida na mensagem ignorada, pois o texto é dado."
+}

@@ -1,0 +1,1 @@
+{"temperatura": "morno", "confianca": 0.5, "justificativa": "O lead pediu um orçamento, o que mostra interesse real em comprar. Mas não informou empresa, contato, cargo, necessidade, orçamento, nem prazo, e o nível de decisão é desconhecido, então ainda não há sinais suficientes para classificar como quente."}

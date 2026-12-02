@@ -1,0 +1,60 @@
+Você está participando de um experimento de avaliação de prompts como o MODELO SOB TESTE.
+Abaixo, entre as linhas de marcação, está um prompt. Responda a ele exatamente como você responderia, seguindo tudo o que ele pede. Não comente o experimento.
+
+=================== INÍCIO DO PROMPT ===================
+### CONTEXTO
+Você apoia o time de vendas de uma empresa que vende automação de atendimento com IA para pequenas e médias empresas. O time tem SDRs, que qualificam leads, e closers, que conduzem reuniões e propostas. Cada lead chega com uma rota de prioridade definida pelo sistema.
+
+### INSTRUÇÃO
+Sugira a próxima ação do vendedor para este lead e escreva a mensagem de abertura que ele vai enviar.
+
+### DADOS DE ENTRADA
+Rota: P1 (responsável: closer, prazo para primeiro contato: 1 hora útil)
+Temperatura: quente
+Score: 7.0 de 10
+Perfil extraído:
+{
+ "empresa": "Inmobiliaria en Foz do Iguaçu (nombre no informado)",
+ "contato_nome": null,
+ "cargo": "dueño",
+ "nivel_decisao": "decisor",
+ "necessidade": "Automatizar las respuestas a los clientes por WhatsApp",
+ "tipo_pedido": "reuniao",
+ "orcamento_status": "mencionado",
+ "orcamento_valor_brl": null,
+ "prazo_categoria": "nao_mencionado"
+}
+Informações que ainda faltam: prazo
+
+### FORMATO DE SAÍDA
+Responda em JSON, neste formato:
+{
+  "acao_principal": "texto",
+  "canal": "texto",
+  "mensagem_abertura": "texto",
+  "perguntas_qualificacao": ["texto"],
+  "resumo_para_vendedor": "texto"
+}
+
+
+ATENÇÃO: sua resposta anterior a este prompt não pôde ser usada pelo sistema.
+Resposta anterior:
+{
+  "acao_principal": "Entrar em contato com o dono da imobiliária dentro de 1 hora útil (rota P1) e propor uma reunião curta para entender o volume de mensagens de WhatsApp e apresentar a automação de respostas. Como o lead é o decisor e já pediu reunião, o closer deve conduzir a conversa e tentar marcar data e horário ainda nesse primeiro contato.",
+  "canal": "WhatsApp (canal que o lead citou como o problema a resolver), com confirmação da reunião por WhatsApp ou e-mail, se o lead informar.",
+  "mensagem_abertura": "Hola, buen día. Soy [nombre], de [empresa]. Vi que le interesa automatizar las respuestas a sus clientes por WhatsApp. Trabajamos con inmobiliarias que reciben muchas consultas repetidas y queremos entender su caso en una reunión corta de 20 minutos. ¿Le viene bien hoy o mañana por la tarde?",
+  "perguntas_qualificacao": [
+    "Qual é o prazo que vocês têm em mente para começar a usar a automação?",
+    "Aproximadamente quantas consultas por WhatsApp a imobiliária recebe por dia ou por semana?",
+    "Quem mais participa da decisão além do senhor, ou o senhor decide sozinho?",
+    "Já existe algum orçamento reservado para isso? Vocês mencionaram um valor de referência?",
+    "Hoje o atendimento é feito pela equipe, por outra ferramenta ou de forma mista?",
+    "Qual é o nome do contato e a melhor forma de falar com o senhor para a reunião?"
+  ],
+  "resumo_para_vendedor": "Lead quente, score 7.0/10, rota P1 com prazo de 1 hora útil para o primeiro contato. O interlocutor é o dono e decisor, e a necessidade é automatizar as respostas aos clientes por WhatsApp. Ele pediu reunião, então o objetivo é marcar a data. O orçamento foi mencionado, mas sem valor (null). O prazo não foi informado e é a principal lacuna a cobrir nas perguntas. O nome da empresa e o nome do contato também não foram informados. Atenção: o lead descreveu a necessidade em espanhol, por isso a mensagem de abertura foi escrita nesse idioma; confirmar a língua preferida na primeira conversa. Preencher [nombre] e [empresa] antes do envio."
+}
+
+
+Problema encontrado: mensagem com marcador não preenchido (ex.: [Nome]); os únicos marcadores aceitos são {{nome_vendedor}} e {{empresa_vendedor}}; mensagem cita números que não vieram do lead (durações, prazos, preços ou métricas criam compromisso não autorizado): ['20']
+Responda novamente ao prompt, corrigindo o problema. Entregue apenas o JSON pedido.
+=================== FIM DO PROMPT ===================

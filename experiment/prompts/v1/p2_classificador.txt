@@ -1,0 +1,16 @@
+### CONTEXTO
+Você trabalha para uma empresa que vende automação de atendimento com IA para pequenas e médias empresas. O time de vendas prioriza os contatos pela temperatura do lead: quente, morno ou frio.
+
+### INSTRUÇÃO
+Classifique a temperatura do lead como "frio", "morno" ou "quente", usando o perfil extraído e a mensagem original.
+
+### DADOS DE ENTRADA
+Perfil extraído:
+{{perfil}}
+
+Mensagem original do lead:
+{{mensagem}}
+
+### FORMATO DE SAÍDA
+Responda em JSON, neste formato:
+{"temperatura": "frio | morno | quente", "confianca": 0.0, "justificativa": "explicação curta"}

@@ -1,0 +1,15 @@
+{
+  "acao_principal": "Ligar para o lead dentro da 1 hora útil para confirmar nome, empresa e cargo, entender o escopo da proposta e agendar uma reunião de apresentação com o closer.",
+  "canal": "WhatsApp (mensagem de abertura) seguido de ligação telefônica",
+  "mensagem_abertura": "Olá, tudo bem? Aqui é [seu nome], closer da [nome da sua empresa]. Vi que você está buscando uma ferramenta de automação de atendimento ao cliente e que o orçamento já está aprovado, então quero entender o seu cenário para montar uma proposta alinhada à sua necessidade. Você teria 15 minutos esta semana para uma conversa rápida?",
+  "perguntas_qualificacao": [
+    "Qual é o seu nome completo e o seu cargo na empresa?",
+    "Qual é o nome da empresa e qual o seu segmento de atuação?",
+    "Qual o volume aproximado de atendimentos por dia ou por mês que a ferramenta precisaria cobrir?",
+    "Quais canais de atendimento vocês usam hoje (WhatsApp, telefone, e-mail, site, redes sociais)?",
+    "Quem mais participa da decisão de compra e qual é o processo de aprovação interno?",
+    "Qual é o prazo que vocês têm em mente para começar a usar a solução?",
+    "Existe alguma ferramenta de atendimento ou CRM que a nova solução precise integrar?"
+  ],
+  "resumo_para_vendedor": "Lead quente, score 9,25 de 10, rota P1 com prazo de primeiro contato de 1 hora útil, atribuído ao closer. O lead é influenciador da decisão, não o decisor final, e já pediu uma proposta para ferramenta de automação de atendimento ao cliente. O orçamento está aprovado e o prazo de contratação é de até 30 dias. Nome, empresa, cargo e valor do orçamento não foram extraídos (campos nulos), então a primeira ligação deve confirmar esses dados e identificar o decisor final. Priorize o contato, mapeie quem aprova a compra e avance rapidamente para a reunião de apresentação da proposta."
+}

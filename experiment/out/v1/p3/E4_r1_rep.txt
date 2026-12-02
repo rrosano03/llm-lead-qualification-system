@@ -1,0 +1,14 @@
+{
+  "acao_principal": "Fazer o primeiro contato com o lead dentro de 1 hora útil, pelo closer, para entender a necessidade de bot de atendimento para WhatsApp, levantar a faixa de orçamento (ainda não mencionada) e propor uma conversa rápida de diagnóstico com o dono da loja.",
+  "canal": "WhatsApp, com ligação de follow-up caso não haja resposta na mesma janela de atendimento.",
+  "mensagem_abertura": "Olá, tudo bem? Aqui é {{nome_vendedor}}, da {{empresa_vendedor}}. Vi que você está buscando um bot de atendimento para WhatsApp para a sua loja e acredito que podemos ajudar com isso. Você teria uma conversa rápida nesta semana para eu entender como o atendimento funciona hoje e mostrar como a automação pode ser aplicada? Antes disso, me conta: qual é o seu nome e o nome da loja?",
+  "perguntas_qualificacao": [
+    "Qual é o seu nome completo e o nome da loja?",
+    "Qual é a faixa de investimento que você tem em mente para essa automação?",
+    "Hoje, quantas mensagens por dia a loja recebe no WhatsApp e quem responde?",
+    "Qual é o principal problema que você quer resolver: tempo de resposta, volume de dúvidas repetidas ou vendas perdidas?",
+    "Você precisa que o bot se integre a algum sistema, como estoque, pedidos ou CRM?",
+    "Quem mais participa da decisão de compra e qual é a data em que você gostaria de começar?"
+  ],
+  "resumo_para_vendedor": "Lead quente com score 8.0 de 10, roteado como P1 para o closer, com prazo de 1 hora útil para o primeiro contato. O contato é o dono da loja e decisor, e busca um bot de atendimento para WhatsApp por meio de um orçamento, com prazo de até 30 dias. Nome do contato e nome da empresa ainda não foram informados, e o orçamento não foi mencionado; esses dois pontos são prioridade na primeira conversa. Use a mensagem de abertura para validar o interesse e marcar uma conversa curta de diagnóstico, sem apresentar preço antes de entender o escopo."
+}

@@ -1,0 +1,1 @@
+{"acao_principal": "Nenhum contato individual; manter o lead na régua de nutrição do marketing", "canal": "nenhum", "mensagem_abertura": "", "perguntas_qualificacao": [], "resumo_para_vendedor": "Lead P4, temperatura frio e score 0 de 10, sem empresa, contato, necessidade, decisor ou orçamento identificados. Sem ação humana: o lead segue na régua de nutrição do marketing."}

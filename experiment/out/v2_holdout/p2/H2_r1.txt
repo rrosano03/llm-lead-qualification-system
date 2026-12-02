@@ -1,0 +1,11 @@
+{
+  "raciocinio": {
+    "pedido_concreto": {"valor": false, "porque": "tipo_pedido é informacao; pergunta sobre demo, sem pedido formal"},
+    "urgencia_ou_decisao": {"valor": false, "porque": "Decisor desconhecido, sem verba e prazo acima de 90 dias"},
+    "interesse": {"valor": false, "porque": "Sem pedido concreto e necessidade não preenchida"},
+    "correcao_pela_mensagem": "nenhuma"
+  },
+  "temperatura": "frio",
+  "confianca": 0.9,
+  "justificativa": "Pesquisa inicial sem pedido concreto, sem verba, sem decisor e prazo acima de 90 dias."
+}

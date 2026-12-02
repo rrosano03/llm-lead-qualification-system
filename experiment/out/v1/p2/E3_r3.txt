@@ -1,0 +1,1 @@
+{"temperatura": "quente", "confianca": 0.92, "justificativa": "O orçamento já foi aprovado pelo CFO, há pedido de proposta com prazo de sexta-feira e solicitação de call para amanhã, com necessidade clara (automação de atendimento) e prazo até 30 dias. O nível de decisão é desconhecido, o que reduz um pouco a confiança."}

@@ -1,0 +1,60 @@
+Você está participando de um experimento de avaliação de prompts como o MODELO SOB TESTE.
+Abaixo, entre as linhas de marcação, está um prompt. Responda a ele exatamente como você responderia, seguindo tudo o que ele pede. Não comente o experimento.
+
+=================== INÍCIO DO PROMPT ===================
+### CONTEXTO
+Você apoia o time de vendas de uma empresa que vende automação de atendimento com IA para pequenas e médias empresas. O time tem SDRs, que qualificam leads, e closers, que conduzem reuniões e propostas. Cada lead chega com uma rota de prioridade definida pelo sistema.
+
+### INSTRUÇÃO
+Sugira a próxima ação do vendedor para este lead e escreva a mensagem de abertura que ele vai enviar.
+
+### DADOS DE ENTRADA
+Rota: P1 (responsável: closer, prazo para primeiro contato: 1 hora útil)
+Temperatura: quente
+Score: 8.5 de 10
+Perfil extraído:
+{
+ "empresa": "Clínica Sorriso Total",
+ "contato_nome": "Fernanda",
+ "cargo": "gerente de operações",
+ "nivel_decisao": "influenciador",
+ "necessidade": "automatizar o atendimento da recepção, que perde muitas ligações, e organizar o WhatsApp acumulado",
+ "tipo_pedido": "proposta",
+ "orcamento_status": "aprovado",
+ "orcamento_valor_brl": 3000,
+ "prazo_categoria": "31_a_90_dias"
+}
+Informações que ainda faltam: nenhuma
+
+### FORMATO DE SAÍDA
+Responda em JSON, neste formato:
+{
+  "acao_principal": "texto",
+  "canal": "texto",
+  "mensagem_abertura": "texto",
+  "perguntas_qualificacao": ["texto"],
+  "resumo_para_vendedor": "texto"
+}
+
+
+ATENÇÃO: sua resposta anterior a este prompt não pôde ser usada pelo sistema.
+Resposta anterior:
+{
+  "acao_principal": "Ligar para a Fernanda ainda na primeira hora útil (lead P1, temperatura quente, orçamento aprovado e pedido de proposta). O objetivo é confirmar a dor de perda de ligações e o volume de WhatsApp, validar o valor de R$ 3.000 (mensal ou único) e marcar uma reunião curta de apresentação da proposta, identificando também quem dá a palavra final.",
+  "canal": "Ligação telefônica seguida de mensagem no WhatsApp para confirmar o horário da reunião",
+  "mensagem_abertura": "Oi, Fernanda! Tudo bem? Aqui é [seu nome], closer da [nome da empresa]. Vi que a Clínica Sorriso Total está buscando organizar o atendimento da recepção e o WhatsApp acumulado, e podemos montar uma proposta sob medida para isso. Você teria 15 minutos hoje ou amanhã cedo para eu te apresentar a proposta e entender como funciona a rotina da recepção?",
+  "perguntas_qualificacao": [
+    "Quantas ligações a recepção recebe por dia e quantas delas ficam sem resposta nos horários de pico?",
+    "Qual é o volume diário de mensagens no WhatsApp e qual o tempo médio de resposta hoje?",
+    "Quais sistemas a clínica usa hoje para agenda e prontuário, e a automação precisa se integrar a eles?",
+    "O orçamento de R$ 3.000 é um investimento único de implantação ou uma mensalidade?",
+    "Quem além de você participa da decisão final e qual é o processo de aprovação?",
+    "Qual é o prazo desejado para começar a operar, considerando a faixa de 31 a 90 dias informada?"
+  ],
+  "resumo_para_vendedor": "Lead P1 com prazo de 1 hora útil para primeiro contato, a cargo do closer. Fernanda é gerente de operações e influenciadora da decisão, não decisora final, então vale mapear quem aprova. Orçamento de R$ 3.000 já aprovado e pedido de proposta registrado. A dor principal é a perda de ligações na recepção e o acúmulo de WhatsApp. Score 8.5 de 10. Não há informações faltantes, mas o valor (mensal ou único) e o escopo de integrações precisam ser confirmados antes de fechar a proposta."
+}
+
+
+Problema encontrado: mensagem com marcador não preenchido (ex.: [Nome]); os únicos marcadores aceitos são {{nome_vendedor}} e {{empresa_vendedor}}; mensagem cita números que não vieram do lead (durações, prazos, preços ou métricas criam compromisso não autorizado): ['15']
+Responda novamente ao prompt, corrigindo o problema. Entregue apenas o JSON pedido.
+=================== FIM DO PROMPT ===================

@@ -1,0 +1,1 @@
+{"temperatura": "morno", "confianca": 0.65, "justificativa": "Lead é decisor e declara dor concreta e urgente (reclamações diárias de clientes), mas o pedido é apenas informativo, sem orçamento mencionado e sem prazo definido para contratação."}

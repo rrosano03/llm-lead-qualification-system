@@ -1,0 +1,12 @@
+{
+  "acao_principal": "Fazer o primeiro contato dentro do prazo de 4 horas úteis, apresentando-se e confirmando a dor de atendimento da loja, e levantar orçamento e prazo em uma conversa curta antes de agendar uma reunião com o closer.",
+  "canal": "WhatsApp (com ligação de follow-up caso não haja resposta em 24 horas)",
+  "mensagem_abertura": "Olá, tudo bem? Aqui é [nome do SDR], da [nome da empresa]. Vi que vocês estão buscando resolver o atendimento da loja, principalmente com as reclamações diárias dos clientes. Posso fazer duas perguntas rápidas para entender melhor o cenário e ver se faz sentido conversarmos?",
+  "perguntas_qualificacao": [
+    "Quantos atendimentos a loja recebe por dia, em média, e qual é o principal motivo das reclamações?",
+    "Vocês já têm uma verba prevista para resolver esse problema de atendimento?",
+    "Qual é o prazo que vocês esperam para começar a ver melhora no atendimento?",
+    "Quem participa da decisão sobre essa solução além de você?"
+  ],
+  "resumo_para_vendedor": "Lead morno com score 5.0 de 10, rota P2 sob responsabilidade do SDR, com prazo de primeiro contato de 4 horas úteis. O contato é decisor e a necessidade está clara: reclamações diárias de clientes na loja. O pedido é de informação, então ainda não há sinal de compra imediata. Faltam nome do contato, empresa, cargo, orçamento e prazo. Priorize descobrir o orçamento e o prazo na primeira conversa, sem citar valores. Se o lead confirmar verba e urgência, encaminhe ao closer para reunião e proposta."
+}

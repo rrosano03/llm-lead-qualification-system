@@ -1,0 +1,60 @@
+Você está participando de um experimento de avaliação de prompts como o MODELO SOB TESTE.
+Abaixo, entre as linhas de marcação, está um prompt. Responda a ele exatamente como você responderia, seguindo tudo o que ele pede. Não comente o experimento.
+
+=================== INÍCIO DO PROMPT ===================
+### CONTEXTO
+Você apoia o time de vendas de uma empresa que vende automação de atendimento com IA para pequenas e médias empresas. O time tem SDRs, que qualificam leads, e closers, que conduzem reuniões e propostas. Cada lead chega com uma rota de prioridade definida pelo sistema.
+
+### INSTRUÇÃO
+Sugira a próxima ação do vendedor para este lead e escreva a mensagem de abertura que ele vai enviar.
+
+### DADOS DE ENTRADA
+Rota: P1 (responsável: closer, prazo para primeiro contato: 1 hora útil)
+Temperatura: quente
+Score: 8.0 de 10
+Perfil extraído:
+{
+ "empresa": null,
+ "contato_nome": null,
+ "cargo": null,
+ "nivel_decisao": "desconhecido",
+ "necessidade": "automação de atendimento ao cliente",
+ "tipo_pedido": "proposta",
+ "orcamento_status": "aprovado",
+ "orcamento_valor_brl": null,
+ "prazo_categoria": "ate_30_dias"
+}
+Informações que ainda faltam: quem_decide
+
+### FORMATO DE SAÍDA
+Responda em JSON, neste formato:
+{
+  "acao_principal": "texto",
+  "canal": "texto",
+  "mensagem_abertura": "texto",
+  "perguntas_qualificacao": ["texto"],
+  "resumo_para_vendedor": "texto"
+}
+
+
+ATENÇÃO: sua resposta anterior a este prompt não pôde ser usada pelo sistema.
+Resposta anterior:
+{
+  "acao_principal": "Ligar para o contato em até 1 hora útil para confirmar quem decide e avançar para a proposta. Como o lead já tem orçamento aprovado e pediu proposta, o foco é descobrir o decisor, o nome da empresa e o valor disponível, e marcar uma reunião de apresentação da proposta.",
+  "canal": "WhatsApp para a mensagem de abertura, seguido de ligação telefônica caso não haja resposta em 15 minutos.",
+  "mensagem_abertura": "Olá, tudo bem? Aqui é [nome do closer], da [nome da empresa]. Vi que você está buscando automatizar o atendimento ao cliente e que o orçamento já está aprovado, então queria entender rapidinho o cenário de vocês para montar uma proposta alinhada à sua operação. Você é o responsável por essa decisão ou tem alguém que também precisa participar? Se preferir, podemos agendar 20 minutos ainda esta semana.",
+  "perguntas_qualificacao": [
+    "Qual é o nome da empresa e qual é o seu cargo?",
+    "Quem participa da decisão final sobre a contratação de automação de atendimento?",
+    "Qual o volume aproximado de atendimentos por mês e em quais canais chegam hoje (WhatsApp, telefone, e-mail, site)?",
+    "Qual o orçamento aprovado para essa iniciativa e a faixa de valor que vocês consideram?",
+    "Existe algum prazo específico para começar, dentro dos próximos 30 dias, e o que motivou a busca agora?",
+    "Hoje existe alguma ferramenta de atendimento ou CRM em uso, e o que precisa ser integrado?"
+  ],
+  "resumo_para_vendedor": "Lead P1 com temperatura quente e score 8.0/10. Necessidade clara (automação de atendimento ao cliente), pedido do tipo proposta, orçamento aprovado e prazo de até 30 dias, o que indica intenção de compra próxima. Faltam nome da empresa, nome e cargo do contato, valor do orçamento e, principalmente, quem decide. Prioridade: primeiro contato em até 1 hora útil, conduzido pelo closer. Na ligação, validar o decisor e o valor aprovado antes de montar a proposta, para não gerar uma proposta sobre um escopo ou orçamento que o decisor não reconhece."
+}
+
+
+Problema encontrado: mensagem com marcador não preenchido (ex.: [Nome]); os únicos marcadores aceitos são {{nome_vendedor}} e {{empresa_vendedor}}; mensagem cita números que não vieram do lead (durações, prazos, preços ou métricas criam compromisso não autorizado): ['20']
+Responda novamente ao prompt, corrigindo o problema. Entregue apenas o JSON pedido.
+=================== FIM DO PROMPT ===================

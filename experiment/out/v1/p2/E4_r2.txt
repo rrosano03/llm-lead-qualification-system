@@ -1,0 +1,1 @@
+{"temperatura": "quente", "confianca": 0.9, "justificativa": "O lead é o decisor (dono da loja), tem uma necessidade clara (bot de atendimento para WhatsApp para substituir a atendente que saiu), pediu orçamento e tem prazo de até 30 dias, com urgência expressa na mensagem (\"preciso pra ontem\"). O orçamento não foi mencionado, o que reduz um pouco a confiança."}

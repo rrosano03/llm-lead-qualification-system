@@ -1,0 +1,14 @@
+{
+  "acao_principal": "Fazer o primeiro contato com o dono da loja dentro do prazo de 1 hora útil, por WhatsApp, para confirmar nome e empresa, entender o volume de atendimento e o orçamento, e propor uma demonstração curta com o closer. Como o lead é P1, quente e decisor, o closer deve assumir a conversa diretamente, sem qualificação adicional do SDR.",
+  "canal": "WhatsApp (mesmo canal que o lead quer automatizar, o que mostra o produto na prática). Se não houver resposta dentro do prazo combinado pelo time, ligar para o número do cadastro.",
+  "mensagem_abertura": "Olá, tudo bem? Aqui é {{nome_vendedor}}, do time da {{empresa_vendedor}}. Vi que você está procurando um bot de atendimento para o WhatsApp da sua loja, para substituir a atendente que saiu. Posso te mostrar rapidamente como ele funciona e entender se faz sentido para o seu caso? Qual horário fica melhor para você, hoje ou amanhã?",
+  "perguntas_qualificacao": [
+    "Qual é o orçamento que você tem em mente para essa solução?",
+    "Quantas mensagens ou conversas por dia chegam no WhatsApp da loja, mais ou menos?",
+    "Hoje o atendimento usa o WhatsApp Business comum ou já existe uma API ou sistema conectado?",
+    "Quais perguntas mais se repetem no atendimento, como preços, horários, pedidos ou status de entrega?",
+    "Em que momento você precisa que o bot esteja funcionando, considerando o prazo que você tem em mente?",
+    "Além de você, mais alguém participa da decisão de contratar?"
+  ],
+  "resumo_para_vendedor": "Lead P1, temperatura quente, score alto. Contato: dono da loja, decisor, nome e empresa ainda não informados. Necessidade clara: bot de atendimento automatizado no WhatsApp para substituir uma atendente que saiu. Pedido de orçamento, com prazo de até 30 dias. Orçamento não mencionado e ainda precisa ser descoberto. Prioridade: primeiro contato em até 1 hora útil. Na conversa, confirmar nome e empresa, levantar volume de mensagens e orçamento, e propor demonstração. Não prometer valores antes de entender o escopo."
+}

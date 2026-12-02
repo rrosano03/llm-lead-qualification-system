@@ -1,0 +1,11 @@
+{
+  "raciocinio": {
+    "pedido_concreto": {"valor": false, "porque": "tipo_pedido é informacao, fora das categorias de pedido concreto"},
+    "urgencia_ou_decisao": {"valor": true, "porque": "prazo_categoria é ate_30_dias; decisor e orçamento não se confirmam"},
+    "interesse": {"valor": true, "porque": "necessidade preenchida: resolver o atendimento da loja"},
+    "correcao_pela_mensagem": "nenhuma"
+  },
+  "temperatura": "morno",
+  "confianca": 0.9,
+  "justificativa": "Lead sem pedido concreto, apenas pergunta informativa; necessidade preenchida e prazo até 30 dias geram interesse, sem decisor ou orçamento."
+}

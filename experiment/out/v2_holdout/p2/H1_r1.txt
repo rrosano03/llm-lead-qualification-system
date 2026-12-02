@@ -1,0 +1,11 @@
+{
+  "raciocinio": {
+    "pedido_concreto": {"valor": true, "porque": "Tipo de pedido é proposta, item da lista de pedidos concretos."},
+    "urgencia_ou_decisao": {"valor": true, "porque": "Perfil é decisor, orçamento aprovado e prazo de até 30 dias."},
+    "interesse": {"valor": true, "porque": "Pedido concreto é verdadeiro, logo há interesse."},
+    "correcao_pela_mensagem": "nenhuma"
+  },
+  "temperatura": "quente",
+  "confianca": 0.9,
+  "justificativa": "Sócia decisora pede proposta com orçamento aprovado e início em dezembro, atendendo passos 1 e 2."
+}

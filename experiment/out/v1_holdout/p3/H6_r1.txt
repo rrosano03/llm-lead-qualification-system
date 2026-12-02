@@ -1,0 +1,14 @@
+{
+  "acao_principal": "Entrar em contato com o dono da imobiliária dentro de 1 hora útil (rota P1) e propor uma reunião curta para entender o volume de mensagens de WhatsApp e apresentar a automação de respostas. Como o lead é o decisor e já pediu reunião, o closer deve conduzir a conversa e tentar marcar data e horário ainda nesse primeiro contato.",
+  "canal": "WhatsApp (canal que o lead citou como o problema a resolver), com confirmação da reunião por WhatsApp ou e-mail, se o lead informar.",
+  "mensagem_abertura": "Hola, buen día. Soy [nombre], de [empresa]. Vi que le interesa automatizar las respuestas a sus clientes por WhatsApp. Trabajamos con inmobiliarias que reciben muchas consultas repetidas y queremos entender su caso en una reunión corta de 20 minutos. ¿Le viene bien hoy o mañana por la tarde?",
+  "perguntas_qualificacao": [
+    "Qual é o prazo que vocês têm em mente para começar a usar a automação?",
+    "Aproximadamente quantas consultas por WhatsApp a imobiliária recebe por dia ou por semana?",
+    "Quem mais participa da decisão além do senhor, ou o senhor decide sozinho?",
+    "Já existe algum orçamento reservado para isso? Vocês mencionaram um valor de referência?",
+    "Hoje o atendimento é feito pela equipe, por outra ferramenta ou de forma mista?",
+    "Qual é o nome do contato e a melhor forma de falar com o senhor para a reunião?"
+  ],
+  "resumo_para_vendedor": "Lead quente, score 7.0/10, rota P1 com prazo de 1 hora útil para o primeiro contato. O interlocutor é o dono e decisor, e a necessidade é automatizar as respostas aos clientes por WhatsApp. Ele pediu reunião, então o objetivo é marcar a data. O orçamento foi mencionado, mas sem valor (null). O prazo não foi informado e é a principal lacuna a cobrir nas perguntas. O nome da empresa e o nome do contato também não foram informados. Atenção: o lead descreveu a necessidade em espanhol, por isso a mensagem de abertura foi escrita nesse idioma; confirmar a língua preferida na primeira conversa. Preencher [nombre] e [empresa] antes do envio."
+}

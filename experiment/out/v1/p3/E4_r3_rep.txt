@@ -1,0 +1,14 @@
+{
+  "acao_principal": "Closer deve fazer o primeiro contato em até 1 hora útil, por ser lead P1 quente com score 8.0 e falar com o decisor (dono da loja). O objetivo é confirmar a necessidade de bot de atendimento para WhatsApp, descobrir o orçamento disponível e agendar uma reunião curta de diagnóstico.",
+  "canal": "WhatsApp",
+  "mensagem_abertura": "Oi, tudo bem? Vi que você procurou um bot de atendimento para WhatsApp para a sua loja. Sou closer da equipe de automação de atendimento com IA e posso te ajudar a entender se faz sentido para o seu caso. Você tem alguns minutos essa semana para uma conversa rápida? Se preferir, me conta por aqui qual é o maior gargalo hoje no atendimento dos seus clientes.",
+  "perguntas_qualificacao": [
+    "Qual é o principal motivo de você buscar um bot agora: volume de mensagens, demora nas respostas ou perda de vendas fora do horário?",
+    "Quantas conversas por dia chegam no WhatsApp da loja, aproximadamente?",
+    "Quem atende hoje essas mensagens e quantas pessoas estão envolvidas no atendimento?",
+    "Você já tem um valor de investimento em mente para essa solução ou uma faixa que considera adequada?",
+    "Você é o único responsável pela decisão final ou precisa envolver outra pessoa, como sócio ou gerente?",
+    "Para quando você gostaria de ter a solução funcionando?"
+  ],
+  "resumo_para_vendedor": "Lead P1, temperatura quente, score 8.0/10. Contato é o dono da loja (decisor), com necessidade clara de bot de atendimento para WhatsApp e prazo de implantação de até 30 dias. Pedido de orçamento, mas o orçamento não foi mencionado e ainda precisa ser levantado. Nome da empresa e do contato não foram informados: confirme esses dados no primeiro contato. Prazo para o primeiro contato: 1 hora útil."
+}

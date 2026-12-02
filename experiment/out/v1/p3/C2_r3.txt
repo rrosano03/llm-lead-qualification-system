@@ -1,0 +1,13 @@
+{
+  "acao_principal": "Fazer contato imediato pelo closer responsável (prazo de 1 hora útil) e propor uma reunião curta com o Ricardo, focando na dor de o chatbot atual cair quase toda semana e já ter causado perda de vendas. Aproveitar a reunião para levantar o orçamento, que ainda não foi mencionado.",
+  "canal": "WhatsApp (primeiro contato), com confirmação de horário para reunião por ligação ou videochamada",
+  "mensagem_abertura": "Olá, Ricardo! Tudo bem? Aqui é [nome do closer], da [nome da empresa]. Vi que você comentou sobre a dificuldade com o chatbot atual da Auto Peças Ricardo & Filhos, que cai quase toda semana e já fez vocês perderem vendas. Isso é bem frustrante, ainda mais para quem depende do atendimento para vender. Trabalhamos justamente com automação de atendimento com IA para pequenas e médias empresas, com foco em estabilidade e continuidade. Você teria 20 minutos esta semana para uma conversa rápida? Posso me adaptar ao melhor horário para você.",
+  "perguntas_qualificacao": [
+    "Qual é a faixa de investimento que vocês consideram para resolver essa questão do atendimento?",
+    "Hoje o chatbot atende quais canais (WhatsApp, site, Instagram) e qual volume aproximado de contatos por dia?",
+    "Quantas vendas vocês estimam ter perdido por causa das quedas do chatbot nos últimos meses?",
+    "Quem mais participa da decisão além de você, e qual é o prazo que vocês têm em mente para trocar a solução?",
+    "Existe algum sistema (CRM, ERP ou planilha) que o novo atendimento precisaria integrar?"
+  ],
+  "resumo_para_vendedor": "Lead quente (score 8.0/10, rota P1, prazo de primeiro contato de 1 hora útil). Ricardo é dono e decisor, e pediu reunião. A dor é clara: o chatbot atual cai quase toda semana e já causou perda de vendas. Prazo de decisão em até 30 dias. Ponto em aberto: orçamento não mencionado, então a prioridade na reunião é levantar a faixa de investimento e o impacto financeiro das perdas. Abordar com empatia sobre a dor e avançar rápido para a reunião, pois o lead está em janela de decisão curta."
+}

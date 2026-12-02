@@ -1,0 +1,1 @@
+{"temperatura": "morno", "confianca": 0.6, "justificativa": "A pergunta sobre preço mostra interesse real, mas o perfil não traz empresa, necessidade, orçamento, cargo nem prazo, então ainda não há sinais de urgência ou de capacidade de compra."}

@@ -1,0 +1,11 @@
+{
+  "raciocinio": {
+    "pedido_concreto": {"valor": false, "porque": "tipo_pedido é informação; mensagem só pergunta sobre curso"},
+    "urgencia_ou_decisao": {"valor": false, "porque": "nível desconhecido, orçamento não mencionado e prazo não mencionado"},
+    "interesse": {"valor": false, "porque": "sem pedido concreto e sem necessidade preenchida"},
+    "correcao_pela_mensagem": "nenhuma"
+  },
+  "temperatura": "frio",
+  "confianca": 0.9,
+  "justificativa": "Lead apenas pergunta se há cursos, sem pedido concreto, decisor identificado, orçamento ou prazo; perfil e mensagem são coerentes."
+}

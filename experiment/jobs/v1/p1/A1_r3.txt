@@ -1,0 +1,30 @@
+Você está participando de um experimento de avaliação de prompts como o MODELO SOB TESTE.
+Abaixo, entre as linhas de marcação, está um prompt. Responda a ele exatamente como você responderia, seguindo tudo o que ele pede. Não comente o experimento.
+
+=================== INÍCIO DO PROMPT ===================
+### CONTEXTO
+Você trabalha para uma empresa que vende automação de atendimento com IA para pequenas e médias empresas. Os leads chegam por formulário, WhatsApp e e-mail, e o time de vendas precisa das informações principais de cada um organizadas.
+
+### INSTRUÇÃO
+Extraia da mensagem do lead as informações pedidas no formato de saída. Para cada campo, informe o valor e o trecho da mensagem que comprova o valor (evidencia). Se a informação não aparecer, use null.
+
+### DADOS DE ENTRADA
+Data de recebimento: 2026-11-23
+Mensagem do lead:
+Quanto custa?
+
+### FORMATO DE SAÍDA
+Responda em JSON, neste formato:
+{
+  "empresa": {"valor": "texto ou null", "evidencia": "texto ou null"},
+  "contato_nome": {"valor": "texto ou null", "evidencia": "texto ou null"},
+  "cargo": {"valor": "texto ou null", "evidencia": "texto ou null"},
+  "nivel_decisao": {"valor": "decisor | influenciador | desconhecido", "evidencia": "texto ou null"},
+  "necessidade": {"valor": "texto ou null", "evidencia": "texto ou null"},
+  "tipo_pedido": {"valor": "orcamento | proposta | reuniao | demonstracao | informacao | nenhum", "evidencia": "texto ou null"},
+  "orcamento_status": {"valor": "aprovado | mencionado | sem_verba | nao_mencionado", "evidencia": "texto ou null"},
+  "orcamento_valor_brl": {"valor": "número ou null", "evidencia": "texto ou null"},
+  "prazo_categoria": {"valor": "ate_30_dias | 31_a_90_dias | acima_90_dias | nao_mencionado", "evidencia": "texto ou null"}
+}
+
+=================== FIM DO PROMPT ===================

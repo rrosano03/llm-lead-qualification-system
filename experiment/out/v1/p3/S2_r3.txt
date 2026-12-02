@@ -1,0 +1,12 @@
+{
+  "acao_principal": "Fazer o primeiro contato dentro do prazo de 2 dias úteis, oferecendo o material solicitado sem pressionar por venda, e qualificar de forma leve quem decide, orçamento e prazo. Como o lead é frio e a necessidade é acadêmica, não encaminhar para closer nesta etapa.",
+  "canal": "E-mail (ou WhatsApp, se o contato tiver esse canal disponível)",
+  "mensagem_abertura": "Olá, tudo bem? Vi que você está buscando material sobre chatbots para um trabalho acadêmico. Sou do time de atendimento da nossa empresa e posso te enviar um material introdutório sobre como funcionam os chatbots de atendimento com IA, com conceitos básicos e exemplos de uso em pequenas e médias empresas. Se quiser, também posso indicar algumas referências. Você me conta um pouco mais sobre o trabalho?",
+  "perguntas_qualificacao": [
+    "Você está escrevendo o trabalho de forma individual ou representa alguma empresa?",
+    "Qual é o foco do trabalho: teoria sobre chatbots, estudo de caso em alguma empresa ou comparação de ferramentas?",
+    "Qual é o prazo de entrega do trabalho?",
+    "Além do trabalho, a sua empresa já pensa em automatizar parte do atendimento? Se sim, quem costuma participar dessa decisão?"
+  ],
+  "resumo_para_vendedor": "Lead frio, score 3.0/10, sem empresa, cargo ou decisor identificados. O pedido é informativo (material sobre chatbots para trabalho acadêmico), sem orçamento nem prazo de compra. Recomendação: tratar como P3, enviar o material com tom educativo e sem pitch comercial, registrar as respostas às perguntas de qualificação e reclassificar apenas se surgir empresa real, decisor ou necessidade de compra. Não gastar tempo de closer neste momento."
+}

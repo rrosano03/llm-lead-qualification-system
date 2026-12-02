@@ -1,0 +1,11 @@
+{
+  "raciocinio": {
+    "pedido_concreto": {"valor": true, "porque": "tipo_pedido é proposta, que é pedido concreto"},
+    "urgencia_ou_decisao": {"valor": true, "porque": "orcamento_status é aprovado, confirmado pela mensagem do CFO"},
+    "interesse": {"valor": true, "porque": "pedido_concreto é verdadeiro"},
+    "correcao_pela_mensagem": "nenhuma"
+  },
+  "temperatura": "quente",
+  "confianca": 0.9,
+  "justificativa": "Pedido concreto de proposta somado a orçamento aprovado pelo CFO, sem contradição no perfil."
+}

@@ -1,0 +1,14 @@
+{
+  "acao_principal": "Ligar para o Ricardo, que é o decisor, dentro do prazo de 1 hora útil do primeiro contato, para se apresentar e propor uma reunião curta focada em resolver as quedas do chatbot atual. Logo após a ligação, enviar uma mensagem com opções de horário e, durante a conversa, levantar o orçamento sem pressionar.",
+  "canal": "WhatsApp, com ligação telefônica em seguida caso ele não responda em poucos minutos",
+  "mensagem_abertura": "Olá, Ricardo! Tudo bem? Aqui é {{nome_vendedor}}, da {{empresa_vendedor}}. Vi que a Auto Peças Ricardo & Filhos está buscando substituir o chatbot de atendimento, que vem caindo com frequência e já afetou as vendas. Podemos conversar sobre como a nossa automação de atendimento com IA resolve esse problema de forma estável? Qual horário seria melhor para você esta semana?",
+  "perguntas_qualificacao": [
+    "Qual é a faixa de investimento que vocês têm em mente para essa substituição?",
+    "Hoje, quantos atendimentos por dia o chatbot cobre e por quais canais (WhatsApp, site, telefone)?",
+    "Além de você, há mais alguém que participa da decisão ou da aprovação de compra?",
+    "Quanto tempo a instalação atual parada custou em vendas nas últimas quedas?",
+    "Qual é o prazo ideal para ter a nova solução funcionando?",
+    "Que sistemas o atendimento precisa acessar, como estoque, catálogo ou CRM?"
+  ],
+  "resumo_para_vendedor": "Lead quente, score 8.0/10, rota P1 com prazo de 1 hora útil para o primeiro contato. Ricardo é o dono e decisor, pediu reunião e quer resolver um problema concreto: o chatbot atual cai quase toda semana e já causou perda de vendas. Prazo de decisão em até 30 dias. O orçamento não foi mencionado e é a principal informação faltante, então deve ser levantado logo na primeira conversa, sem pressionar. Usar a dor da queda e da perda de vendas como ponto de partida e tratar a reunião como diagnóstico rápido."
+}

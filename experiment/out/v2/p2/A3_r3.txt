@@ -1,0 +1,11 @@
+{
+  "raciocinio": {
+    "pedido_concreto": {"valor": false, "porque": "Pede só informação sobre o serviço; não há pedido concreto."},
+    "urgencia_ou_decisao": {"valor": true, "porque": "Prazo declarado de até 30 dias atende ao critério."},
+    "interesse": {"valor": true, "porque": "Necessidade preenchida: melhorar o atendimento da loja."},
+    "correcao_pela_mensagem": "nenhuma"
+  },
+  "temperatura": "morno",
+  "confianca": 0.9,
+  "justificativa": "Lead morno: pede apenas informações, sem orçamento ou reunião; tem necessidade clara e prazo de até 30 dias."
+}

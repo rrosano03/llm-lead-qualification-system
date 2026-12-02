@@ -1,0 +1,11 @@
+{
+  "raciocinio": {
+    "pedido_concreto": {"valor": true, "porque": "tipo_pedido é demonstração, que está na lista de pedidos concretos"},
+    "urgencia_ou_decisao": {"valor": false, "porque": "Nível influenciador, orçamento não mencionado, prazo acima de 90 dias."},
+    "interesse": {"valor": true, "porque": "Pedido concreto de demonstração torna o interesse verdadeiro."},
+    "correcao_pela_mensagem": "nenhuma"
+  },
+  "temperatura": "morno",
+  "confianca": 0.9,
+  "justificativa": "Pediu demonstração, mas não é decisora, não há orçamento aprovado e o prazo é acima de 90 dias."
+}

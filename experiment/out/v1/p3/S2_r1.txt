@@ -1,0 +1,13 @@
+{
+  "acao_principal": "Fazer o primeiro contato dentro do prazo de 2 dias úteis, enviando material de referência sobre chatbots e, na mesma mensagem, uma pergunta curta para entender o contexto. O lead é frio, com score 3.0, e o pedido é informativo (material para trabalho acadêmico), então não há sinal de compra. Não agendar reunião nem enviar proposta neste momento.",
+  "canal": "E-mail (ou formulário de origem, se o lead tiver chegado por ele). Usar WhatsApp apenas se o lead tiver informado um número e tiver aberto esse canal.",
+  "mensagem_abertura": "Olá, tudo bem? Vi que você pediu materiais sobre chatbots para um trabalho acadêmico. Vou te enviar um material de referência que cobre os conceitos básicos de atendimento automatizado com IA e como ele costuma ser usado em pequenas e médias empresas. Se quiser, me conta em poucas palavras qual é o tema do seu trabalho e em que área ele se encaixa, assim consigo indicar algo mais específico. Fico à disposição para qualquer dúvida.",
+  "perguntas_qualificacao": [
+    "Qual é o tema do seu trabalho e qual área ou disciplina ele envolve?",
+    "Você está pesquisando isso por interesse próprio ou também avalia a implantação de uma solução na sua empresa ou na empresa onde trabalha?",
+    "Se houver interesse em implantar, qual é a empresa, qual é o seu cargo e quem participa da decisão sobre ferramentas de atendimento?",
+    "Existe alguma data ou prazo em que vocês precisariam de uma solução em funcionamento?",
+    "Já existe um orçamento previsto para esse tipo de projeto, ou ainda não foi definido?"
+  ],
+  "resumo_para_vendedor": "Lead frio, rota P3, score 3.0/10, sem empresa, contato, cargo ou orçamento identificados. O pedido é de material informativo para trabalho acadêmico, sem intenção de compra declarada. Faltam quem decide, orçamento e prazo. Responsável: SDR, com primeiro contato em até 2 dias úteis. Enviar o material com uma mensagem curta e as perguntas de qualificação. Se o lead responder com contexto de empresa, cargo ou interesse em implantar, reclassificar e encaminhar ao closer. Caso contrário, manter em nutrição leve e não investir tempo de reunião."
+}

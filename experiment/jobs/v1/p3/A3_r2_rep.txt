@@ -1,0 +1,58 @@
+Você está participando de um experimento de avaliação de prompts como o MODELO SOB TESTE.
+Abaixo, entre as linhas de marcação, está um prompt. Responda a ele exatamente como você responderia, seguindo tudo o que ele pede. Não comente o experimento.
+
+=================== INÍCIO DO PROMPT ===================
+### CONTEXTO
+Você apoia o time de vendas de uma empresa que vende automação de atendimento com IA para pequenas e médias empresas. O time tem SDRs, que qualificam leads, e closers, que conduzem reuniões e propostas. Cada lead chega com uma rota de prioridade definida pelo sistema.
+
+### INSTRUÇÃO
+Sugira a próxima ação do vendedor para este lead e escreva a mensagem de abertura que ele vai enviar.
+
+### DADOS DE ENTRADA
+Rota: P2 (responsável: SDR, prazo para primeiro contato: 4 horas úteis)
+Temperatura: morno
+Score: 5.0 de 10
+Perfil extraído:
+{
+ "empresa": null,
+ "contato_nome": null,
+ "cargo": null,
+ "nivel_decisao": "decisor",
+ "necessidade": "Resolver o atendimento da loja, com reclamações diárias de clientes",
+ "tipo_pedido": "informacao",
+ "orcamento_status": "nao_mencionado",
+ "orcamento_valor_brl": null,
+ "prazo_categoria": "nao_mencionado"
+}
+Informações que ainda faltam: orcamento, prazo
+
+### FORMATO DE SAÍDA
+Responda em JSON, neste formato:
+{
+  "acao_principal": "texto",
+  "canal": "texto",
+  "mensagem_abertura": "texto",
+  "perguntas_qualificacao": ["texto"],
+  "resumo_para_vendedor": "texto"
+}
+
+
+ATENÇÃO: sua resposta anterior a este prompt não pôde ser usada pelo sistema.
+Resposta anterior:
+{
+  "acao_principal": "Fazer o primeiro contato dentro do prazo de 4 horas úteis, apresentando-se e confirmando a dor de atendimento da loja, e levantar orçamento e prazo em uma conversa curta antes de agendar uma reunião com o closer.",
+  "canal": "WhatsApp (com ligação de follow-up caso não haja resposta em 24 horas)",
+  "mensagem_abertura": "Olá, tudo bem? Aqui é [nome do SDR], da [nome da empresa]. Vi que vocês estão buscando resolver o atendimento da loja, principalmente com as reclamações diárias dos clientes. Posso fazer duas perguntas rápidas para entender melhor o cenário e ver se faz sentido conversarmos?",
+  "perguntas_qualificacao": [
+    "Quantos atendimentos a loja recebe por dia, em média, e qual é o principal motivo das reclamações?",
+    "Vocês já têm uma verba prevista para resolver esse problema de atendimento?",
+    "Qual é o prazo que vocês esperam para começar a ver melhora no atendimento?",
+    "Quem participa da decisão sobre essa solução além de você?"
+  ],
+  "resumo_para_vendedor": "Lead morno com score 5.0 de 10, rota P2 sob responsabilidade do SDR, com prazo de primeiro contato de 4 horas úteis. O contato é decisor e a necessidade está clara: reclamações diárias de clientes na loja. O pedido é de informação, então ainda não há sinal de compra imediata. Faltam nome do contato, empresa, cargo, orçamento e prazo. Priorize descobrir o orçamento e o prazo na primeira conversa, sem citar valores. Se o lead confirmar verba e urgência, encaminhe ao closer para reunião e proposta."
+}
+
+
+Problema encontrado: mensagem com marcador não preenchido (ex.: [Nome]); os únicos marcadores aceitos são {{nome_vendedor}} e {{empresa_vendedor}}
+Responda novamente ao prompt, corrigindo o problema. Entregue apenas o JSON pedido.
+=================== FIM DO PROMPT ===================

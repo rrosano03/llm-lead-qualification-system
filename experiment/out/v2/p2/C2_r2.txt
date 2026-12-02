@@ -1,0 +1,11 @@
+{
+  "raciocinio": {
+    "pedido_concreto": {"valor": true, "porque": "tipo_pedido é reuniao, que é pedido concreto"},
+    "urgencia_ou_decisao": {"valor": true, "porque": "nivel_decisao é decisor e prazo até 30 dias"},
+    "interesse": {"valor": true, "porque": "pedido concreto de reunião e necessidade preenchida"},
+    "correcao_pela_mensagem": "nenhuma"
+  },
+  "temperatura": "quente",
+  "confianca": 0.9,
+  "justificativa": "Pedido concreto de reunião somado a decisor com prazo até 30 dias. A mensagem confirma que Ricardo, dono, decide a troca do fornecedor."
+}

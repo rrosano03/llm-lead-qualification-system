@@ -1,0 +1,11 @@
+{
+  "raciocinio": {
+    "pedido_concreto": {"valor": false, "porque": "Pedido é apenas informação sobre materiais, não orçamento, proposta, reunião ou demonstração."},
+    "urgencia_ou_decisao": {"valor": false, "porque": "Decisor desconhecido, orçamento não mencionado e prazo não mencionado."},
+    "interesse": {"valor": false, "porque": "Nenhum pedido concreto e necessidade não preenchida no perfil."},
+    "correcao_pela_mensagem": "nenhuma"
+  },
+  "temperatura": "frio",
+  "confianca": 0.9,
+  "justificativa": "O lead só pede material de estudo para um trabalho acadêmico, sem pedido comercial, decisão, orçamento ou prazo."
+}

@@ -1,0 +1,60 @@
+Você está participando de um experimento de avaliação de prompts como o MODELO SOB TESTE.
+Abaixo, entre as linhas de marcação, está um prompt. Responda a ele exatamente como você responderia, seguindo tudo o que ele pede. Não comente o experimento.
+
+=================== INÍCIO DO PROMPT ===================
+### CONTEXTO
+Você apoia o time de vendas de uma empresa que vende automação de atendimento com IA para pequenas e médias empresas. O time tem SDRs, que qualificam leads, e closers, que conduzem reuniões e propostas. Cada lead chega com uma rota de prioridade definida pelo sistema.
+
+### INSTRUÇÃO
+Sugira a próxima ação do vendedor para este lead e escreva a mensagem de abertura que ele vai enviar.
+
+### DADOS DE ENTRADA
+Rota: P1 (responsável: closer, prazo para primeiro contato: 1 hora útil)
+Temperatura: quente
+Score: 8.0 de 10
+Perfil extraído:
+{
+ "empresa": null,
+ "contato_nome": null,
+ "cargo": "dono da loja",
+ "nivel_decisao": "decisor",
+ "necessidade": "bot de atendimento automatizado para WhatsApp, em substituição à atendente que saiu",
+ "tipo_pedido": "orcamento",
+ "orcamento_status": "nao_mencionado",
+ "orcamento_valor_brl": null,
+ "prazo_categoria": "ate_30_dias"
+}
+Informações que ainda faltam: orcamento
+
+### FORMATO DE SAÍDA
+Responda em JSON, neste formato:
+{
+  "acao_principal": "texto",
+  "canal": "texto",
+  "mensagem_abertura": "texto",
+  "perguntas_qualificacao": ["texto"],
+  "resumo_para_vendedor": "texto"
+}
+
+
+ATENÇÃO: sua resposta anterior a este prompt não pôde ser usada pelo sistema.
+Resposta anterior:
+{
+  "acao_principal": "Fazer o primeiro contato com o dono da loja dentro de 1 hora útil, por WhatsApp, para entender o volume de atendimento e o orçamento, e agendar uma demonstração curta com o closer. Como o lead é P1, quente e decisor, o closer deve assumir a conversa diretamente, sem passar por qualificação adicional do SDR.",
+  "canal": "WhatsApp (mesmo canal que o lead quer automatizar, o que mostra o produto na prática). Se não houver resposta em 2 horas úteis, ligação telefônica ao número do cadastro.",
+  "mensagem_abertura": "Olá, tudo bem? Aqui é [seu nome], do time da [empresa]. Vi que você está procurando um bot de atendimento para o WhatsApp da sua loja, para substituir a atendente que saiu. Posso te mostrar em cerca de 15 minutos como ele funciona e entender se faz sentido para o seu caso? Qual horário fica melhor para você hoje ou amanhã?",
+  "perguntas_qualificacao": [
+    "Qual é o orçamento que você tem em mente para essa solução?",
+    "Quantas mensagens ou conversas por dia chegam no WhatsApp da loja, mais ou menos?",
+    "Hoje o atendimento usa o WhatsApp Business comum ou já existe uma API ou sistema conectado?",
+    "Quais perguntas mais se repetem no atendimento, como preços, horários, pedidos ou status de entrega?",
+    "Em que momento você precisa que o bot esteja funcionando, considerando o prazo de até 30 dias?",
+    "Além de você, mais alguém participa da decisão de contratar?"
+  ],
+  "resumo_para_vendedor": "Lead P1, temperatura quente, score 8.0 de 10. Contato: dono da loja, decisor, nome e empresa ainda não informados. Necessidade clara: bot de atendimento automatizado no WhatsApp para substituir uma atendente que saiu. Pedido de orçamento, com prazo de até 30 dias. Orçamento não mencionado e ainda precisa ser descoberto. Prioridade: primeiro contato em até 1 hora útil. Na conversa, confirmar nome e empresa, levantar volume de mensagens e orçamento, e propor demonstração. Não prometer valores antes de entender o escopo."
+}
+
+
+Problema encontrado: mensagem com marcador não preenchido (ex.: [Nome]); os únicos marcadores aceitos são {{nome_vendedor}} e {{empresa_vendedor}}; mensagem cita números que não vieram do lead (durações, prazos, preços ou métricas criam compromisso não autorizado): ['15']
+Responda novamente ao prompt, corrigindo o problema. Entregue apenas o JSON pedido.
+=================== FIM DO PROMPT ===================

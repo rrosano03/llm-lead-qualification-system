@@ -1,0 +1,11 @@
+{
+  "raciocinio": {
+    "pedido_concreto": {"valor": true, "porque": "tipo_pedido é orcamento, pedido explícito de preço"},
+    "urgencia_ou_decisao": {"valor": true, "porque": "nivel_decisao é decisor e prazo é ate_30_dias"},
+    "interesse": {"valor": true, "porque": "pedido concreto de orçamento e necessidade preenchida"},
+    "correcao_pela_mensagem": "nenhuma"
+  },
+  "temperatura": "quente",
+  "confianca": 0.9,
+  "justificativa": "Pedido de orçamento com decisor e prazo de até 30 dias atende os critérios de lead quente; perfil consistente com a mensagem."
+}

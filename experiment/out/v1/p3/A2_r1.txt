@@ -1,0 +1,13 @@
+{
+  "acao_principal": "Fazer o primeiro contato de qualificação (rota P3, prazo de 2 dias úteis) para descobrir quem decide, se existe um problema real de atendimento hoje e qual é o prazo, sem apresentar proposta nem pressionar por compra, já que o lead está frio, sem verba e com necessidade ainda não confirmada.",
+  "canal": "E-mail, com follow-up por WhatsApp apenas se o contato responder ou se o lead tiver um número comercial público. Antes do envio, o SDR deve identificar o nome e o cargo de quem atende o atendimento ao cliente na empresa.",
+  "mensagem_abertura": "Olá, [nome], tudo bem? Sou [seu nome], da [empresa]. Trabalhamos com automação de atendimento por IA para pequenas e médias empresas e vi que [empresa] pode se beneficiar disso. Hoje vocês já têm alguma rotina para responder clientes fora do horário comercial ou em momentos de pico? Se fizer sentido, posso enviar um resumo de 2 minutos sobre como outras empresas do seu porte estão usando. Você é a pessoa indicada para tratar desse tema ou teria alguém para me apresentar?",
+  "perguntas_qualificacao": [
+    "Quem é responsável pelo atendimento ao cliente e pelas decisões de tecnologia na empresa?",
+    "Hoje o atendimento é feito por qual canal (WhatsApp, telefone, e-mail, redes sociais) e qual é o volume aproximado de contatos por mês?",
+    "Qual é o principal gargalo no atendimento atual: demora na resposta, falta de equipe, perda de clientes fora do horário ou retrabalho?",
+    "Existe algum prazo ou evento (campanha, sazonalidade, expansão) que torne a melhoria do atendimento prioritária nos próximos meses?",
+    "Há previsão de orçamento para esse tipo de solução, ou ele ainda precisa ser planejado para um período futuro?"
+  ],
+  "resumo_para_vendedor": "Lead frio, score 4.0 de 10, rota P3 (SDR, primeiro contato em até 2 dias úteis). Não há empresa, nome de contato nem cargo identificados, e o nível de decisão é desconhecido. O pedido é do tipo proposta, mas o orçamento está sem verba e a necessidade é apenas possível e futura, ainda não confirmada. Não vale avançar para proposta ou reunião de fechamento agora. O objetivo do SDR é identificar o decisor, confirmar se há dor real no atendimento e descobrir prazo e orçamento. Se o lead responder com interesse e um problema concreto, reavaliar a temperatura e encaminhar ao closer. Caso contrário, marcar para reengajamento futuro e não insistir."
+}

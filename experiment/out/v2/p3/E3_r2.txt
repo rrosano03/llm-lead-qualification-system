@@ -1,0 +1,7 @@
+{
+  "acao_principal": "Agendar reunião ou ligação para avançar até a proposta",
+  "canal": "WhatsApp",
+  "mensagem_abertura": "Olá! Aqui é {{nome_vendedor}}, da {{empresa_vendedor}}. Vi que vocês buscam automatizar o atendimento ao cliente e que o orçamento já está aprovado. Podemos marcar uma conversa rápida para avançarmos até a proposta?",
+  "perguntas_qualificacao": [],
+  "resumo_para_vendedor": "Lead quente (score 9.25 de 10) com pedido de proposta para automatizar o atendimento ao cliente; orçamento aprovado e prazo de até 30 dias. Nível de decisão de influenciador, então vale confirmar quem decide na reunião."
+}

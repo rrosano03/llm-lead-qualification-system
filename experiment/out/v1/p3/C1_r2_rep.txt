@@ -1,0 +1,14 @@
+{
+  "acao_principal": "Fazer o primeiro contato com a coordenadora de atendimento dentro de 4 horas úteis, confirmar o nome da rede e do decisor, levantar o orçamento e agendar a demonstração focada no volume de WhatsApp aos sábados.",
+  "canal": "WhatsApp, com o número comercial da coordenadora. Se não houver resposta em até 1 dia útil, complementar com ligação ou e-mail corporativo.",
+  "mensagem_abertura": "Olá, tudo bem? Sou {{nome_vendedor}}, do time de vendas da {{empresa_vendedor}}. Vi que a operação de vocês recebe cerca de 400 mensagens por dia no WhatsApp, com pico aos sábados. Trabalhamos com automação de atendimento com IA justamente para aliviar essa sobrecarga sem perder o controle do atendimento humano. Você é a responsável por essa área? Se fizer sentido, posso mostrar em cerca de 20 minutos como isso funcionaria para as 12 farmácias. Qual horário fica melhor para você?",
+  "perguntas_qualificacao": [
+    "Qual é o nome da rede e quantas pessoas atendem o WhatsApp hoje, somando as lojas?",
+    "Como é o atendimento aos sábados atualmente: quantas pessoas ficam na fila e qual é o tempo médio de resposta?",
+    "Quais tipos de mensagem mais chegam, como estoque, preço, agendamento ou reclamações?",
+    "Existe um orçamento previsto ou uma faixa de investimento para resolver esse problema?",
+    "Quem mais participa da decisão de contratação, e qual é o prazo que vocês consideram para começar?",
+    "Quais sistemas ou ferramentas, como ERP, sistema de estoque ou CRM, precisariam ser integrados?"
+  ],
+  "resumo_para_vendedor": "Lead P2 com temperatura morno e score 5,75 de 10, contato feito pelo SDR em até 4 horas úteis. A interlocutora é coordenadora de atendimento, com papel de influenciadora na decisão. A empresa é uma rede de 12 farmácias no interior de SP, sem nome informado. A dor é a sobrecarga do WhatsApp, com cerca de 400 mensagens por dia e foco nos sábados. Ela pediu demonstração. O orçamento não foi mencionado e é a informação que falta; o prazo estimado está acima de 90 dias. Próximos passos: confirmar o nome do decisor, levantar orçamento e prazo, e decidir se o closer deve entrar na demonstração."
+}

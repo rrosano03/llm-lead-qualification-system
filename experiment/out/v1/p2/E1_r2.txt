@@ -1,0 +1,1 @@
+{"temperatura": "morno", "confianca": 0.6, "justificativa": "O lead demonstra intenção de compra ao pedir um orçamento, mas não informa empresa, cargo, necessidade, prazo nem valor. O nível de decisão é desconhecido e o orçamento não foi mencionado, então o interesse ainda não está qualificado para priorização imediata."}

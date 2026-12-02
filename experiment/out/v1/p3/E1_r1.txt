@@ -1,0 +1,12 @@
+{
+  "acao_principal": "Manter o lead na régua de nutrição do marketing, sem contato individual por SDR ou closer, pois a rota P4 não prevê contato humano. Registrar o lead como morno com score 1.5 e aguardar sinais de interesse (resposta, abertura de conteúdo ou visita ao site) para reclassificar a rota antes de qualquer abordagem direta.",
+  "canal": "E-mail automatizado da régua de nutrição (marketing), sem envio individual pelo vendedor",
+  "mensagem_abertura": "Olá! Somos a equipe que ajuda pequenas e médias empresas a automatizar o atendimento com IA. Preparamos um conteúdo prático sobre como organizar o primeiro atendimento aos clientes sem aumentar a equipe. Se fizer sentido para o seu negócio, é só responder este e-mail que retornamos com mais detalhes.",
+  "perguntas_qualificacao": [
+    "Qual é o principal gargalo no atendimento aos seus clientes hoje?",
+    "Quem na sua empresa participa da decisão sobre ferramentas de atendimento?",
+    "Existe um orçamento previsto para automação de atendimento neste ou no próximo trimestre?",
+    "Qual é o prazo que vocês têm em mente para começar a implantar uma solução?"
+  ],
+  "resumo_para_vendedor": "Lead morno com score 1.5 de 10, rota P4 sob responsabilidade do marketing e sem contato humano previsto. Nenhum dado de empresa, contato, cargo ou necessidade foi extraído; o nível de decisão é desconhecido e o orçamento e o prazo não foram mencionados. Não é recomendado que o vendedor entre em contato direto neste momento. Caso o lead responda à régua ou demonstre interesse, reavaliar a rota e usar as perguntas de qualificação acima na primeira conversa."
+}

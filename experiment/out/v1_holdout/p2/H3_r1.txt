@@ -1,0 +1,1 @@
+{"temperatura": "frio", "confianca": 0.85, "justificativa": "O lead só demonstra interesse inicial ao ver o post no Instagram e pergunta se a empresa dá cursos. Não há empresa, cargo, necessidade, orçamento nem prazo informados, e o tipo de pedido é apenas informação."}

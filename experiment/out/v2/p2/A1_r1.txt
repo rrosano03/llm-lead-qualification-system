@@ -1,0 +1,11 @@
+{
+  "raciocinio": {
+    "pedido_concreto": {"valor": false, "porque": "Tipo de pedido é informação, não orçamento, proposta, reunião ou demonstração."},
+    "urgencia_ou_decisao": {"valor": false, "porque": "Decisor desconhecido, orçamento não mencionado e prazo não informado."},
+    "interesse": {"valor": false, "porque": "Sem pedido concreto e sem necessidade preenchida no perfil."},
+    "correcao_pela_mensagem": "nenhuma"
+  },
+  "temperatura": "frio",
+  "confianca": 0.9,
+  "justificativa": "Lead apenas pergunta o preço, sem pedido concreto, decisão, orçamento, prazo ou necessidade identificada."
+}

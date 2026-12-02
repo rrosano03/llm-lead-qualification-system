@@ -1,0 +1,14 @@
+{
+  "acao_principal": "Fazer o primeiro contato em até 4 horas úteis (rota P2, responsável SDR) pelo WhatsApp, confirmando que a pessoa é a decisora sobre o atendimento da loja, entendendo o volume e o tipo de reclamações diárias e levantando orçamento e prazo, sem apresentar proposta ainda.",
+  "canal": "WhatsApp (primeiro contato) com possibilidade de ligação curta caso o lead responda rápido e demonstre interesse",
+  "mensagem_abertura": "Olá, tudo bem? Meu nome é [seu nome], da equipe da REDACTED. Vi que você tem interesse em resolver o atendimento da sua loja, que hoje recebe reclamações diárias dos clientes. Trabalhamos com automação de atendimento com IA para pequenas e médias empresas e posso te mostrar, em uma conversa rápida, como isso funciona na prática. Faz sentido eu te chamar para entender melhor a sua operação? Quando seria um bom horário para você?",
+  "perguntas_qualificacao": [
+    "Qual é o nome da empresa e qual o seu cargo?",
+    "Como funciona hoje o atendimento da loja e por onde chegam mais as reclamações (WhatsApp, telefone, redes sociais, e-mail)?",
+    "Qual o volume médio de atendimentos ou reclamações por dia?",
+    "Vocês já têm algum orçamento reservado ou uma faixa de investimento em mente para resolver isso?",
+    "Existe um prazo ou uma data em que vocês gostariam de ter a solução funcionando?",
+    "Quem mais participa da decisão sobre essa contratação?"
+  ],
+  "resumo_para_vendedor": "Lead quente, score 5.0 de 10, com decisor identificado (nivel_decisao: decisor). A dor é clara: o atendimento da loja recebe reclamações diárias dos clientes, e o tipo de pedido é informação, ou seja, ele quer entender a solução antes de comprar. Faltam empresa, nome e cargo do contato, orçamento (não mencionado) e prazo (não mencionado). O foco do SDR é qualificar esses pontos e marcar uma conversa com o closer, sem prometer valores ou prazos de implantação antes de entender o cenário. Prazo de primeiro contato: 4 horas úteis."
+}

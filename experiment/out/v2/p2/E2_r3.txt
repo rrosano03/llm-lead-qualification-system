@@ -1,0 +1,11 @@
+{
+  "raciocinio": {
+    "pedido_concreto": {"valor": false, "porque": "tipo_pedido é nenhum; não há pedido concreto."},
+    "urgencia_ou_decisao": {"valor": false, "porque": "Decisão desconhecida, orçamento e prazo não mencionados."},
+    "interesse": {"valor": false, "porque": "Sem pedido concreto e sem necessidade informada."},
+    "correcao_pela_mensagem": "nenhuma"
+  },
+  "temperatura": "frio",
+  "confianca": 0.9,
+  "justificativa": "Mensagem apenas com emoji, sem pedido, decisão, orçamento, prazo ou necessidade; nenhum critério para morno ou quente."
+}

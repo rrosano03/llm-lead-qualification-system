@@ -1,0 +1,1 @@
+{"temperatura": "morno", "confianca": 0.5, "justificativa": "O lead pediu um orçamento, o que indica interesse de compra. Porém o perfil extraído não traz empresa, contato, cargo, necessidade, status ou valor de orçamento nem prazo, então não há sinais suficientes para classificar como quente."}

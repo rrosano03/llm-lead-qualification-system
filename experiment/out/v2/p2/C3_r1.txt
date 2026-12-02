@@ -1,0 +1,11 @@
+{
+  "raciocinio": {
+    "pedido_concreto": {"valor": true, "porque": "tipo_pedido é proposta, pedido concreto previsto no critério"},
+    "urgencia_ou_decisao": {"valor": true, "porque": "orcamento_status é aprovado, apesar de nivel_decisao ser influenciador"},
+    "interesse": {"valor": true, "porque": "pedido_concreto é verdadeiro, logo há interesse"},
+    "correcao_pela_mensagem": "nenhuma"
+  },
+  "temperatura": "quente",
+  "confianca": 0.9,
+  "justificativa": "Pede proposta formal, com orçamento aprovado e perfil de influenciador coerente com a mensagem; passos 1 e 2 atendidos, portanto quente."
+}

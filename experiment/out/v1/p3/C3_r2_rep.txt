@@ -1,0 +1,14 @@
+{
+  "acao_principal": "Entrar em contato com Fernanda dentro do prazo de 1 hora útil para confirmar as dores de perda de ligações na recepção e de acúmulo de mensagens no WhatsApp, entender quem decide a contratação e agendar uma conversa curta para apresentar a proposta de R$ 3.000.",
+  "canal": "WhatsApp como primeiro contato; se ela não responder em seguida, ligação dentro do mesmo prazo de 1 hora útil.",
+  "mensagem_abertura": "Oi, Fernanda, tudo bem? Aqui é {{nome_vendedor}}, da {{empresa_vendedor}}. Vi que o orçamento para a automação de atendimento da Clínica Sorriso Total já foi aprovado e queria entender melhor o cenário de vocês antes de montar a proposta. Vocês teriam como conversar rapidamente sobre isso, no horário que for melhor para você?",
+  "perguntas_qualificacao": [
+    "Hoje, mais ou menos quantas ligações da recepção ficam sem atendimento por dia, e em que horários isso costuma acontecer?",
+    "Quantas conversas chegam por WhatsApp diariamente e quem responde essas mensagens hoje?",
+    "Quais sistemas vocês usam para agenda e prontuário, e a automação precisaria se integrar a algum deles?",
+    "Além de você, quem participa da decisão final sobre a contratação e quem costuma assinar esse tipo de compra?",
+    "Vocês têm uma data em mente para começar a operar com a automação, e existe algum evento ou período de alta demanda que pese nessa escolha?",
+    "Como vocês mediriam sucesso nos primeiros 60 a 90 dias, por exemplo em ligações perdidas, tempo de resposta ou agendamentos feitos?"
+  ],
+  "resumo_para_vendedor": "Lead P1 com temperatura quente e score 8,5 de 10. Fernanda é gerente de operações da Clínica Sorriso Total e tem nível de decisão influenciador, então o fechamento provavelmente depende de outra pessoa. O orçamento de R$ 3.000 já está aprovado e o pedido é de proposta, com prazo de decisão entre 31 e 90 dias. As dores são perda de ligações na recepção e acúmulo de mensagens no WhatsApp. Prioridade: primeiro contato em até 1 hora útil. Na conversa, confirme os números de volume, descubra quem é o decisor final e alinhe a data de início antes de enviar a proposta."
+}

@@ -1,0 +1,11 @@
+{
+  "empresa": {"valor": "Clínica Sorriso Total", "evidencia": "Clínica Sorriso Total"},
+  "contato_nome": {"valor": "Fernanda", "evidencia": "Sou a Fernanda"},
+  "cargo": {"valor": "gerente de operações", "evidencia": "gerente de operações"},
+  "nivel_decisao": {"valor": "influenciador", "evidencia": "eu não decido sozinha, quem bate o martelo é o Dr. Paulo"},
+  "necessidade": {"valor": "A recepção perde muitas ligações e o WhatsApp fica acumulado", "evidencia": "Nossa recepção perde muita ligação e o WhatsApp vive acumulado"},
+  "tipo_pedido": {"valor": "proposta", "evidencia": "Pode me mandar uma proposta?"},
+  "orcamento_status": {"valor": "aprovado", "evidencia": "Já temos verba aprovada de R$ 3 mil por mês para isso"},
+  "orcamento_valor_brl": {"valor": 3000, "evidencia": "verba aprovada de R$ 3 mil por mês"},
+  "prazo_categoria": {"valor": "31_a_90_dias", "evidencia": "A ideia é ter algo rodando antes do Carnaval"}
+}

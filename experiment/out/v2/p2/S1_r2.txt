@@ -1,0 +1,11 @@
+{
+  "raciocinio": {
+    "pedido_concreto": {"valor": true, "porque": "tipo_pedido é proposta, que está na lista de pedidos concretos."},
+    "urgencia_ou_decisao": {"valor": true, "porque": "nivel_decisao é decisor; orçamento aprovado e prazo de 30 dias também se aplicam."},
+    "interesse": {"valor": true, "porque": "Pedido concreto de proposta já indica interesse real."},
+    "correcao_pela_mensagem": "nenhuma"
+  },
+  "temperatura": "quente",
+  "confianca": 0.9,
+  "justificativa": "Pede proposta com verba aprovada e início neste mês; decisor confirmado pela mensagem. Critérios claros, sem correções."
+}

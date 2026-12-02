@@ -1,0 +1,12 @@
+{
+  "acao_principal": "Fazer o primeiro contato qualificador: descobrir quem decide a compra, se há orçamento previsto e qual o prazo, e entender como o atendimento das unidades funciona hoje, antes de propor uma reunião com o closer.",
+  "canal": "E-mail para o contato de marketing, com follow-up por WhatsApp caso o contato seja encontrado e o retorno não venha. Primeiro contato dentro do prazo de 2 dias úteis, a cargo do SDR.",
+  "mensagem_abertura": "Olá, tudo bem? Vi que a Rede Fit Academias busca uma solução de assistente de atendimento para as unidades. Sou do time de [nome da empresa], e ajudamos academias a responder alunos e interessados com IA, a qualquer hora do dia. Para eu entender se faz sentido conversarmos, você poderia me dizer se o atendimento hoje é centralizado ou feito separadamente por cada unidade?",
+  "perguntas_qualificacao": [
+    "Além de você, quem participa da decisão sobre contratar um assistente de atendimento: a diretoria, a área de operações ou outra pessoa?",
+    "Vocês já têm um orçamento previsto para esse tipo de solução, ou ainda estão levantando opções?",
+    "Qual prazo vocês têm em mente para começar a implantação?",
+    "Quantas unidades estão envolvidas e como o atendimento aos alunos é feito hoje?"
+  ],
+  "resumo_para_vendedor": "Lead em rota P3, temperatura morno e score 3.0 de 10. Rede Fit Academias, contato é o gerente de marketing (nome desconhecido), que pediu informações sobre um assistente de atendimento para as unidades. Não sabemos quem decide, o orçamento nem o prazo. Foco do SDR: confirmar o decisor, qualificar orçamento e prazo, e agendar uma conversa com o closer somente se houver interesse real. Primeiro contato em até 2 dias úteis."
+}

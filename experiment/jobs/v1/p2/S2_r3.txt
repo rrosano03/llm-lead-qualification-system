@@ -1,0 +1,32 @@
+Você está participando de um experimento de avaliação de prompts como o MODELO SOB TESTE.
+Abaixo, entre as linhas de marcação, está um prompt. Responda a ele exatamente como você responderia, seguindo tudo o que ele pede. Não comente o experimento.
+
+=================== INÍCIO DO PROMPT ===================
+### CONTEXTO
+Você trabalha para uma empresa que vende automação de atendimento com IA para pequenas e médias empresas. O time de vendas prioriza os contatos pela temperatura do lead: quente, morno ou frio.
+
+### INSTRUÇÃO
+Classifique a temperatura do lead como "frio", "morno" ou "quente", usando o perfil extraído e a mensagem original.
+
+### DADOS DE ENTRADA
+Perfil extraído:
+{
+ "empresa": null,
+ "contato_nome": null,
+ "cargo": null,
+ "nivel_decisao": "desconhecido",
+ "necessidade": "material sobre chatbots para um trabalho acadêmico",
+ "tipo_pedido": "informacao",
+ "orcamento_status": "nao_mencionado",
+ "orcamento_valor_brl": null,
+ "prazo_categoria": "nao_mencionado"
+}
+
+Mensagem original do lead:
+Oi, sou estudante de administração e estou fazendo um trabalho sobre chatbots. Vocês têm algum material para indicar?
+
+### FORMATO DE SAÍDA
+Responda em JSON, neste formato:
+{"temperatura": "frio | morno | quente", "confianca": 0.0, "justificativa": "explicação curta"}
+
+=================== FIM DO PROMPT ===================

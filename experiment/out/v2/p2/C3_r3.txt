@@ -1,0 +1,11 @@
+{
+  "raciocinio": {
+    "pedido_concreto": {"valor": true, "porque": "tipo_pedido é proposta, pedido concreto explícito."},
+    "urgencia_ou_decisao": {"valor": true, "porque": "orcamento_status aprovado; nivel_decisao é influenciador."},
+    "interesse": {"valor": true, "porque": "pedido_concreto é verdadeiro."},
+    "correcao_pela_mensagem": "nenhuma"
+  },
+  "temperatura": "quente",
+  "confianca": 0.9,
+  "justificativa": "Pede proposta e tem orçamento aprovado de R$ 3 mil; passos 1 e 2 atendidos, sem correção de perfil."
+}

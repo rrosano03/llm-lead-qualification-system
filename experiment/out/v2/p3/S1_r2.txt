@@ -1,0 +1,7 @@
+{
+  "acao_principal": "Agendar reunião por telefone para avançar até a proposta",
+  "canal": "telefone",
+  "mensagem_abertura": "Olá! Aqui é {{nome_vendedor}}, da {{empresa_vendedor}}. Vi que a Rede Fortes quer automatizar o atendimento no WhatsApp. Podemos agendar uma conversa rápida para entender o cenário e avançar até a proposta?",
+  "perguntas_qualificacao": [],
+  "resumo_para_vendedor": "Diretor comercial e decisor da Rede Fortes, com orçamento aprovado e pedido de proposta para prazo de até 30 dias. Necessidade: automatizar o atendimento no WhatsApp. Nome do contato ausente no perfil. Prazo de primeiro contato: 1 hora útil."
+}

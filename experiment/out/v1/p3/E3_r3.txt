@@ -1,0 +1,14 @@
+{
+  "acao_principal": "Ligar para o contato em até 1 hora útil para confirmar quem decide e avançar para a proposta. Como o lead já tem orçamento aprovado e pediu proposta, o foco é descobrir o decisor, o nome da empresa e o valor disponível, e marcar uma reunião de apresentação da proposta.",
+  "canal": "WhatsApp para a mensagem de abertura, seguido de ligação telefônica caso não haja resposta em 15 minutos.",
+  "mensagem_abertura": "Olá, tudo bem? Aqui é [nome do closer], da [nome da empresa]. Vi que você está buscando automatizar o atendimento ao cliente e que o orçamento já está aprovado, então queria entender rapidinho o cenário de vocês para montar uma proposta alinhada à sua operação. Você é o responsável por essa decisão ou tem alguém que também precisa participar? Se preferir, podemos agendar 20 minutos ainda esta semana.",
+  "perguntas_qualificacao": [
+    "Qual é o nome da empresa e qual é o seu cargo?",
+    "Quem participa da decisão final sobre a contratação de automação de atendimento?",
+    "Qual o volume aproximado de atendimentos por mês e em quais canais chegam hoje (WhatsApp, telefone, e-mail, site)?",
+    "Qual o orçamento aprovado para essa iniciativa e a faixa de valor que vocês consideram?",
+    "Existe algum prazo específico para começar, dentro dos próximos 30 dias, e o que motivou a busca agora?",
+    "Hoje existe alguma ferramenta de atendimento ou CRM em uso, e o que precisa ser integrado?"
+  ],
+  "resumo_para_vendedor": "Lead P1 com temperatura quente e score 8.0/10. Necessidade clara (automação de atendimento ao cliente), pedido do tipo proposta, orçamento aprovado e prazo de até 30 dias, o que indica intenção de compra próxima. Faltam nome da empresa, nome e cargo do contato, valor do orçamento e, principalmente, quem decide. Prioridade: primeiro contato em até 1 hora útil, conduzido pelo closer. Na ligação, validar o decisor e o valor aprovado antes de montar a proposta, para não gerar uma proposta sobre um escopo ou orçamento que o decisor não reconhece."
+}

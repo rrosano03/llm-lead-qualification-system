@@ -1,0 +1,11 @@
+{
+  "raciocinio": {
+    "pedido_concreto": {"valor": true, "porque": "Mensagem pede orçamento; perfil marcou informacao, contradição corrigida."},
+    "urgencia_ou_decisao": {"valor": false, "porque": "Decisor desconhecido, orçamento não mencionado e prazo não informado."},
+    "interesse": {"valor": true, "porque": "Pedido concreto de orçamento indica interesse claro."},
+    "correcao_pela_mensagem": "tipo_pedido corrigido de informacao para orcamento, pois a mensagem pede um orçamento explicitamente."
+  },
+  "temperatura": "morno",
+  "confianca": 0.6,
+  "justificativa": "Pedido de orçamento corrigido no passo 4; há interesse concreto, mas sem decisor, orçamento ou prazo definidos, logo morno."
+}

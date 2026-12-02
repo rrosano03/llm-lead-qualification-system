@@ -1,0 +1,1 @@
+{"temperatura": "frio", "confianca": 0.8, "justificativa": "O lead diz que não há verba e que a necessidade é apenas futura e não detalhada. Não há empresa, contato, cargo, decisor identificado, orçamento nem prazo. O pedido de proposta é só para guardar, sem intenção imediata de compra."}

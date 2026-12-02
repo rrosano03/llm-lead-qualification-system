@@ -1,0 +1,12 @@
+{
+  "acao_principal": "Não iniciar contato humano individual. Encaminhar o lead para a régua de nutrição do marketing, conforme a rota P4, e acompanhar as respostas. Se o lead responder com interesse ou informar necessidade, orçamento, prazo ou quem decide, reclassificar a rota para que um SDR assuma o contato.",
+  "canal": "E-mail, pela régua de nutrição do marketing",
+  "mensagem_abertura": "Olá! Obrigado pelo seu interesse em automação de atendimento com IA. Preparamos um material curto sobre como pequenas e médias empresas estão organizando o primeiro atendimento e reduzindo o tempo de resposta aos clientes. Se fizer sentido para o seu negócio, é só responder a este e-mail que enviamos mais detalhes.",
+  "perguntas_qualificacao": [
+    "Qual é a principal dificuldade de atendimento que vocês querem resolver hoje?",
+    "Quem participa da decisão de contratar uma solução de automação de atendimento na empresa?",
+    "Já existe um orçamento previsto para esse tipo de solução?",
+    "Qual é o prazo que vocês têm em mente para começar a implantação?"
+  ],
+  "resumo_para_vendedor": "Lead morno, com score 0.5 de 10. Empresa, contato, cargo e necessidade não foram identificados, e o pedido é apenas de informação. Pela rota P4, o responsável é o marketing e não há prazo para contato humano, então não há ação comercial imediata. Manter o lead na régua de nutrição e monitorar respostas. Se ele responder com interesse ou trouxer dados sobre necessidade, decisor, orçamento ou prazo, reclassificar a rota e passar para um SDR qualificar."
+}

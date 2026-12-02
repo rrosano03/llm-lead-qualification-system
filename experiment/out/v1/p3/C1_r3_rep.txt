@@ -1,0 +1,14 @@
+{
+  "acao_principal": "Fazer o primeiro contato com a coordenadora de atendimento dentro das 4 horas úteis, confirmar quem decide sobre a automação e agendar a demonstração, já focando no pico de mensagens aos sábados. Como o orçamento ainda não foi mencionado, levantar esse ponto com naturalidade durante a conversa.",
+  "canal": "WhatsApp (contato direto com a coordenadora, com e-mail como alternativa caso não haja resposta em até 1 dia útil)",
+  "mensagem_abertura": "Olá, tudo bem? Aqui é {{nome_vendedor}}, da {{empresa_vendedor}}. Vi que você pediu uma demonstração para reduzir a sobrecarga do atendimento no WhatsApp da rede de farmácias, principalmente aos sábados, quando chegam cerca de 400 mensagens por dia. Podemos marcar 20 minutos esta semana para eu mostrar como a automação com IA organiza esse volume e libera a equipe para os casos que realmente precisam de atendimento humano? Qual dia e horário funcionam melhor para você?",
+  "perguntas_qualificacao": [
+    "Qual é o orçamento previsto para resolver a sobrecarga no atendimento, ou existe uma faixa de investimento já aprovada?",
+    "Quem participa da decisão final (diretoria, proprietário, compras) e qual é o processo até a contratação?",
+    "Qual é o volume médio de mensagens por loja e quais são os horários de pico além do sábado?",
+    "Hoje o atendimento é feito só pelo WhatsApp Business ou também há sistema de ERP, CRM ou central de telefonia que precise ser integrado?",
+    "Qual seria o prazo ideal para começar a usar a automação, considerando que a necessidade hoje aparece com prazo acima de 90 dias?",
+    "Quantas pessoas atendem o WhatsApp hoje e quais são as maiores dores no dia a dia, como tempo de resposta ou perda de vendas?"
+  ],
+  "resumo_para_vendedor": "Lead P2 (SDR, primeiro contato em até 4 horas úteis), temperatura morna, score 5.75/10. Empresa: rede de 12 farmácias no interior de SP. Contato: coordenadora de atendimento (nome não informado), com nível de decisão de influenciador, então é preciso identificar quem aprova. Dor: cerca de 400 mensagens por dia no WhatsApp, concentradas aos sábados. Pedido: demonstração. Orçamento não mencionado (principal lacuna a ser preenchida). Prazo de compra acima de 90 dias, então o foco inicial é qualificar e nutrir, sem pressionar fechamento. Próximo passo: confirmar o nome do contato, mapear o decisor e agendar a demo, passando para closer quando houver orçamento e decisor identificados."
+}

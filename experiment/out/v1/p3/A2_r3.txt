@@ -1,0 +1,11 @@
+{
+  "acao_principal": "Não iniciar contato individual. Manter o lead na régua de nutrição do marketing, já que a rota P4 define que não há contato humano no primeiro momento. Registrar as lacunas (necessidade, quem decide e prazo) para que a régua tente captá-las por conteúdo e pergunta leve, e reavaliar o lead se o score ou a temperatura mudarem.",
+  "canal": "E-mail, pela régua de nutrição do marketing",
+  "mensagem_abertura": "Olá! Vi que você se cadastrou para conhecer a automação de atendimento com IA. Preparamos um material curto mostrando como empresas de pequeno e médio porte organizam o primeiro atendimento e o acompanhamento de clientes com menos trabalho manual. Se fizer sentido para o seu negócio, você pode responder a este e-mail com uma frase sobre o seu principal desafio de atendimento hoje, e a gente indica o caminho mais adequado.",
+  "perguntas_qualificacao": [
+    "Qual é o principal gargalo no atendimento de clientes da sua empresa hoje?",
+    "Quem costuma tomar a decisão sobre ferramentas de atendimento ou automação na sua empresa?",
+    "Existe um prazo em mente para começar a organizar esse processo?"
+  ],
+  "resumo_para_vendedor": "Lead frio, score 1.5 de 10, sem empresa, contato, cargo ou necessidade identificados. O pedido é do tipo proposta, mas o orçamento está marcado como sem verba e o prazo não foi mencionado. Pela rota P4, o lead fica com o marketing na régua de nutrição e não deve receber contato individual de SDR ou closer neste momento. Vale acompanhar as respostas da régua e voltar a qualificar se o lead responder com necessidade clara, orçamento ou prazo."
+}

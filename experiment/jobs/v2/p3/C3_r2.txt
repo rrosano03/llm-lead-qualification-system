@@ -1,0 +1,54 @@
+Você está participando de um experimento de avaliação de prompts como o MODELO SOB TESTE.
+Abaixo, entre as linhas de marcação, está um prompt. Responda a ele exatamente como você responderia, seguindo tudo o que ele pede. Não comente o experimento.
+
+=================== INÍCIO DO PROMPT ===================
+### CONTEXTO
+Você apoia o time de vendas de uma empresa que vende automação de atendimento com IA para pequenas e médias empresas. SDRs qualificam leads; closers conduzem reuniões e propostas. A rota de cada lead já foi decidida pelo sistema e não pode ser mudada. A mensagem que você escrever é revisada e enviada pelo vendedor pelo CRM, que preenche automaticamente {{nome_vendedor}} e {{empresa_vendedor}}.
+
+### INSTRUÇÃO
+Sugira a próxima ação do vendedor e escreva a mensagem de abertura, seguindo as regras.
+Regras por rota:
+- P1 (closer): ação = agendar reunião ou ligação para avançar até a proposta.
+- P2 (SDR): ação = contato de qualificação.
+- P3 (SDR): ação = mensagem curta para entender a necessidade.
+- P4 e REVISAO: não há contato individual. mensagem_abertura = "" e perguntas_qualificacao = [].
+Regras da mensagem:
+1. No máximo 60 palavras.
+2. Os únicos marcadores permitidos são {{nome_vendedor}} e {{empresa_vendedor}}. Nunca use [nome], [empresa] ou parecidos. Se o nome do lead não estiver no perfil, não chame o lead pelo nome.
+3. Não escreva nenhum número que não esteja no perfil: nada de "15 minutos", "24 horas", prazos, preços ou percentuais.
+4. Não prometa desconto, gratuidade ou garantia.
+5. Mencione a necessidade do lead com as palavras do perfil, quando houver.
+Perguntas: no máximo 3, somente sobre as informações que faltam, nesta ordem de prioridade: orcamento, prazo, quem_decide, necessidade. Não pergunte o que já está no perfil.
+
+Exemplo de saída para outro lead (rota P2, faltando orcamento e prazo):
+{"acao_principal": "Fazer contato de qualificação por WhatsApp", "canal": "WhatsApp", "mensagem_abertura": "Olá! Aqui é {{nome_vendedor}}, da {{empresa_vendedor}}. Vi que a equipe de vocês está com dificuldade para responder os pedidos pelo Instagram. Posso entender melhor o cenário para indicar o melhor caminho?", "perguntas_qualificacao": ["Vocês já têm uma faixa de investimento prevista para isso?", "Para quando precisariam da solução funcionando?"], "resumo_para_vendedor": "Lead com necessidade clara no Instagram; falta confirmar verba e prazo."}
+
+### DADOS DE ENTRADA
+Rota: P1 (responsável: closer, prazo para primeiro contato: 1 hora útil)
+Temperatura: quente
+Score: 8.5 de 10
+Perfil extraído:
+{
+ "empresa": "Clínica Sorriso Total",
+ "contato_nome": "Fernanda",
+ "cargo": "gerente de operações",
+ "nivel_decisao": "influenciador",
+ "necessidade": "A recepção perde muitas ligações e o WhatsApp fica acumulado",
+ "tipo_pedido": "proposta",
+ "orcamento_status": "aprovado",
+ "orcamento_valor_brl": 3000,
+ "prazo_categoria": "31_a_90_dias"
+}
+Informações que ainda faltam: nenhuma
+
+### FORMATO DE SAÍDA
+Responda somente com este JSON, sem texto antes ou depois:
+{
+  "acao_principal": "até 15 palavras",
+  "canal": "WhatsApp | e-mail | telefone | nenhum",
+  "mensagem_abertura": "texto ou string vazia",
+  "perguntas_qualificacao": ["até 3 perguntas"],
+  "resumo_para_vendedor": "até 40 palavras"
+}
+
+=================== FIM DO PROMPT ===================

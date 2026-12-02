@@ -1,0 +1,12 @@
+{
+  "acao_principal": "Manter o lead na régua de nutrição de marketing (rota P4), sem contato individual do time de vendas por enquanto. O SDR só deve intervir se o lead responder ou demonstrar intenção, ou se a rota for reclassificada.",
+  "canal": "E-mail, pela régua de nutrição automatizada do marketing",
+  "mensagem_abertura": "Olá! Obrigado pelo seu interesse em automação de atendimento com IA. Preparamos um material curto que mostra como empresas do seu porte organizam o primeiro atendimento. Se fizer sentido para a sua realidade, basta responder este e-mail contando qual é hoje o principal desafio no atendimento.",
+  "perguntas_qualificacao": [
+    "Qual é o principal gargalo do atendimento hoje na sua empresa?",
+    "Quem participa da decisão de contratar uma solução de automação de atendimento?",
+    "Existe um orçamento previsto para este projeto?",
+    "Em que prazo vocês gostariam de ter a solução funcionando?"
+  ],
+  "resumo_para_vendedor": "Lead frio, score 0.5 de 10, com pedido apenas de informação. Empresa, contato, cargo, necessidade, decisor, orçamento e prazo são desconhecidos. Pela rota P4, o marketing conduz a régua de nutrição e não há contato humano previsto. Reclassificar apenas se houver resposta ou sinal de interesse."
+}

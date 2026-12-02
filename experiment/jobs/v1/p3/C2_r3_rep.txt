@@ -1,0 +1,59 @@
+Você está participando de um experimento de avaliação de prompts como o MODELO SOB TESTE.
+Abaixo, entre as linhas de marcação, está um prompt. Responda a ele exatamente como você responderia, seguindo tudo o que ele pede. Não comente o experimento.
+
+=================== INÍCIO DO PROMPT ===================
+### CONTEXTO
+Você apoia o time de vendas de uma empresa que vende automação de atendimento com IA para pequenas e médias empresas. O time tem SDRs, que qualificam leads, e closers, que conduzem reuniões e propostas. Cada lead chega com uma rota de prioridade definida pelo sistema.
+
+### INSTRUÇÃO
+Sugira a próxima ação do vendedor para este lead e escreva a mensagem de abertura que ele vai enviar.
+
+### DADOS DE ENTRADA
+Rota: P1 (responsável: closer, prazo para primeiro contato: 1 hora útil)
+Temperatura: quente
+Score: 8.0 de 10
+Perfil extraído:
+{
+ "empresa": "Auto Peças Ricardo & Filhos",
+ "contato_nome": "Ricardo",
+ "cargo": "dono",
+ "nivel_decisao": "decisor",
+ "necessidade": "Substituir o chatbot atual, que cai quase toda semana e já causou perda de vendas",
+ "tipo_pedido": "reuniao",
+ "orcamento_status": "nao_mencionado",
+ "orcamento_valor_brl": null,
+ "prazo_categoria": "ate_30_dias"
+}
+Informações que ainda faltam: orcamento
+
+### FORMATO DE SAÍDA
+Responda em JSON, neste formato:
+{
+  "acao_principal": "texto",
+  "canal": "texto",
+  "mensagem_abertura": "texto",
+  "perguntas_qualificacao": ["texto"],
+  "resumo_para_vendedor": "texto"
+}
+
+
+ATENÇÃO: sua resposta anterior a este prompt não pôde ser usada pelo sistema.
+Resposta anterior:
+{
+  "acao_principal": "Fazer contato imediato pelo closer responsável (prazo de 1 hora útil) e propor uma reunião curta com o Ricardo, focando na dor de o chatbot atual cair quase toda semana e já ter causado perda de vendas. Aproveitar a reunião para levantar o orçamento, que ainda não foi mencionado.",
+  "canal": "WhatsApp (primeiro contato), com confirmação de horário para reunião por ligação ou videochamada",
+  "mensagem_abertura": "Olá, Ricardo! Tudo bem? Aqui é [nome do closer], da [nome da empresa]. Vi que você comentou sobre a dificuldade com o chatbot atual da Auto Peças Ricardo & Filhos, que cai quase toda semana e já fez vocês perderem vendas. Isso é bem frustrante, ainda mais para quem depende do atendimento para vender. Trabalhamos justamente com automação de atendimento com IA para pequenas e médias empresas, com foco em estabilidade e continuidade. Você teria 20 minutos esta semana para uma conversa rápida? Posso me adaptar ao melhor horário para você.",
+  "perguntas_qualificacao": [
+    "Qual é a faixa de investimento que vocês consideram para resolver essa questão do atendimento?",
+    "Hoje o chatbot atende quais canais (WhatsApp, site, Instagram) e qual volume aproximado de contatos por dia?",
+    "Quantas vendas vocês estimam ter perdido por causa das quedas do chatbot nos últimos meses?",
+    "Quem mais participa da decisão além de você, e qual é o prazo que vocês têm em mente para trocar a solução?",
+    "Existe algum sistema (CRM, ERP ou planilha) que o novo atendimento precisaria integrar?"
+  ],
+  "resumo_para_vendedor": "Lead quente (score 8.0/10, rota P1, prazo de primeiro contato de 1 hora útil). Ricardo é dono e decisor, e pediu reunião. A dor é clara: o chatbot atual cai quase toda semana e já causou perda de vendas. Prazo de decisão em até 30 dias. Ponto em aberto: orçamento não mencionado, então a prioridade na reunião é levantar a faixa de investimento e o impacto financeiro das perdas. Abordar com empatia sobre a dor e avançar rápido para a reunião, pois o lead está em janela de decisão curta."
+}
+
+
+Problema encontrado: mensagem com marcador não preenchido (ex.: [Nome]); os únicos marcadores aceitos são {{nome_vendedor}} e {{empresa_vendedor}}; mensagem cita números que não vieram do lead (durações, prazos, preços ou métricas criam compromisso não autorizado): ['20']
+Responda novamente ao prompt, corrigindo o problema. Entregue apenas o JSON pedido.
+=================== FIM DO PROMPT ===================

@@ -1,0 +1,11 @@
+{
+  "raciocinio": {
+    "pedido_concreto": {"valor": true, "porque": "Tipo de pedido é demonstração, que é pedido concreto."},
+    "urgencia_ou_decisao": {"valor": false, "porque": "Influenciador, orçamento não mencionado e prazo acima de 90 dias."},
+    "interesse": {"valor": true, "porque": "Pedido concreto de demonstração atende ao critério de interesse."},
+    "correcao_pela_mensagem": "nenhuma"
+  },
+  "temperatura": "morno",
+  "confianca": 0.9,
+  "justificativa": "Pede demonstração, mas é influenciador sem orçamento e com prazo acima de 90 dias; decisão cabe à diretoria, então fica morno."
+}

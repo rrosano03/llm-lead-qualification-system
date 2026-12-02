@@ -1,0 +1,11 @@
+{
+  "empresa": {"valor": "transportadora", "evidencia": "trabalho no TI de uma transportadora"},
+  "contato_nome": {"valor": null, "evidencia": null},
+  "cargo": {"valor": null, "evidencia": null},
+  "nivel_decisao": {"valor": "desconhecido", "evidencia": null},
+  "necessidade": {"valor": null, "evidencia": null},
+  "tipo_pedido": {"valor": "informacao", "evidencia": "Vocês fazem demonstração?"},
+  "orcamento_status": {"valor": "sem_verba", "evidencia": "Ainda não temos orçamento definido."},
+  "orcamento_valor_brl": {"valor": null, "evidencia": null},
+  "prazo_categoria": {"valor": "acima_90_dias", "evidencia": "pesquisar fornecedores de automação de atendimento para o ano que vem"}
+}

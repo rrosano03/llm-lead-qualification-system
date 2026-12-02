@@ -1,0 +1,1 @@
+{"temperatura": "frio", "confianca": 0.35, "justificativa": "A mensagem e apenas um emoji de joinha, sem pedido, necessidade, orcamento ou prazo. O perfil extraido esta todo nao informado, entao nao ha sinal de qualificacao; o joinha indica apenas uma resposta neutra-positiva."}
